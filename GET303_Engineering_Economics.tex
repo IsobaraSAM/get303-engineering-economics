@@ -1,0 +1,1183 @@
+% FUTIA master template, restrained house style
+% One accent color per course, numbered Definition/Example/Remark,
+% thin rule boxed final answers, no filled color boxes.
+%
+% To start a new course: change \definecolor{accent} and the title page
+% fields below, then write one worked example at a time, test
+% compiling after every addition rather than writing the whole
+% document before the first compile.
+
+\documentclass[11pt]{report}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+
+% ----------------------------------------------------------------
+% Course identity. This is the only block that should change
+% between courses: one accent color, used only for chapter
+% numbers, rule lines, and running heads, never as a fill.
+% ----------------------------------------------------------------
+\definecolor{accent}{HTML}{624633} % swap per course, e.g. Titanium Blue 3B6EA5, Skyward navy 1C3A5E
+\newcommand{\coursecode}{GET303}
+\newcommand{\coursetitle}{Engineering Economics}
+\newcommand{\coursetheme}{Capital and Value}
+
+% ----------------------------------------------------------------
+% Chapter style: accent colored number, thin accent rule beneath
+% ----------------------------------------------------------------
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\LARGE}
+  {\color{accent}\LARGE\chaptertitlename\ \thechapter}
+  {8pt}
+  {\color{black}}
+  [{\vspace{2pt}\titlerule[0.8pt]\vspace{6pt}}]
+\titlespacing*{\chapter}{0pt}{0pt}{20pt}
+\setlength{\headheight}{22pt}
+
+% ----------------------------------------------------------------
+% Running heads: accent colored, course code on the left, section
+% name on the right, thin accent rule under the header
+% ----------------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{accent}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhead[L]{\small\color{accent}\coursecode}
+\fancyhead[R]{\small\color{accent}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+
+% ----------------------------------------------------------------
+% Numbered theorem-like environments, Kreyszig / Boyce-DiPrima
+% style: plain text, bold numbered header, no box, no fill. These
+% three share one counter so they read as one running sequence.
+% ----------------------------------------------------------------
+\newtheorem{concept}{Concept}[section]
+\newtheorem{definition}[concept]{Definition}
+\newtheorem{example}[concept]{Example}
+\newtheorem{remark}[concept]{Remark}
+\theoremstyle{plain}
+
+% ----------------------------------------------------------------
+% Solution and Check: unnumbered run in labels, follow an Example
+% ----------------------------------------------------------------
+\newcommand{\Solution}{\par\smallskip\noindent\textbf{\textit{Solution.}}\ }
+\newcommand{\Verify}{\par\smallskip\noindent\textbf{\textit{Check.}}\ }
+
+% ----------------------------------------------------------------
+% Assumption box: thin full border, no fill, for flagging missing
+% or ambiguous source data instead of silently guessing
+% ----------------------------------------------------------------
+\newtcolorbox{assumptionbox}{
+  enhanced, colback=white, colframe=black!70, boxrule=0.4pt,
+  arc=0pt, outer arc=0pt, left=6pt, right=6pt, top=6pt, bottom=6pt,
+  before skip=8pt, after skip=8pt
+}
+\newcommand{\AssumptionLabel}{\textbf{\textit{Assumption.}}\ }
+
+% ----------------------------------------------------------------
+% Final answer box: top and bottom rule only, no sides, no fill
+% ----------------------------------------------------------------
+\newtcolorbox{finalanswer}{
+  enhanced, colback=white, colframe=black, boxrule=0pt,
+  toprule=0.8pt, bottomrule=0.8pt, left=4pt, right=4pt,
+  top=6pt, bottom=6pt, before skip=10pt, after skip=10pt
+}
+\newcommand{\FinalAnswerLabel}{\textbf{Final answer.}\ }
+
+
+% Scalable Computer Modern masters already available offline on the build host.
+\DeclareFontFamily{OML}{cmm}{\skewchar\font127 }
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontFamily{OMS}{cmsy}{\skewchar\font48 }
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontFamily{OMX}{cmex}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontFamily{OT1}{cmr}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+% Text nested in math may request uncached optical sizes; scale the local 10pt master for those sizes.
+\DeclareFontFamily{TU}{lmr}{}
+\DeclareFontShape{TU}{lmr}{m}{n}{<-11> \UnicodeFontFile{lmroman10-regular}{\UnicodeFontTeXLigatures} <11-15> \UnicodeFontFile{lmroman12-regular}{\UnicodeFontTeXLigatures} <15-> \UnicodeFontFile{lmroman17-regular}{\UnicodeFontTeXLigatures}}{}
+\DeclareFontShape{TU}{lmr}{m}{it}{<-11> \UnicodeFontFile{lmroman10-italic}{\UnicodeFontTeXLigatures} <11-> \UnicodeFontFile{lmroman12-italic}{\UnicodeFontTeXLigatures}}{}
+\DeclareFontShape{TU}{lmr}{bx}{n}{<-11> \UnicodeFontFile{lmroman10-bold}{\UnicodeFontTeXLigatures} <11-> \UnicodeFontFile{lmroman12-bold}{\UnicodeFontTeXLigatures}}{}
+\DeclareFontShape{TU}{lmr}{bx}{it}{<-> \UnicodeFontFile{lmroman10-bolditalic}{\UnicodeFontTeXLigatures}}{}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{1}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{}
+\setlength{\parskip}{3pt plus 1pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{11pt plus 3pt minus 3pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\ngn}[1]{\mbox{NGN~#1}}
+\newcommand{\slides}[1]{\par\small{\textit{Course slide reference: #1.}}\normalsize\smallskip\par}
+\newcommand{\question}[2]{\par\smallskip\noindent\textbf{#1. #2}\enspace\ignorespaces}
+\newcommand{\exammarks}[1]{\textit{(#1 marks).}}
+\newcommand{\pa}[2]{\left(\frac{1-(1+#1)^{-#2}}{#1}\right)}
+\hypersetup{pdftitle={GET 303 Engineering Economics}, pdfsubject={Lecture notes, worked examples and model answers}}
+\raggedbottom
+
+\makeatletter
+\newenvironment{inlinefigure}{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\def\@captype{figure}}{\end{minipage}\par\medskip}
+\makeatother
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+  \centering
+  \vspace*{2.4cm}
+  {\small FEDERAL UNIVERSITY OF TECHNOLOGY, IKOT ABASI}\par
+  \vspace{1.85cm}
+  {\color{accent}\rule{\linewidth}{0.9pt}}\par
+  \vspace{0.55cm}
+  {\Large\bfseries GET 303}\par
+  \vspace{0.3cm}
+  {\Huge\bfseries Engineering Economics}\par
+  \vspace{0.6cm}
+  {\color{accent}\rule{\linewidth}{0.9pt}}\par
+  \vspace{1.05cm}
+  {\large Lecture notes, worked examples and model answers}\par
+  \vspace{1.25cm}
+  {\normalsize 300 level \quad $\cdot$ \quad 2 credit units \quad $\cdot$ \quad 30 lecture hours}\par
+  \vfill
+  {\normalsize First semester, 2026/2027}\par
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\tableofcontents
+\clearpage
+
+\chapter{Introduction to Engineering Economics}
+\slides{2 to 7}
+
+These notes follow the thirteen teaching weeks in the supplied GET 303 slide deck. The model questions at the end come from the deck's weekly review slides, with worked answers. They are tutorial and examination practice questions, not a past paper. All monetary examples are hypothetical. NGN denotes Nigerian naira.
+
+\section{Feasibility before economic selection}
+\begin{definition}
+Engineering economics is the systematic comparison of the costs and benefits of technically feasible alternatives. It compares cash consequences at equivalent dates over a defined study period.
+\end{definition}
+A design is technically feasible when it can meet the required duty, capacity, reliability, safety and applicable standards. Economic desirability asks which feasible design makes better use of scarce resources, under the stated decision criterion. A lower cost cannot make an unsafe design feasible.
+
+\begin{center}
+\begin{tabular}{@{}p{0.20\linewidth}p{0.69\linewidth}@{}}
+\toprule
+Stage & Typical economic decision \\
+\midrule
+Planning & Decide whether expected service benefits justify the capital budget. \\
+Design & Compare material, installation and running costs of feasible designs. \\
+Operation & Compare energy and maintenance choices under the same duty. \\
+Renewal & Compare further repairs with replacement and residual value. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Scarcity requires choices. Opportunity cost is the value of the best feasible use sacrificed. For a campus budget allocated to generator rehabilitation instead of laboratory computer repair, the opportunity cost is the value of the forgone repair programme if it is the next best choice. Productive efficiency means delivering a given output with the least practicable input, under the available technology and quality constraints.
+
+\clearpage
+\section{Decision process and pump case}
+The five stages are to define the need and constraints, identify feasible alternatives, estimate their dated costs and benefits, compare on a common basis, and document the recommendation with its assumptions. For a water system, the service basis includes flow, usable storage and reliability, not merely the pump's purchase price.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/pump_sketch.png}
+\caption{Simplified campus water supply. The repair and replacement options are evaluated against the same water delivery requirement.}
+\end{figure}
+
+\begin{example}
+A campus needs a pump for three years. Repair costs \ngn{480,000} now and \ngn{190,000} a year. Replacement costs \ngn{960,000} now and \ngn{60,000} a year. Compare the undiscounted costs.
+\end{example}
+\begin{assumptionbox}
+\AssumptionLabel Both options meet the same service requirement. No salvage, different downtime cost, or additional outlay is specified. The listed costs are the only amounts counted, and discounting is excluded as directed.
+\end{assumptionbox}
+\Solution
+Undiscounted cost is the initial payment plus all listed annual payments. In NGN thousands,
+\[
+ C_{\mathrm{repair}}=480+3(190)=1{,}050,
+ \qquad C_{\mathrm{replace}}=960+3(60)=1{,}140.
+\]
+\Verify
+Replacement requires \ngn{480,000} more now and saves \ngn{130,000} in each of three years. Its operating savings total \ngn{390,000}, leaving \ngn{90,000} of the premium unrecovered.
+\begin{finalanswer}
+\FinalAnswerLabel Repair costs \ngn{1,050,000}, replacement \ngn{1,140,000}. Repair is cheaper by \ngn{90,000} on the stated basis.
+\end{finalanswer}
+\begin{remark}
+If repair causes additional downtime or if replacement has significant resale proceeds, include those dated differences before relying on the ranking. Report both the decision and the assumption that makes it valid.
+\end{remark}
+
+
+
+\chapter{Fundamental Economic Principles}
+\slides{8 to 13}
+
+\section{Scarcity and the production frontier}
+A production possibility frontier shows the greatest attainable output combinations with fixed resources and technology. Moving from A to B in Figure~\ref{fig:frontier} raises solar installations but gives up pump installations. The graph's slope measures the rate of that trade-off. A point inside the frontier is feasible but productively inefficient. A point outside is infeasible with the resources and technology assumed. Its outward reach can change with more technicians, machine hours or better technology.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.91\linewidth]{figures/frontier.png}
+\caption{Illustrative production frontier. A and B are efficient combinations at the assumed capacity.}
+\label{fig:frontier}
+\end{figure}
+
+An explicit cost is an actual payment. An opportunity cost can arise without one. If one fabrication machine-hour can earn contribution of \ngn{18,000} from job A or \ngn{25,000} from job B, the opportunity cost of choosing A is B's \ngn{25,000}. The \ngn{7,000} difference is A's disadvantage, found equivalently by subtracting B from A to get a net gain of negative \ngn{7,000}. The machine's nonrecoverable past purchase payment is a sunk cost and does not enter this forward choice.
+
+\clearpage
+\section{Demand, supply and market equilibrium}
+Demand is the relationship between price and the quantity buyers are willing and able to buy per period, other influences held constant. Supply gives the quantity sellers are willing and able to offer. At equilibrium, $Q_d=Q_s$. A price above equilibrium creates excess supply on these curves, while a price below creates excess demand. A change in the good's own price causes movement along a given curve. Higher input costs shift the supply curve left; higher income generally shifts demand for a normal good right.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.91\linewidth]{figures/market.png}
+\caption{Demand and supply schedules. Horizontal and vertical projections from $E$ identify equilibrium price and quantity.}
+\label{fig:market}
+\end{figure}
+
+\section{Revenue, total cost and profit}
+With price $p$, quantities produced and sold both equal to $Q$, fixed cost $FC$, and variable cost $v$ per unit,
+\[
+ TR=pQ,\qquad TC=FC+vQ,\qquad \pi=TR-TC=(p-v)Q-FC.
+\]
+Accounting profit uses recognised revenue and expenses. Cash flow instead tracks the dates at which payments and receipts occur. A credit sale can raise profit before cash is collected; depreciation can reduce profit without a new payment.
+
+\begin{example}
+A workshop sells 120 brackets at \ngn{12,000} each. Fixed cost is \ngn{300,000} and variable cost is \ngn{7,000} per bracket. Determine operating profit for the period.
+\end{example}
+\Solution
+Apply revenue less total cost. In NGN thousands,
+\[
+ TR=120(12)=1{,}440,\qquad TC=300+120(7)=1{,}140,
+ \qquad \pi=300.
+\]
+\Verify
+The contribution left after variable cost is \ngn{5,000} per bracket, hence \ngn{600,000} in total. After fixed cost, half remains as operating profit.
+\begin{finalanswer}
+\FinalAnswerLabel Operating profit is \ngn{300,000} before taxes and any costs not given.
+\end{finalanswer}
+
+
+
+\chapter{Engineering Costs}
+\slides{14 to 19}
+
+\section{Cost classification and behaviour}
+A cost may be classified on several bases simultaneously. Steel bought for a single machine can be direct, capital and relevant to that machine's acquisition decision. Treat categories as answers to different questions.
+\begin{center}
+\begin{tabular}{@{}p{0.19\linewidth}p{0.72\linewidth}@{}}
+\toprule
+Basis & Categories and examples \\
+\midrule
+Behaviour & Fixed total within the relevant range, such as rent; variable with output, such as raw material. \\
+Traceability & Direct to the chosen cost object, such as dedicated steel; indirect, such as shared security. \\
+Relevance & Relevant if a future receipt or cost differs across options. A sunk cost is past and irrecoverable. \\
+Timing & Capital outlay acquires or improves an asset; operating expenditure arises from using it. \\
+Scope & Initial cost covers entry into service; life-cycle cost includes subsequent operation, maintenance, renewal and disposal. \\
+\bottomrule
+\end{tabular}
+\end{center}
+Fixed cost is fixed in total for a specified period and output range. At constant $v$, total variable cost is $vQ$ and total cost is $FC+vQ$. At $Q>0$ the average cost is $FC/Q+v$. As output rises within this range, the fixed charge per unit falls. A second shift or extra production line may increase fixed cost, so the original line need not apply beyond the range.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.87\linewidth]{figures/cost.png}
+\caption{Fixed, variable and total cost lines for the machining example. Total cost begins at the fixed-cost intercept.}
+\label{fig:cost}
+\end{figure}
+
+\clearpage
+\begin{example}
+A shop has \ngn{250,000} in fixed costs and \ngn{2,500} in variable cost per component. Find total and average cost at 100 components.
+\end{example}
+\Solution
+$TC=FC+vQ=250{,}000+2{,}500(100)=500{,}000$ NGN; $AC=TC/Q=5{,}000$ NGN per component.
+\Verify
+Allocate fixed cost first: \ngn{2,500} per component, plus \ngn{2,500} variable. Multiplying the resulting \ngn{5,000} per unit by 100 recovers the total of \ngn{500,000}.
+\begin{finalanswer}
+\FinalAnswerLabel Total cost is \ngn{500,000}; average cost is \ngn{5,000} per component.
+\end{finalanswer}
+
+\section{Capital estimates and life-cycle costs}
+Capital expenditure (CAPEX) includes acquiring and commissioning equipment. Operating expenditure (OPEX) includes energy, labour, lubricants and routine maintenance. Present cost over the entire service period also accounts for replacements, decommissioning and salvage. Estimates should record their quantities, unit prices, quotation sources and dates, currencies, and the purpose and base of any allowance.
+
+\begin{example}
+Estimate the capital budget for a pump, piping, electrical work and installation at \ngn{450,000}, \ngn{260,000}, \ngn{180,000} and \ngn{110,000}, with a planning allowance of 10\% of the subtotal.
+\end{example}
+\Solution
+Apply the allowance once to the base estimate. In NGN thousands, the subtotal is $450+260+180+110=1{,}000$. The allowance is $0.10(1{,}000)=100$, giving a total of $1{,}100$.
+\Verify
+Increasing each quoted amount by 10\% yields $495+286+198+121=1{,}100$ in NGN thousands. The increases $45+26+18+11=100$ recover the allowance independently of the subtotal method.
+\begin{finalanswer}
+\FinalAnswerLabel Estimated capital budget: \ngn{1,100,000}, including a \ngn{100,000} planning allowance.
+\end{finalanswer}
+
+\chapter{Cash Flow Analysis}
+\slides{20 to 25}
+
+\section{Signs, dates and cash-flow tables}
+\begin{definition}
+A project cash flow is a receipt or payment attributable to an option at a specified date. From the project's viewpoint, receipts and realised cost savings are positive, and acquisition, operating payments, maintenance and taxes are negative.
+\end{definition}
+Use $t=0$ for the present date. Unless specified otherwise, put each annual operating flow at that year's end. Salvage proceeds are recorded when an asset is sold; a disposal charge can make the terminal flow negative. Accounting depreciation is excluded as a direct cash payment. If taxes are explicitly modelled, any change in tax payments caused by depreciation can affect cash flow.
+
+For gross receipts $R_t$ and payments $E_t$ both written as positive magnitudes, net flow is $CF_t=R_t-E_t$. Cumulative undiscounted flow through $t$ is $S_t=\sum_{k=0}^t CF_k$. On a cash-flow diagram positive arrows point up, negative arrows down and the horizontal axis gives the dates. One arrow can represent a net amount, or separate arrows can show the underlying gross flows.
+
+\begin{inlinefigure}
+\centering
+\includegraphics[width=0.90\linewidth]{figures/cashflow.png}
+\caption{The net cash flows by year. The last inflow is net of the Year 3 payment and includes salvage once.}
+\end{inlinefigure}
+
+\clearpage
+\section{Equipment investment and cumulative cash}
+\begin{example}
+An asset costs \ngn{900,000} initially. Gross receipts in Years 1, 2 and 3 are \ngn{420,000}, \ngn{450,000} and \ngn{660,000}. The Year 3 figure already includes \ngn{150,000} in salvage. Annual outflow is \ngn{100,000}. Construct the net and cumulative cash flows.
+\end{example}
+\Solution
+Subtract payments from receipts in each row, then add that year's net flow to the prior cumulative balance. All entries below are in NGN thousands.
+
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Year & Receipts & Payments & Net flow & Cumulative \\
+\midrule
+0 & 0 & 900 & $-900$ & $-900$ \\
+1 & 420 & 100 & $+320$ & $-580$ \\
+2 & 450 & 100 & $+350$ & $-230$ \\
+3 & 660 & 100 & $+560$ & $+330$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\Verify
+Sum gross totals first. Through Year 1, receipts of 420 less payments of 1,000 give $-580$. Through Year 2, 870 less 1,100 gives $-230$. Through Year 3, 1,530 less 1,200 gives $+330$. The annual net amounts are independently recovered by differencing these balances.
+\begin{finalanswer}
+\FinalAnswerLabel The undiscounted cumulative balance first turns positive at the end of Year 3 and ends at \ngn{330,000}.
+\end{finalanswer}
+
+
+\begin{remark}
+An undiscounted balance does not establish that an investment earns its required return. For a present-value decision, discount each dated cash flow before summing it.
+\end{remark}
+
+
+
+\chapter{Interest and Interest Calculations}
+\slides{26 to 31}
+
+\section{Simple and compound accumulation}
+Interest is the price of borrowing or the return for lending a principal $P$. The interest amount has currency units; the periodic rate $i$ is a fraction of the relevant capital base. If interest is simple, each of $n$ periods earns $Pi$ on the original principal, so
+\[
+ I=Pin,\qquad F=P+I=P(1+in).
+\]
+Under compounding, $F_t=F_{t-1}(1+i)$ with $F_0=P$. Repeated substitution gives $F=P(1+i)^n$ and compound interest earned is $F-P$. Compounding is geometric; simple accumulation is linear. The rates and periods must use the same time unit.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/growth.png}
+\caption{Simple and compound balances from the same initial principal and annual rate.}
+\end{figure}
+
+\begin{example}
+Find the amount on \ngn{300,000} at 12\% per year over three years, with simple interest and with annual compounding.
+\end{example}
+\Solution
+In NGN,
+\[
+ F_{\mathrm{s}}=300{,}000[1+0.12(3)]=408{,}000,
+ \qquad F_{\mathrm{c}}=300{,}000(1.12)^3=421{,}478.40.
+\]
+\Verify
+A period ledger credits \ngn{36,000} each year in the simple case. In the compound case the year-end balances are \ngn{336,000}, \ngn{376,320} and \ngn{421,478.40}. Relative to the simple case, the compound credits in Years 2 and 3 are larger by \ngn{4,320} and \ngn{9,158.40}, which independently add to \ngn{13,478.40}.
+\begin{finalanswer}
+\FinalAnswerLabel Simple interest gives \ngn{408,000}; annual compounding gives \ngn{421,478.40}. The compound advantage is \ngn{13,478.40}.
+\end{finalanswer}
+
+\section{Quoted rates and effective rates}
+For a nominal annual quote $j$ convertible $m$ times each year, the periodic rate is $i_p=j/m$, the effective annual rate is $i_{\mathrm{eff}}=(1+j/m)^m-1$, and $n=mT$ for $T$ years. If an effective annual rate is already given, convert by $i_p=(1+i_{\mathrm{eff}})^{1/m}-1$. This convention concerns within-year compounding; Chapter~\ref{ch:inflation} uses nominal to mean unadjusted for inflation.
+
+\begin{example}
+Suppose 12\% is an annual nominal quote compounded monthly. Find the monthly rate and the annual effective rate. This example extends the deck's instruction to match rates to periods.
+\end{example}
+\Solution
+With 12 compounding intervals, $i_p=0.12/12=0.01$, and $(1.01)^{12}-1=0.12682503$ to eight decimal places.
+\Verify
+The quote reconstructed by adding twelve stated monthly rates is 12\%. Start a separate balance ledger at \ngn{1,000} and credit 1\% of the running amount each month. Without rounding each credit, the Year 1 closing balance is \ngn{1,126.82503}; the increase per \ngn{1,000} confirms the effective rate.
+\begin{finalanswer}
+\FinalAnswerLabel The rates are 1\% per month and about 12.6825\% effective per year.
+\end{finalanswer}
+
+
+
+\chapter{Time Value of Money}
+\slides{32 to 37}
+
+\section{Economic equivalence and single amounts}
+\begin{definition}
+Two cash amounts at different dates are economically equivalent if they have the same value when translated to a common date at the same stated interest rate.
+\end{definition}
+At a positive return, money available earlier can earn interest. To move a single amount forward $n$ periods, multiply by $(1+i)^n$. To move it backward, divide by $(1+i)^n$:
+\[
+ F=P(1+i)^n,\qquad P=F(1+i)^{-n}.
+\]
+At 10\%, \ngn{800,000} now equals \ngn{968,000} at the end of Year 2. Two successive annual credits of \ngn{80,000} and \ngn{88,000} confirm the difference of \ngn{168,000}. Equivalence changes if the rate or the date changes. The tutorial revisits both valuation directions.
+
+\section{Several amounts and uniform series}
+Present value is additive after all dated amounts are discounted to the same base date. A level ordinary annuity pays $A$ at the end of each of $n$ periods. The finite geometric sum with ratio $(1+i)^{-1}$ gives
+\[
+ P=A\sum_{t=1}^n (1+i)^{-t}=A\pa{i}{n}.
+\]
+This is the $P/A$ factor. Standard notation $(P/A,i,n)$ means ``find $P$ given $A$ at rate $i$ for $n$ periods.'' At $i=0$ it is $n$. A start-of-period series with the same number of payments is shifted one period earlier, multiplying the present value by $1+i$.
+
+\clearpage
+\begin{inlinefigure}
+\centering
+\includegraphics[width=0.90\linewidth]{figures/discount.png}
+\caption{Three equal receipts have unequal present equivalents because they arrive on different dates.}
+\end{inlinefigure}
+
+\begin{example}
+A water project expects \ngn{200,000} at the end of each of the next three years. Find the equivalent today at a 10\% annual discount rate.
+\end{example}
+\Solution
+Discount each receipt by its own time index. The equivalents are \ngn{181,818.18}, \ngn{165,289.26} and \ngn{150,262.96} to the nearest kobo. Summing the unrounded amounts gives \ngn{497,370.40} to the nearest kobo.
+\Verify
+Move the payments forward to Year 3 instead. The first two payments earn two and one years of interest respectively. Their combined Year 3 value with the final payment is $200{,}000(1.21+1.10+1)=662{,}000$ NGN. Moving that single total back to today gives $662{,}000/1.331=497{,}370.40$ NGN, rounded.
+\begin{finalanswer}
+\FinalAnswerLabel Present equivalent at 10\%: \ngn{497,370.40}.
+\end{finalanswer}
+
+
+
+\chapter{Investment Appraisal}
+\slides{38 to 43}
+
+\section{Relevant flows and present worth}
+Capital investment commits resources now for future service. Initial investment includes purchase, transport, installation and commissioning. Operating cash flows are project-specific receipts or savings less operating payments. Terminal cash flows include salvage, removal cost and any other project cash consequences at the study horizon.
+
+To apply the present-worth method, specify the option, base date and horizon; list relevant dated flows; discount them; sum their signed equivalents; then apply a decision rule. At discount rate $i$, the signed present sum is net present value:
+\[
+ \mathrm{NPV}=\sum_{t=0}^{n}\frac{CF_t}{(1+i)^t}=CF_0+\frac{CF_1}{1+i}+\dots+\frac{CF_n}{(1+i)^n}.
+\]
+The Year 0 amount is included and is not discounted. A minimum attractive rate of return (MARR) is the required threshold rate used for appraisal. For an independent project, positive NPV exceeds that threshold, zero NPV exactly meets it, and negative NPV falls short. At zero NPV the decision maker is economically indifferent to the benchmark under the model. Safety, affordability and other constraints still apply.
+
+\clearpage
+\begin{inlinefigure}
+\centering
+\includegraphics[width=0.90\linewidth]{figures/npv.png}
+\caption{Signed present-value contributions. Values in the chart are rounded to whole NGN thousands; the calculation uses unrounded terms.}
+\end{inlinefigure}
+
+\begin{example}
+A project requires \ngn{1,000,000} now and returns \ngn{400,000}, \ngn{400,000} and \ngn{600,000} at the ends of Years 1, 2 and 3. Evaluate it at 10\%.
+\end{example}
+\Solution
+Net present value is the signed sum on the initial date. In NGN thousands,
+\[
+ \mathrm{NPV}=-1{,}000+\frac{400}{1.10}+\frac{400}{1.21}+\frac{600}{1.331}
+ =145.0037566.
+\]
+\Verify
+Accumulate the first three amounts to Year 3 and add the final receipt. The Year 3 net surplus is $-1{,}331+484+440+600=193$ in NGN thousands. Its Year 0 equivalent is $193/1.331=145.0037566$, agreeing with the present-worth calculation.
+\begin{finalanswer}
+\FinalAnswerLabel $\mathrm{NPV}=+145{,}003.76$ NGN. The project is economically acceptable as an independent option at 10\%, assuming feasible service and credible cash flows.
+\end{finalanswer}
+
+
+
+\section{Choosing among investments}
+Independent projects can be accepted separately if capital and other inputs permit. Mutually exclusive designs serve the same decision and cannot all be selected. Among comparable feasible options with different benefits, compare their net present values at the same basis and choose the greatest, allowing a valid do-nothing option where available. With a binding capital cap, individually positive NPV is not enough to justify taking every project. Compare feasible combinations within the budget.
+
+
+
+\chapter{Economic Comparison of Alternatives}
+\slides{44 to 49}
+
+\section{Common service and life-cycle cost}
+Compare alternatives at equivalent capacity, quality, safety and reliability, over the same service horizon. If economic benefits are genuinely equivalent, minimize positive present cost. Otherwise compare all relevant costs and benefits. A bidder with lower acquisition cost can have higher fuel, downtime, maintenance or disposal costs, or lower terminal value.
+
+With positive cost magnitudes $C_0,C_t$ and net terminal resale proceeds $S_n$, define
+\[
+ PC=C_0+\sum_{t=1}^{n}\frac{C_t}{(1+i)^t}-\frac{S_n}{(1+i)^n}.
+\]
+A disposal cost goes into the cost sum or makes net salvage negative. Add economically relevant downtime costs or disclose the remaining service differences. For unequal asset lives, model actual replacements and terminal values within a common study period. An annual-worth comparison based on individual lives requires a defensible repeatability assumption, or a common horizon with all differences modelled.
+
+\begin{example}
+System A costs \ngn{1.2 million} now and \ngn{0.32 million} yearly for five years. System B costs \ngn{1.8 million} now and \ngn{0.13 million} yearly, and pays \ngn{0.2 million} in Year 5 salvage. Compare at 10\%.
+\end{example}
+\begin{assumptionbox}
+\AssumptionLabel Service is equivalent. Recurring payments occur at year-end. No other costs or salvage are specified, so A's salvage is counted as zero.
+\end{assumptionbox}
+\Solution
+The five-year $P/A$ factor at 10\% is $3.790786769$. In NGN millions,
+\begin{align*}
+ PC_A&=1.2+0.32(3.790786769)=2.413051766,\\
+ PC_B&=1.8+0.13(3.790786769)-0.2(1.10)^{-5}=2.168618015.
+\end{align*}
+\Verify
+Follow the incremental savings of B at Year 5. B's extra initial outlay has a future cost of $0.6(1.10)^5=0.966306$ million. The five annual savings accumulate to $0.19(1+1.10+1.21+1.331+1.4641)=1.159969$ million; B also receives $0.2$ million in salvage. The Year 5 advantage is $0.393663$ million, worth \ngn{244,433.75} now.
+\begin{finalanswer}
+\FinalAnswerLabel A's present cost is \ngn{2,413,051.77}; B's is \ngn{2,168,618.02}. B saves \ngn{244,433.75} in present terms for equal service.
+\end{finalanswer}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/pumps_cost.png}
+\caption{Present costs of two equivalent-service pumping systems.}
+\end{figure}
+
+\section{Public benefit and cost}
+From the stated public or social perspective, discount monetised gains and costs at a consistent rate and dates. For $PV(C)>0$,
+\[
+ B/C=\frac{PV(B)}{PV(C)},\qquad \text{net monetised benefit}=PV(B)-PV(C).
+\]
+A ratio above one implies positive net monetised benefit. Be explicit about classification: a positive external benefit such as avoided flood damage differs from a cost such as maintenance or relocation. Avoid double-counting a gain both as a benefit and as a cost reduction. For mutually exclusive projects of different scale, compare net benefits or use incremental benefit and cost; the largest stand-alone ratio need not yield the largest net benefit.
+
+A drainage recommendation should start with the required flood protection and feasibility. For alternatives delivering the same quantified protection, compare present costs and report unpriced differences, including access, displacement, safety and environmental impact. Where quantified benefits differ, compare net benefit and document the consequences left outside the calculation.
+
+
+
+\chapter{Break-even Analysis}
+\slides{50 to 55}
+
+\section{Derivation and decision limits}
+With fixed cost $FC>0$, selling price $p$ per unit, variable cost $v$ per unit and output sold $Q$, the contribution margin is $p-v$. Revenue equals total cost at zero operating profit:
+\[
+ pQ=FC+vQ,\qquad Q^*=\frac{FC}{p-v} \quad (p>v).
+\]
+Break-even sales revenue is $pQ^*$. Below this threshold there is a loss; above it there is a profit within the applicable activity range. If $p\le v$ and $FC>0$, no positive output can cover all cost. For indivisible output, round a noninteger $Q^*$ up to find the smallest whole number of units with nonnegative profit. For a target profit $\pi^*$, use $Q=(FC+\pi^*)/(p-v)$ and the same rounding rule.
+
+\begin{example}
+Monthly fixed cost is \ngn{360,000}, price is \ngn{8,000} per unit and variable cost is \ngn{5,000} per unit. Find the break-even quantity and profit at 150 units sold.
+\end{example}
+\Solution
+Each unit contributes \ngn{3,000} toward fixed cost. The break-even volume is $360{,}000/3{,}000=120$ units per month. At 150 units, profit is $150(3{,}000)-360{,}000=90{,}000$ NGN.
+\Verify
+At 120 units, revenue is \ngn{960,000} and cost is \ngn{360,000} plus \ngn{600,000}, so the two match. At 150 units, receipt of \ngn{1,200,000} less total cost of \ngn{1,110,000} produces the same profit.
+\begin{finalanswer}
+\FinalAnswerLabel Break-even occurs at 120 units per month and \ngn{960,000} in monthly sales. At 150 units per month, operating profit is \ngn{90,000}.
+\end{finalanswer}
+
+
+
+\clearpage
+\begin{inlinefigure}
+\centering
+\includegraphics[width=0.90\linewidth]{figures/breakeven.png}
+\caption{Revenue starts at the origin and total cost at the fixed-cost intercept. Their intersection marks break-even.}
+\label{fig:break}
+\end{inlinefigure}
+
+\section{Production planning assumptions}
+The model assumes that $p$ and $v$ are constant, fixed costs do not step up, units made are sold in the period, and the product or product mix is unchanged. Before planning 200 monthly units, confirm demand and whether a change in shifts, overtime or capacity alters the cost function. If a threshold lies outside the relevant range or feasible capacity, solve with the applicable cost segment or report that break-even cannot be reached at that capacity. Break-even is a short-run operating measure; investment value calls for discounted cash flows.
+
+\chapter{Payback and Profitability}
+\slides{56 to 61}
+
+\section{Payback and timing conventions}
+\begin{definition}
+Simple payback is the time at which cumulative undiscounted net receipts first recover the initial investment.
+\end{definition}
+For investment $C_0$ and constant positive net receipts $A$, the usual interpolated result is $C_0/A$ periods, provided sufficient cash is received within the asset life. If all receipts occur strictly at year-end, the first recovery date is the first integer year at which the cumulative balance is nonnegative. With uneven receipts, cumulate flows and, when uniform receipt within the recovery year is assumed, use
+\[
+ \mathrm{Payback}=(k-1)+\frac{\text{unrecovered amount at end of Year }(k-1)}{\text{net cash receipt in Year }k}.
+\]
+Payback is easy to explain and indicates exposure to a long recovery period. It ignores receipts after first recovery and, in its simple form, the time value of money. Later major outflows can even make the cumulative balance negative again. Discounted payback applies the running-balance test to present equivalents but still omits flows beyond its recovery threshold as a decision measure.
+
+\begin{example}
+A machine costs \ngn{900,000} and produces net receipts of \ngn{200,000}, \ngn{300,000}, \ngn{350,000} and \ngn{400,000} in Years 1 to 4. Determine payback.
+\end{example}
+\begin{assumptionbox}
+\AssumptionLabel Use uniform accrual of the net receipt within Year 4 for the fractional answer. Also report the recovery date if the receipt is a single year-end amount.
+\end{assumptionbox}
+\Solution
+The first three receipts recover $200+300+350=850$ in NGN thousands, leaving 50 unrecovered. Interpolation gives $3+50/400=3.125$ years. Strictly year-end receipts leave the project at negative \ngn{50,000} until the end of Year 4.
+\Verify
+At 3.125 years the separate cash balance calculation is $-900+850+0.125(400)=0$ in NGN thousands. With discrete dates, the Year 4 closing balance is $-50+400=350$, confirming recovery at that date.
+\begin{finalanswer}
+\FinalAnswerLabel Payback is 3.125 years if Year 4 cash accrues uniformly, and the end of Year 4 if payments occur only at year-end.
+\end{finalanswer}
+
+
+
+\clearpage
+\begin{inlinefigure}
+\centering
+\includegraphics[width=0.90\linewidth]{figures/payback.png}
+\caption{Two timing conventions for the same payback problem. The dashed segment is the uniform-accrual assumption in the recovery year.}
+\end{inlinefigure}
+
+\section{Simple ROI and NPV}
+With the deck's convention, simple annual ROI is annual accounting profit divided by the stated investment base, expressed as a percentage. Other problems may specify average book investment or different profit measures. State the convention and do not replace accounting profit with a cash receipt unless the problem equates them.
+
+\begin{center}
+\begin{tabular}{@{}p{0.17\linewidth}p{0.31\linewidth}p{0.41\linewidth}@{}}
+\toprule
+Method & What it measures & Main limitation \\
+\midrule
+Payback & Recovery time & Simple payback ignores timing value and cash beyond recovery. \\
+Simple ROI & Profit relative to investment & Depends on the accounting and investment-basis convention. \\
+NPV & Total value added at the base date & Sensitive to estimated flows and the chosen rate. \\
+\bottomrule
+\end{tabular}
+\end{center}
+An internal rate of return (IRR) is a discount rate at which NPV is zero. Accounting ROI has no such interpretation. For mutually exclusive options, payback and simple ROI may give a different ranking from NPV because their criteria differ.
+
+
+
+\chapter{Depreciation and Equipment Replacement}
+\slides{62 to 67}
+
+\section{Depreciation, book value and market value}
+\begin{definition}
+Depreciation systematically allocates the depreciable amount of a tangible asset over its estimated useful life. Under straight-line depreciation the allocation is equal each period.
+\end{definition}
+Physical wear and deterioration, ageing and functional obsolescence can reduce market value or usefulness. Accounting depreciation is not a fresh cash expenditure. Book value $BV_t$ is the acquisition basis $C$ less cumulative charges. Market value is the price obtainable by selling the asset at the date in question. The end-of-life salvage assumption $S$ used in the depreciation schedule need not describe any earlier sale price.
+
+For $n$ equal accounting periods with no revision of estimates,
+\[
+ D=\frac{C-S}{n},\qquad BV_t=C-tD,\qquad 0\le t\le n.
+\]
+Declining-balance depreciation instead applies a specified rate to opening book value and usually allocates more to early years; any salvage-floor rule or prescribed switch must be stated. An economic appraisal counts disposal receipts and tax effects where relevant, not depreciation as a second purchase cost.
+
+\begin{example}
+A machine costs \ngn{1,200,000}. Its estimated salvage is \ngn{200,000} at the end of five years. Find annual straight-line depreciation and book value at the end of Year 3.
+\end{example}
+\Solution
+The depreciation base is \ngn{1,000,000}. Divide by five to obtain \ngn{200,000} per year. Three charges bring book value to $1{,}200{,}000-3(200{,}000)=600{,}000$ NGN.
+\Verify
+Use the remaining useful life: at Year 3, two of five years of the depreciable base remain. Adding $2(1{,}000{,}000)/5$ to terminal salvage gives \ngn{600,000}. The full allocated amount plus salvage equals the acquisition basis.
+\begin{finalanswer}
+\FinalAnswerLabel Annual depreciation is \ngn{200,000}; book value at Year 3 is \ngn{600,000}.
+\end{finalanswer}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/book.png}
+\caption{Straight-line book value ends at the assumed salvage value. The slope is the negative annual depreciation charge.}
+\end{figure}
+
+\section{Defender and challenger}
+The defender is the asset in service; the challenger is the proposed replacement. The defender's original purchase price is sunk. If the defender could be sold today, keeping it sacrifices the proceeds. Compare equal service over the same study horizon and include future repairs, energy, downtime and terminal proceeds. Either charge the defender its current market value as an opportunity cost, or credit its sale against the challenger. Do not count both treatments in the same comparison.
+
+\begin{example}
+In a supplemental replacement case, an existing asset has a current sale value of \ngn{360,000}, annual operating cost of \ngn{300,000}, and salvage of \ngn{100,000} after three years. The challenger costs \ngn{970,000} installed, with annual operating cost of \ngn{75,000} and salvage of \ngn{260,000} after three years. Use 10\% and equivalent service.
+\end{example}
+\begin{assumptionbox}
+\AssumptionLabel Operating costs occur at year-end. Income taxes, transaction charges and service differences are excluded from this teaching case.
+\end{assumptionbox}
+\Solution
+Charge the defender the sale value forgone today. Use present cost with salvage subtracted. In NGN thousands,
+\begin{align*}
+ PC_{\mathrm{keep}}&=360+300\pa{0.10}{3}-100/1.331=1{,}030.92412,\\
+ PC_{\mathrm{buy}}&=970+75\pa{0.10}{3}-260/1.331=961.17205.
+\end{align*}
+\Verify
+From the actual-cash viewpoint, keeping has no sale or purchase today, so its cost is \ngn{670,924.12}. Buying and selling the defender now gives a net initial outflow of \ngn{610,000} and a present cost of \ngn{601,172.05}. Subtracting today's sale value from both opportunity-cost alternatives leaves the same \ngn{69,752.07} advantage for buying.
+\begin{finalanswer}
+\FinalAnswerLabel Replace under these assumptions. The challenger reduces three-year present cost by \ngn{69,752.07}.
+\end{finalanswer}
+
+
+
+\chapter{Inflation and Economic Risk}
+\label{ch:inflation}
+\slides{68 to 73}
+
+\section{General inflation and real purchasing power}
+Inflation is a sustained increase in the general price level. A rise in the price of one spare part is not sufficient evidence of general inflation. The price of a specific input may rise faster or slower than the general index. At constant inflation $f$, divide nominal Year $t$ money by $(1+f)^t$ to express it in base-date purchasing power. For a future cost that follows general prices, multiply its base-date cost by $(1+f)^t$ to estimate its nominal amount.
+
+\begin{example}
+Find the purchasing power, in base-date naira, of a fixed \ngn{100} received after one year at 12\% inflation.
+\end{example}
+\Solution
+Deflate the fixed nominal sum by the new price index factor: $100/1.12=89.285714$.
+\Verify
+A basket costing \ngn{100} at the base date will cost \ngn{112}. The amount received buys $100/112$ of that basket, which amounts to \ngn{89.29} worth of the original basket to the nearest kobo.
+\begin{finalanswer}
+\FinalAnswerLabel The Year 1 receipt has purchasing power of about \ngn{89.29} at base-date prices.
+\end{finalanswer}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/purchasing.png}
+\caption{A fixed nominal NGN 100 loses purchasing power under the hypothetical 12\% annual rate. The graph is not a forecast.}
+\end{figure}
+
+\section{Nominal and real rates}
+If $i_n$ is an annual rate expressed in current money and $i_r$ in constant purchasing power, consistency of growth factors requires
+\[
+ 1+i_n=(1+i_r)(1+f),\qquad i_r=\frac{1+i_n}{1+f}-1.
+\]
+Discount nominal flows with a nominal rate, and real flows with a real rate. The equivalence follows period by period because $CF_t^{\mathrm{nom}}=CF_t^{\mathrm{real}}(1+f)^t$. Specific price escalation should still be modelled when an input does not follow general inflation. State the pricing date and distinguish observed quotations from forecast assumptions.
+
+\begin{example}
+A project has an 18\% nominal annual return when inflation is 12\% per year. Find the real return.
+\end{example}
+\Solution
+Divide the growth factors: $i_r=1.18/1.12-1=0.05357143$.
+\Verify
+An initial nominal \ngn{100} becomes \ngn{118}. A basket of unchanged purchasing power costs \ngn{112}, leaving \ngn{6} in Year 1 money. Its real gain relative to the basket is $6/112=0.05357143$.
+\begin{finalanswer}
+\FinalAnswerLabel Real return is about 5.36\% per year. Simply subtracting the rates gives 6\%, which is only an approximation.
+\end{finalanswer}
+
+\section{Currency exposure, risk and scenarios}
+For a US dollar quote $U$ and a rate $x$ in NGN per USD, the local cost is $Ux$. A larger $x$ raises the local cost of a fixed foreign bill. Record the quote currency and date, then model different rates, logistics and any relevant duties. A quote in USD per NGN must be inverted before using this multiplication.
+
+\begin{example}
+An imported pump component costs USD 1,000. At hypothetical rates of 1,300 and 1,500 NGN per USD, find the local costs and the increase. Ignore freight and customs.
+\end{example}
+\Solution
+Multiply foreign price by the rate. The local costs are \ngn{1,300,000} and \ngn{1,500,000}. The rise is \ngn{200,000}, or $100(200{,}000/1{,}300{,}000)=15.38\%$ rounded.
+\Verify
+The rate rises by 200 NGN per USD. Applying the difference to USD 1,000 gives \ngn{200,000} directly. Because the foreign amount is fixed, the cost rises by the same fraction as the exchange rate, $200/1{,}300$.
+\begin{finalanswer}
+\FinalAnswerLabel The local bill rises from \ngn{1,300,000} to \ngn{1,500,000}, an increase of \ngn{200,000} or about 15.38\%.
+\end{finalanswer}
+
+\clearpage
+\section{Sensitivity and scenario analysis}
+\begin{inlinefigure}
+\centering
+\includegraphics[width=0.90\linewidth]{figures/scenarios.png}
+\caption{The deck's hypothetical annual running costs under three scenario assumptions. Lower costs are favourable for equivalent service.}
+\end{inlinefigure}
+
+Risk describes outcomes for which credible probabilities can be assigned; uncertainty includes cases in which they cannot. One-way sensitivity varies one input and holds the others fixed. In scenario analysis, change a coherent set of inputs together. Where credible probabilities $p_j$ are supplied, with $\sum p_j=1$, the expected result is $\sum p_j X_j$. Without probabilities, a best, base and worst case comparison is a range of conditional outcomes, not a probability-weighted estimate.
+
+
+
+\chapter{Engineering Economic Applications}
+\slides{74 to 81}
+
+\section{Integrated appraisal and reporting}
+For a project, specify the required service and study period; estimate capital, operating and terminal items; arrange them as dated net flows; evaluate the measures relevant to the decision; then report the choice, the basis and the uncertainties. Confirm capital availability separately from economic desirability. A positive NPV does not guarantee that the organisation can finance the initial outlay.
+
+A decision memorandum states the requirement, alternatives and exclusions; gives the study period, cash-flow basis, rate, sources and calculation method; then reports a recommendation and the conditions that would reverse it. Label hypothetical figures, record the origin and quotation date of real prices, and document team contributions to the evidence and calculations. For a Nigerian equipment decision, test exchange-rate exposure, fuel price, maintenance and parts availability against measured duty and downtime.
+
+\section{Power supply for a workshop}
+The slide deck gives a qualitative comparison of diesel and solar with battery storage. The numerical case below extends it using illustrative values. First check that both designs can serve the same load, required operating hours and reliability. Equal rated power alone is insufficient. Check energy delivered, uptime and battery autonomy at the design duty, and consider fuel delivery, emissions, space and battery replacement.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.88\linewidth]{figures/power_sketch.png}
+\caption{Conceptual diesel and solar with battery supply paths. Each alternative must independently serve the same specified workshop load.}
+\end{figure}
+
+\clearpage
+\begin{example}
+Compare five-year present costs of two power supplies at 10\%. In NGN millions, diesel costs $2.00$ initially and $1.05$ annually, with terminal salvage $0.20$. Solar with battery costs $4.50$ initially and $0.24$ annually; battery replacement costs $0.80$ at the end of Year 3, and terminal salvage is $0.45$. Find the annual diesel operating cost that would make the two options tie.
+\end{example}
+\begin{assumptionbox}
+\AssumptionLabel Both options meet the same service and reliability requirements. Amounts and the discount rate are on a consistent money basis. Routine cash payments occur at year-end. Costs are positive and sale receipts reduce cost. Taxes and nonmonetised impacts are excluded from the cost computation.
+\end{assumptionbox}
+\Solution
+Discount each cost at its own date and subtract salvage. In NGN millions,
+\begin{align*}
+ PC_{\mathrm{diesel}}&=2.00+1.05\pa{0.10}{5}-0.20(1.10)^{-5}=5.85614184,\\
+ PC_{\mathrm{solar}}&=4.50+0.24\pa{0.10}{5}+0.80(1.10)^{-3}-0.45(1.10)^{-5}\\
+ &=5.73142607.
+\end{align*}
+Let $x$ be diesel's annual cost in NGN millions. The cost equality is $2.00+x(P/A,10\%,5)-0.20(1.10)^{-5}=5.73142607$, giving $x=1.01710029$ to eight decimal places.
+
+\Verify
+Construct the year-by-year difference, diesel cost less solar cost. At Years 0 through 5 the differences in NGN millions are $-2.50$, $+0.81$, $+0.81$, $+0.01$, $+0.81$, $+1.06$. Rolling these to Year 5 yields $+0.200856$ million; converting back to Year 0 gives \ngn{124,715.77}. To erase that gap, the equivalent annual reduction in diesel operating cost is $0.124715773/3.790786769=0.032899707$ million. Deducting it from $1.05$ confirms the tie cost.
+\begin{finalanswer}
+\FinalAnswerLabel Present cost is \ngn{5,856,141.84} for diesel and \ngn{5,731,426.07} for solar with battery. Choose solar on the stated basis. Diesel would be cheaper below about \ngn{1,017,100.29} in annual operating cost with all other assumptions unchanged.
+\end{finalanswer}
+\begin{remark}
+The ranking is sensitive to diesel operating cost. A procurement recommendation should use comparable load and uptime evidence and recent fuel, battery and exchange-rate assumptions. A least-cost result also does not remove safety or environmental obligations.
+\end{remark}
+
+\section{Reading basis}
+The primary source is the supplied 81-slide \textit{GET 303 Engineering Economics} deck for 2026/2027, including the embedded charts and speaker-note marking guidance. The chapter references use physical slide numbers in the uploaded presentation. Charts are redrawn or simplified from the course concepts and example data. Effective-rate conversion, annuity factors, the numerical defender and challenger case, and the numerical power-supply case are supplemental applications of standard engineering-economy methods. The deck lists the following further readings:
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+\item L. Blank and A. Tarquin, \textit{Engineering Economy}, ninth edition, McGraw Hill.
+\item C. S. Park, \textit{Fundamentals of Engineering Economics}, fourth edition, Pearson.
+\item OpenStax, \href{https://openstax.org/details/books/principles-economics-3e}{\textit{Principles of Economics 3e}}, Rice University.
+\item MIT OpenCourseWare, \href{https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/}{\textit{1.011 Project Evaluation}}.
+\end{itemize}
+
+\chapter{Formula and Exam Reference}
+
+\section{Core formula sheet}
+Use one cash-flow sign convention, one base date and one currency basis throughout an appraisal. Specify what each symbol means before substituting.
+
+\begin{center}
+\begin{tabular}{@{}p{0.25\linewidth}p{0.67\linewidth}@{}}
+\toprule
+Problem type & Relation and condition \\
+\midrule
+Cost, revenue, profit & $TC=FC+vQ$, $AC=FC/Q+v$ for $Q>0$, $TR=pQ$, $\pi=(p-v)Q-FC$. \\
+Dated and cumulative flow & $CF_t=R_t-E_t$, $S_t=\sum_{k=0}^{t}CF_k$ without discounting. \\
+Simple interest & $I=Pin$ and $F=P(1+in)$. \\
+Compound single amount & $F=P(1+i)^n$, $P=F(1+i)^{-n}$. \\
+Uniform year-end series & $P=A[1-(1+i)^{-n}]/i$; use $P=nA$ at $i=0$. \\
+Net present value & $\mathrm{NPV}=\sum_{t=0}^n CF_t(1+i)^{-t}$. Include $CF_0$. \\
+Present cost & $PC=C_0+\sum_{t=1}^n C_t(1+i)^{-t}-S_n(1+i)^{-n}$ for positive cost magnitudes and salvage $S_n$. \\
+Public appraisal & $B/C=PV(B)/PV(C)$ if $PV(C)>0$. Net benefit is $PV(B)-PV(C)$. \\
+Break-even & $Q^*=FC/(p-v)$ when $p>v$ and $FC>0$. Sales at this point: $pQ^*$. \\
+Simple payback & Equal receipts: $C_0/A$ if interpolation is appropriate. Otherwise cumulate and find the first recovery date. \\
+Fractional payback & $(k-1)+U_{k-1}/CF_k$ for uniform positive receipt within recovery year $k$, where $U_{k-1}$ is the amount still unrecovered. \\
+Simple annual ROI & $100\times$ annual accounting profit divided by the stated investment base, as a percentage. \\
+Straight-line depreciation & $D=(C-S)/n$, $BV_t=C-tD$. Here $S$ is estimated salvage. \\
+Inflation adjustment & $CF_t^{\mathrm{real}}=CF_t^{\mathrm{nom}}/(1+f)^t$ and $1+i_n=(1+i_r)(1+f)$. \\
+Exchange-rate cost & Local cost $=U x$, where $U$ is the foreign-currency amount and $x$ is local currency per unit of foreign currency. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Units, scales and rate conversions}
+\begin{center}
+\begin{tabular}{@{}p{0.25\linewidth}p{0.67\linewidth}@{}}
+\toprule
+Input & Conversion or unit check \\
+\midrule
+Naira and kobo & 1 NGN equals 100 kobo. NGN 1,000 equals one thousand; NGN 1,000,000 equals one million. \\
+Percentage & Divide by 100 for calculations: 12\% becomes $0.12$. Multiply a decimal rate by 100 to report the percent number. \\
+Calendar period & One year contains 12 months or 4 quarters. For $m$ equal periods per year over $T$ years, $n=mT$. \\
+Nominal compounding quote $j$ & $i_p=j/m$; annual effective rate $=(1+i_p)^m-1$. \\
+Effective annual rate $i_a$ & Equivalent periodic rate $=(1+i_a)^{1/m}-1$. Dividing $i_a$ by $m$ is generally not equivalent. \\
+Output and contribution & Fixed cost in NGN/month divided by contribution in NGN/unit yields units/month. \\
+Foreign currency & Multiply USD by NGN/USD to obtain NGN; invert a USD/NGN rate before multiplying. \\
+Price bases & Align base date and price basis before comparing amounts. Use nominal with nominal, and real with real. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{What to show in an examination}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+\item Name the requested quantity and use the model that measures it. An output threshold is break-even; a recovery date is payback; value added at a date is NPV.
+\item Draw a timeline or make a cash-flow table for a multi-year problem. Mark Year 0, payment signs, operating periods and the terminal receipt or cost.
+\item Record consistency conditions: equal service for a cost-only choice, rate per period, cash timing and treatment of inflation or exchange rates where relevant.
+\item Write the governing equation, substitute with units, retain working precision, and round only the reported result.
+\item State a decision and what it depends on. Check the result by reversing the calculation, testing an equivalent date, or solving from an independent cost or cash-flow viewpoint.
+\end{enumerate}
+
+\chapter{Model Questions and Worked Answers}
+
+The 52 questions below are adapted from the thirteen weekly model-question slides. Mark values follow the deck. For each numerical answer, a second calculation or an independent check is shown. For a graph question, reproduce and label the axes, curves and relevant points rather than copying the figure caption alone.
+
+\section{Week 1: Introduction}
+\slides{7}
+\question{1}{Define engineering economics and give four applications.} \exammarks{6}
+Engineering economics systematically compares dated costs and benefits of technically feasible alternatives. Applications include project justification during planning, selection among feasible designs, energy and maintenance decisions during operation, and a repair or replacement decision at renewal.
+
+\question{2}{Explain scarcity, opportunity cost and efficiency.} \exammarks{6}
+Scarcity exists when the resources needed for competing uses exceed availability, as when one budget cannot fund both generator repair and laboratory renewal. Opportunity cost is the value of the best feasible use forgone, here the laboratory renewal if it is the next best use. Productive efficiency means meeting a specified duty with the least practicable inputs, such as choosing a compliant pump that delivers the required volume per day using less energy.
+
+\question{3}{Outline the five decision stages.} \exammarks{5}
+Define the need and performance constraints; identify feasible alternatives; estimate dated cash flows; compare on a common service, time and valuation basis; recommend and document the choice, key assumptions and risks.
+
+\begin{example}[Question 4]
+Find the undiscounted three-year repair and replacement costs for the campus pump. Repair is \ngn{480,000} plus \ngn{190,000} per year; replacement is \ngn{960,000} plus \ngn{60,000} per year. State two limitations. \exammarks{8}
+\end{example}
+\Solution
+All annual payments are added to the initial cost. In NGN thousands, repair gives $480+190+190+190=1{,}050$ and replacement gives $960+60+60+60=1{,}140$. No time value is allowed for, and unequal downtime or reliability could change the recommendation.
+\Verify
+Compute only the incremental change: the replacement premium is 480 and its three years of operating savings total $3(190-60)=390$, leaving a 90 cost disadvantage in NGN thousands.
+\begin{finalanswer}
+\FinalAnswerLabel Repair: \ngn{1,050,000}; replace: \ngn{1,140,000}. Repair saves \ngn{90,000} if service is equivalent and discounting is ignored.
+\end{finalanswer}
+
+\section{Week 2: Fundamental principles}
+\slides{13}
+\question{1}{Explain scarcity with two engineering uses of one budget.} \exammarks{5}
+A department might use a limited capital budget for either a more reliable generator or a workshop equipment upgrade. If the budget cannot cover both, choosing one gives up the service or productivity benefits offered by the other.
+
+\question{2}{Distinguish opportunity cost from sunk cost.} \exammarks{6}
+Opportunity cost is the return from the best feasible alternative sacrificed, such as today's sale proceeds given up by retaining a machine. Sunk cost is an unrecoverable past expenditure, such as that machine's original purchase payment. The sale proceeds matter for a forward comparison; the prior payment does not.
+
+\question{3}{Sketch and label demand, supply and equilibrium.} \exammarks{6}
+Use Figure~\ref{fig:market} as the model. Put price on the vertical axis and quantity on the horizontal. Draw downward sloping demand and upward sloping supply. Label their intersection $E$, and project to both axes to show equilibrium price $P_e$ and quantity $Q_e$. At $E$, willing purchases match units offered.
+
+\begin{example}[Question 4]
+A workshop sells 150 units at \ngn{9,000} each. Fixed cost is \ngn{280,000} and variable cost is \ngn{4,500} per unit. Find operating profit. \exammarks{8}
+\end{example}
+\Solution
+Profit is sales revenue less total cost. In NGN thousands, $TR=150(9)=1{,}350$, $TC=280+150(4.5)=955$, and $\pi=1{,}350-955=395$.
+\Verify
+Select the contribution method: 150 units each leave \ngn{4,500} after variable costs. Their \ngn{675,000} total contribution less \ngn{280,000} fixed cost gives \ngn{395,000}.
+\begin{finalanswer}
+\FinalAnswerLabel Operating profit is \ngn{395,000} for the stated period.
+\end{finalanswer}
+
+\section{Week 3: Engineering costs}
+\slides{19}
+\question{1}{Classify costs on four bases and give examples.} \exammarks{8}
+By behaviour, workshop rent is fixed whereas material per part is variable. By traceability, a job's steel is direct whereas shared security is indirect. By decision relevance, an avoidable future repair is relevant whereas the irrecoverable purchase payment is sunk. By timing or purpose, installation is capital expenditure whereas operating electricity is recurring expenditure.
+
+\question{2}{Explain fixed and variable cost and sketch total cost.} \exammarks{6}
+Fixed cost stays constant in total over the relevant range and period. Variable cost increases with production; in the linear model the increment per unit is $v$. On cost versus output axes, draw the total cost line with intercept $FC$ and positive slope $v$, as in Figure~\ref{fig:cost}.
+
+\begin{example}[Question 3]
+Find total and average cost for $FC=\ngn{200,000}$, $v=\ngn{3,000}$ per unit and $Q=80$ units. \exammarks{6}
+\end{example}
+\Solution
+$TC=FC+vQ=200{,}000+3{,}000(80)=440{,}000$ NGN. Divide by 80 for average cost of \ngn{5,500} per unit.
+\Verify
+The fixed allocation is \ngn{2,500} per unit. Adding \ngn{3,000} per unit independently gives \ngn{5,500}; pricing all output at that average recovers \ngn{440,000} of total cost.
+\begin{finalanswer}
+\FinalAnswerLabel Total cost is \ngn{440,000}; average cost is \ngn{5,500} per unit.
+\end{finalanswer}
+
+\question{4}{Distinguish capital and operating costs and explain life-cycle cost.} \exammarks{6}
+Capital cost is associated with acquiring or improving an asset, for example the installed price of a lathe. Operating cost arises in use, for example electricity and lubrication. Life-cycle cost brings acquisition, recurring operation, renewal and terminal cash consequences to a common date and can reverse an initial-price ranking.
+
+\section{Week 4: Cash flow}
+\slides{25}
+\question{1}{Define cash flow and give inflow and outflow examples.} \exammarks{6}
+A cash flow is a project receipt or payment at a stated date. Examples of inflows are a service receipt and salvage proceeds. Examples of outflows are installation and planned maintenance payments. Use signs from the viewpoint of the project owner.
+
+\question{2}{Prepare a cash-flow table for purchase and annual maintenance.} \exammarks{8}
+Use $C_0$ for the initial installed price, $M_t$ for each maintenance payment, $S$ for terminal salvage if specified, and $n$ for life. The question gives no cash amounts; the following schedule keeps every amount explicit rather than inventing them. Annual rows are assumed to fall at year-end.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Year & Inflow & Outflow magnitude & Signed net flow \\
+\midrule
+0 & 0 & $C_0$ & $-C_0$ \\
+$t=1,\ldots,n-1$ & 0 & $M_t$ & $-M_t$ \\
+$n$ & $S$ & $M_n$ & $S-M_n$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Set $S=0$ if there is no salvage. If actual costs are given, substitute them in the appropriate rows and keep the outflow sign only in the net column.
+
+\question{3}{Draw the diagram for a 500,000 NGN outlay and 200,000 NGN yearly receipts.} \exammarks{6}
+Place the outlay below the axis at Year 0 and the three equal receipts above it at Years 1, 2 and 3.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.86\linewidth]{figures/practice_cashflow.png}
+\caption{The cash flows in Week 4, Questions 3 and 4, in NGN thousands.}
+\end{figure}
+
+\begin{example}[Question 4]
+Find the Year 3 cumulative balance for Question 3 and state one limitation. \exammarks{5}
+\end{example}
+\Solution
+Cumulative net cash is the running undiscounted sum. In NGN thousands it is $-500$, $-300$, $-100$ and $+100$ at Years 0 through 3.
+\Verify
+Gross receipts total $3(200)=600$ in NGN thousands. The excess over the initial payment of 500 is 100, confirming the last balance. It does not measure value added at a discount rate.
+\begin{finalanswer}
+\FinalAnswerLabel The balance is positive \ngn{100,000} at the end of Year 3, without discounting.
+\end{finalanswer}
+
+\section{Week 5: Interest}
+\slides{31}
+\question{1}{Define principal, interest and rate. Contrast the two models.} \exammarks{6}
+Principal is the initial amount invested or borrowed. Interest is the amount paid or earned for use of capital. The interest rate is a percentage of the relevant capital per period. Simple interest uses original principal only; compound interest uses the accumulated balance.
+
+\question{2}{Derive the simple-interest amount.} \exammarks{5}
+Each of $n$ periods earns the same $Pi$ on original principal $P$, giving $I=nPi$. The amount at the end is principal plus interest, $F=P+I=P(1+in)$.
+
+\begin{example}[Questions 3 and 4]
+Find the amount on \ngn{500,000} at 8\% per year over four years under simple interest and under annual compounding. \exammarks{6 and 8}
+\end{example}
+\Solution
+Simple accumulation gives $500{,}000[1+0.08(4)]=660{,}000$ NGN. Compounding gives $500{,}000(1.08)^4=680{,}244.48$ NGN.
+\Verify
+Four simple-interest credits of \ngn{40,000} add \ngn{160,000} to the principal. With compounding, balances in NGN are 540,000, 583,200, 629,856 and 680,244.48. The Year 4 credit is 8\% of 629,856, or \ngn{50,388.48}.
+\begin{finalanswer}
+\FinalAnswerLabel Question 3: \ngn{660,000}. Question 4: \ngn{680,244.48}.
+\end{finalanswer}
+
+\section{Week 6: Time value of money}
+\slides{37}
+\question{1}{Explain time value and give two reasons to use it.} \exammarks{6}
+Money now can earn a return before a later date, so equal amounts at different dates normally have different values at a positive rate. Using time value compares scheduled outlays and benefits on a common valuation date and tests whether future flows compensate for committing funds now instead of earning the stated benchmark return.
+
+\begin{example}[Questions 2, 3 and 4]
+At 10\% annually, find (2) the Year 2 value of \ngn{800,000} now, (3) the present value of \ngn{1,331,000} in Year 3, and (4) the present value of \ngn{100,000} at each of the next two year-ends. \exammarks{6, 6 and 8}
+\end{example}
+\Solution
+Use accumulation forward and discounting backward. In NGN,
+\begin{align*}
+ F_2&=800{,}000(1.10)^2=968{,}000,\\
+ P_3&=1{,}331{,}000/(1.10)^3=1{,}000{,}000,\\
+ P_{\mathrm{series}}&=100{,}000/1.10+100{,}000/1.21=173{,}553.72\quad\text{(rounded)}.
+\end{align*}
+\Verify
+For Question 2, annual credits of \ngn{80,000} and \ngn{88,000} give the required balance. For Question 3, the ledger starting at NGN 1 million closes at 1.10, 1.21 and finally 1.331 million. For Question 4, the two receipts are worth \ngn{210,000} at Year 2. Discounting this single sum verifies the present value.
+\begin{finalanswer}
+\FinalAnswerLabel Question 2: \ngn{968,000} at Year 2. Question 3: \ngn{1,000,000} today. Question 4: \ngn{173,553.72} today.
+\end{finalanswer}
+
+
+\section{Week 7: Investment appraisal}
+\slides{43}
+\question{1}{Define capital investment and classify its cash flows.} \exammarks{6}
+Capital investment is a present commitment of funds to an asset or project expected to provide future service. Initial flows include purchase and installation, operating flows include net revenues or cost savings, and terminal flows include resale proceeds less any disposal cost.
+
+\question{2}{Explain present worth and the need for a common date.} \exammarks{6}
+Choose a study period and a rate per period. Identify the dated receipts and payments, discount each signed net flow to Year 0, and sum them. A common date is needed because each amount has a different opportunity to earn interest before or after that date.
+
+\begin{example}[Question 3]
+At 10\%, evaluate a project that costs \ngn{600,000} now and pays \ngn{300,000} at each of the next three year-ends. \exammarks{10}
+\end{example}
+\Solution
+Use the present equivalent of the uniform series less the initial outlay:
+\[
+ \mathrm{NPV}=-600{,}000+300{,}000\pa{0.10}{3}=146{,}055.60\ \text{NGN, rounded}.
+\]
+\Verify
+At Year 3, the receipts build to $300{,}000(1.21+1.10+1)=993{,}000$ NGN, and the outlay to $600{,}000(1.331)=798{,}600$ NGN. The difference of \ngn{194,400} at Year 3 is worth \ngn{146,055.60} today.
+\begin{finalanswer}
+\FinalAnswerLabel $\mathrm{NPV}=+146{,}055.60$ NGN. Accept financially at 10\% if independent and otherwise feasible.
+\end{finalanswer}
+
+\question{4}{State the NPV rule for an independent investment.} \exammarks{4}
+At the required rate, a positive NPV exceeds the requirement, a negative NPV fails it, and zero exactly meets it. Acceptance also requires technical and other applicable constraints to be met.
+
+\section{Week 8: Comparison of alternatives}
+\slides{49}
+\question{1}{Differentiate mutually exclusive and independent options.} \exammarks{6}
+Mutually exclusive options compete for one choice, as two substitute pumps for the same duty. Independent projects can each proceed without requiring rejection of the other, subject to capital or other practical constraints.
+
+\question{2}{List four relevant costs for comparing pumping systems.} \exammarks{4}
+Installed acquisition cost, electricity, routine maintenance, and net disposal cost or resale proceeds. Include them for a common service period with dates and signs.
+
+\begin{example}[Question 3]
+Benefits have a present value of \ngn{1.5 million}; costs have a present value of \ngn{1.2 million}. Find and interpret the benefit-to-cost ratio. \exammarks{6}
+\end{example}
+\Solution
+The ratio uses benefits in the numerator and positive cost in the denominator: $B/C=1.5/1.2=1.25$.
+\Verify
+The net monetised benefit is \ngn{300,000}, exactly one quarter of the \ngn{1.2 million} cost. Hence benefits are cost plus 25\% of cost, or 1.25 times cost.
+\begin{finalanswer}
+\FinalAnswerLabel $B/C=1.25$; every NGN 1 of discounted cost yields NGN 1.25 in discounted monetised benefits. Unpriced effects still require assessment.
+\end{finalanswer}
+
+\question{4}{Why might the cheapest purchase be less economical?} \exammarks{6}
+It may use more energy, need more costly repairs and downtime, and have a shorter service life that requires earlier replacement. Terminal resale or disposal value can further change the ranking.
+
+\section{Week 9: Break-even}
+\slides{55}
+\question{1}{Define break-even and give its planning use.} \exammarks{5}
+It is the sales level at which total revenue equals total operating cost. It gives a minimum no-loss threshold to compare against expected market demand and operating capacity.
+
+\question{2}{Derive the break-even formula.} \exammarks{6}
+Set $TR=pQ$ equal to $TC=FC+vQ$. Collect output terms to get $(p-v)Q=FC$. At $p>v$ and $FC>0$, the positive solution is $Q^*=FC/(p-v)$.
+
+\begin{example}[Question 3]
+Fixed cost is \ngn{400,000}, price \ngn{10,000} per unit and variable cost \ngn{6,000} per unit. Find break-even output. \exammarks{6}
+\end{example}
+\Solution
+The contribution is \ngn{4,000} per unit. Hence $Q^*=400{,}000/4{,}000=100$ units.
+\Verify
+At 100 units, $TR=100(10{,}000)=1{,}000{,}000$ NGN and $TC=400{,}000+100(6{,}000)=1{,}000{,}000$ NGN. Operating profit is zero.
+\begin{finalanswer}
+\FinalAnswerLabel Break-even is 100 units in the period to which the given fixed cost applies.
+\end{finalanswer}
+
+\question{4}{Sketch and interpret a break-even chart.} \exammarks{8}
+Use Figure~\ref{fig:break} as the model. Put sales volume horizontally and money vertically. The revenue line has slope $p$ and zero intercept. The total cost line has slope $v$ and intercept $FC$. Label their intersection $Q^*$ and $pQ^*$. To its left, the vertical gap represents loss; to its right it represents profit within the relevant range.
+
+\section{Week 10: Payback and profitability}
+\slides{61}
+\question{1}{Define payback and give two strengths and two limits.} \exammarks{6}
+Simple payback is the time for cumulative undiscounted net receipts to recover the initial outlay. It is easy to compute and indicates the time that capital remains unrecovered. It ignores time value and the receipts or costs after recovery.
+
+\begin{example}[Question 2]
+Equipment costs \ngn{1,000,000} and saves \ngn{250,000} net each year. Find simple payback. \exammarks{6}
+\end{example}
+\Solution
+With level receipts through recovery, $C_0/A=1{,}000{,}000/250{,}000=4$ years.
+\Verify
+Under the end-of-year convention, the outstanding balance falls to \ngn{250,000} at Year 3. The fourth payment clears it, earlier balances being negative.
+\begin{finalanswer}
+\FinalAnswerLabel Simple payback is four years if the savings continue through Year 4.
+\end{finalanswer}
+
+\begin{example}[Question 3]
+Find simple annual ROI on accounting profit of \ngn{180,000} per year and a stated investment base of \ngn{900,000}. \exammarks{6}
+\end{example}
+\Solution
+Divide annual net accounting profit by the given base and express it as a percentage: $100(180{,}000/900{,}000)=20$.
+\Verify
+The investment contains nine amounts of \ngn{100,000}. Distributing the annual accounting profit equally across them gives \ngn{20,000} on each \ngn{100,000}, confirming NGN 20 per NGN 100 each year.
+\begin{finalanswer}
+\FinalAnswerLabel Simple annual ROI is 20\% on the investment base specified.
+\end{finalanswer}
+
+\question{4}{Why can shorter payback be inferior?} \exammarks{5}
+A project can recover quickly and then generate little further value or incur a large disposal bill. A slower-recovery project can have larger discounted later gains and hence higher NPV. For mutually exclusive choices, payback is a secondary screen unless it is an explicit binding constraint.
+
+\section{Week 11: Depreciation and replacement}
+\slides{67}
+\question{1}{Define depreciation and explain three causes of value decline.} \exammarks{6}
+Accounting depreciation allocates an asset's depreciable amount over its useful life. Physical wear reduces performance during use, corrosion or calendar ageing can damage assets even when idle, and newer technology can make a functioning asset economically obsolete. These mechanisms reduce usefulness or market value; the book charge follows the adopted accounting method.
+
+\begin{example}[Questions 2 and 3]
+A machine costs \ngn{800,000}, with \ngn{100,000} salvage after seven years. Find its annual straight-line depreciation and Year 4 book value. \exammarks{6 and 6}
+\end{example}
+\Solution
+Depreciable amount is \ngn{700,000}. Apply $D=(C-S)/n$ and $BV_t=C-tD$: $D=700{,}000/7=100{,}000$ NGN per year, and $BV_4=800{,}000-4(100{,}000)=400{,}000$ NGN.
+\Verify
+At the end of Year 4, three sevenths of the \ngn{700,000} depreciable base remains. This is \ngn{300,000}; adding \ngn{100,000} salvage gives \ngn{400,000}. Seven equal charges plus salvage recover the original basis.
+\begin{finalanswer}
+\FinalAnswerLabel Question 2: \ngn{100,000} per year. Question 3: \ngn{400,000} at the end of Year 4.
+\end{finalanswer}
+
+\question{4}{Explain sunk and relevant future costs in replacement.} \exammarks{6}
+The defender's historical purchase is sunk because the choice today cannot recover or change it. Avoidable energy, repairs, downtime, disposal and future acquisition costs are relevant if they differ. The defender's market value now is also relevant as a receipt lost by keeping it.
+
+\section{Week 12: Inflation and risk}
+\slides{73}
+\question{1}{Define inflation and purchasing power.} \exammarks{6}
+Inflation is a sustained increase in the general price level. Purchasing power is the basket of goods and services a sum can buy. A single product's price may increase due to a sector-specific shortage, even without a rise in the general index.
+
+\begin{example}[Question 2]
+At 10\% assumed inflation, what is the Year 1 purchasing power of nominal \ngn{100} in base-date money? \exammarks{5}
+\end{example}
+\Solution
+Divide by the price-index factor: $100/1.10=90.909091$ base-date NGN.
+\Verify
+A base-date basket costing \ngn{100} will cost \ngn{110}. The fixed receipt buys ten elevenths of the basket, worth about \ngn{90.91} in base-date money.
+\begin{finalanswer}
+\FinalAnswerLabel About \ngn{90.91} in base-date purchasing power.
+\end{finalanswer}
+
+\begin{example}[Question 3]
+Find the local cost of a USD 2,000 component at 1,400 and 1,600 NGN per USD. \exammarks{6}
+\end{example}
+\Solution
+Multiply the USD amount by each NGN-per-USD quote. The two bills are \ngn{2,800,000} and \ngn{3,200,000}.
+\Verify
+The rate difference of 200 NGN per USD on USD 2,000 adds \ngn{400,000} to the first bill. Also, dividing each naira bill by its own rate recovers USD 2,000.
+\begin{finalanswer}
+\FinalAnswerLabel The bills are \ngn{2,800,000} and \ngn{3,200,000}. The increase is \ngn{400,000}.
+\end{finalanswer}
+
+\question{4}{Differentiate risk and uncertainty; explain one-way sensitivity.} \exammarks{6}
+Risk involves outcomes with defensible probability estimates. Under deeper uncertainty, such estimates may be unavailable. One-way sensitivity changes one input at a time, for example the fuel price, while holding utilisation and other inputs fixed, then recalculates the decision measure.
+
+\section{Week 13: Applications}
+\slides{79}
+\question{1}{Outline five stages of an engineering appraisal.} \exammarks{5}
+Specify service and constraints; estimate capital, operating and terminal effects; construct dated cash flows; evaluate on a common basis with the appropriate method; recommend and report the assumptions and risks.
+
+\question{2}{Compare diesel and solar with battery storage on four criteria.} \exammarks{8}
+First, compare delivered energy and reliability at the required load, accounting for refuelling and battery autonomy. Second, compare installed capital cost at a common price date. Third, compare routine expenditure, including diesel fuel, servicing and electrical maintenance. Fourth, compare scheduled renewals and terminal proceeds over the same study period, including battery replacement and residual value. Account for emissions and site constraints in the recommendation where material.
+
+\question{3}{Explain three potential uncertainties in a Nigerian equipment investment.} \exammarks{6}
+Exchange-rate movements can change the naira cost of imported machinery or spares. Fuel-price and supply changes affect energy cost or service continuity. Supplier lead times and parts availability can lengthen downtime and raise repair costs. Record the assumptions, vary the influential inputs, and show whether the choice changes.
+
+\begin{example}[Question 4]
+A workshop has \ngn{300,000} fixed cost, price of \ngn{7,500} and variable cost of \ngn{4,500} per unit. Find and interpret break-even. \exammarks{6}
+\end{example}
+\Solution
+Use $Q^*=FC/(p-v)$. The contribution is \ngn{3,000} per unit, so $Q^*=300{,}000/3{,}000=100$ units.
+\Verify
+At 100 units, revenue is \ngn{750,000}. Fixed cost plus \ngn{450,000} variable cost also totals \ngn{750,000}, leaving zero profit.
+\begin{finalanswer}
+\FinalAnswerLabel Break-even is 100 units in the stated cost period. Fewer units imply loss and more imply profit within the applicable range.
+\end{finalanswer}
+\end{document}
