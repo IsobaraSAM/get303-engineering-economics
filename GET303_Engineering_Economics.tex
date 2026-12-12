@@ -121,7 +121,6 @@
 \setlength{\intextsep}{9pt plus 2pt minus 2pt}
 \renewcommand{\arraystretch}{1.18}
 \newcommand{\ngn}[1]{\mbox{NGN~#1}}
-\newcommand{\slides}[1]{\par\small{\textit{Course slide reference: #1.}}\normalsize\smallskip\par}
 \newcommand{\question}[2]{\par\smallskip\noindent\textbf{#1. #2}\enspace\ignorespaces}
 \newcommand{\exammarks}[1]{\textit{(#1 marks).}}
 \newcommand{\pa}[2]{\left(\frac{1-(1+#1)^{-#2}}{#1}\right)}
@@ -157,30 +156,37 @@
 \clearpage
 
 \chapter{Introduction to Engineering Economics}
-\slides{2 to 7}
 
-These notes follow the thirteen teaching weeks in the supplied GET 303 slide deck. The model questions at the end come from the deck's weekly review slides, with worked answers. They are tutorial and examination practice questions, not a past paper. All monetary examples are hypothetical. NGN denotes Nigerian naira.
+These notes follow the thirteen teaching weeks of GET 303. The questions at the end of each chapter are the course model questions, with worked answers. Monetary amounts are in Nigerian naira, written NGN.
 
 \section{Feasibility before economic selection}
 \begin{definition}
-Engineering economics is the systematic comparison of the costs and benefits of technically feasible alternatives. It compares cash consequences at equivalent dates over a defined study period.
+Engineering economics is the application of economic principles and quantitative analysis to the evaluation of costs and benefits associated with feasible engineering alternatives.
 \end{definition}
+
+\textbf{Basis of economic comparison.} Relevant costs and benefits are estimated for defined dates, performance requirements and evaluation periods.
+
+\textbf{Areas of application.} Engineering design; capital investment; asset operation; maintenance; rehabilitation; replacement.
+
+\textbf{Principle of selection.} The preferred alternative must satisfy technical specifications, safety requirements and economic criteria.
 A design is technically feasible when it can meet the required duty, capacity, reliability, safety and applicable standards. Economic desirability asks which feasible design makes better use of scarce resources, under the stated decision criterion. A lower cost cannot make an unsafe design feasible.
 
 \begin{center}
-\begin{tabular}{@{}p{0.20\linewidth}p{0.69\linewidth}@{}}
+\begin{tabular}{@{}p{0.16\linewidth}p{0.46\linewidth}p{0.28\linewidth}@{}}
 \toprule
-Stage & Typical economic decision \\
+Engineering stage & Economic consideration & Indicative cost or value \\
 \midrule
-Planning & Decide whether expected service benefits justify the capital budget. \\
-Design & Compare material, installation and running costs of feasible designs. \\
-Operation & Compare energy and maintenance choices under the same duty. \\
-Renewal & Compare further repairs with replacement and residual value. \\
+Planning & Project justification, budget availability and expected benefits & Capital budget; expected benefit \\
+Design & Relative costs of technically acceptable designs & Material, energy and operating costs \\
+Operation & Operating efficiency and expenditure requirements & Fuel, labour and maintenance costs \\
+Renewal & Future repair, replacement and residual-value consequences & Future cost, service life and salvage \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Scarcity requires choices. Opportunity cost is the value of the best feasible use sacrificed. For a campus budget allocated to generator rehabilitation instead of laboratory computer repair, the opportunity cost is the value of the forgone repair programme if it is the next best choice. Productive efficiency means delivering a given output with the least practicable input, under the available technology and quality constraints.
+\textbf{Scarcity.} Scarcity is the condition in which available resources are insufficient to satisfy all competing requirements simultaneously. \textbf{Opportunity cost.} Opportunity cost is the value of the best feasible alternative forgone when a resource is allocated to a particular use. \textbf{Productive efficiency.} Productive efficiency is the achievement of a specified output with the minimum practicable resource input under given technology.
+
+A university has \ngn{3 million} for either generator rehabilitation or repairs to laboratory computers. Selection of one option prevents the same funds from being allocated to the other, so the opportunity cost is the value of the best alternative not selected.
 
 \clearpage
 \section{Decision process and pump case}
@@ -216,7 +222,6 @@ If repair causes additional downtime or if replacement has significant resale pr
 
 
 \chapter{Fundamental Economic Principles}
-\slides{8 to 13}
 
 \section{Scarcity and the production frontier}
 A production possibility frontier shows the greatest attainable output combinations with fixed resources and technology. Moving from A to B in Figure~\ref{fig:frontier} raises solar installations but gives up pump installations. The graph's slope measures the rate of that trade-off. A point inside the frontier is feasible but productively inefficient. A point outside is infeasible with the resources and technology assumed. Its outward reach can change with more technicians, machine hours or better technology.
@@ -266,7 +271,6 @@ The contribution left after variable cost is \ngn{5,000} per bracket, hence \ngn
 
 
 \chapter{Engineering Costs}
-\slides{14 to 19}
 
 \section{Cost classification and behaviour}
 A cost may be classified on several bases simultaneously. Steel bought for a single machine can be direct, capital and relevant to that machine's acquisition decision. Treat categories as answers to different questions.
@@ -319,7 +323,6 @@ Increasing each quoted amount by 10\% yields $495+286+198+121=1{,}100$ in NGN th
 \end{finalanswer}
 
 \chapter{Cash Flow Analysis}
-\slides{20 to 25}
 
 \section{Signs, dates and cash-flow tables}
 \begin{definition}
@@ -369,7 +372,6 @@ An undiscounted balance does not establish that an investment earns its required
 
 
 \chapter{Interest and Interest Calculations}
-\slides{26 to 31}
 
 \section{Simple and compound accumulation}
 Interest is the price of borrowing or the return for lending a principal $P$. The interest amount has currency units; the periodic rate $i$ is a fraction of the relevant capital base. If interest is simple, each of $n$ periods earns $Pi$ on the original principal, so
@@ -403,7 +405,7 @@ A period ledger credits \ngn{36,000} each year in the simple case. In the compou
 For a nominal annual quote $j$ convertible $m$ times each year, the periodic rate is $i_p=j/m$, the effective annual rate is $i_{\mathrm{eff}}=(1+j/m)^m-1$, and $n=mT$ for $T$ years. If an effective annual rate is already given, convert by $i_p=(1+i_{\mathrm{eff}})^{1/m}-1$. This convention concerns within-year compounding; Chapter~\ref{ch:inflation} uses nominal to mean unadjusted for inflation.
 
 \begin{example}
-Suppose 12\% is an annual nominal quote compounded monthly. Find the monthly rate and the annual effective rate. This example extends the deck's instruction to match rates to periods.
+Suppose 12\% is an annual nominal quote compounded monthly. Find the monthly rate and the annual effective rate. The same method covers a quoted annual rate.
 \end{example}
 \Solution
 With 12 compounding intervals, $i_p=0.12/12=0.01$, and $(1.01)^{12}-1=0.12682503$ to eight decimal places.
@@ -416,7 +418,6 @@ The quote reconstructed by adding twelve stated monthly rates is 12\%. Start a s
 
 
 \chapter{Time Value of Money}
-\slides{32 to 37}
 
 \section{Economic equivalence and single amounts}
 \begin{definition}
@@ -456,7 +457,6 @@ Move the payments forward to Year 3 instead. The first two payments earn two and
 
 
 \chapter{Investment Appraisal}
-\slides{38 to 43}
 
 \section{Relevant flows and present worth}
 Capital investment commits resources now for future service. Initial investment includes purchase, transport, installation and commissioning. Operating cash flows are project-specific receipts or savings less operating payments. Terminal cash flows include salvage, removal cost and any other project cash consequences at the study horizon.
@@ -497,7 +497,6 @@ Independent projects can be accepted separately if capital and other inputs perm
 
 
 \chapter{Economic Comparison of Alternatives}
-\slides{44 to 49}
 
 \section{Common service and life-cycle cost}
 Compare alternatives at equivalent capacity, quality, safety and reliability, over the same service horizon. If economic benefits are genuinely equivalent, minimize positive present cost. Otherwise compare all relevant costs and benefits. A bidder with lower acquisition cost can have higher fuel, downtime, maintenance or disposal costs, or lower terminal value.
@@ -544,7 +543,6 @@ A drainage recommendation should start with the required flood protection and fe
 
 
 \chapter{Break-even Analysis}
-\slides{50 to 55}
 
 \section{Derivation and decision limits}
 With fixed cost $FC>0$, selling price $p$ per unit, variable cost $v$ per unit and output sold $Q$, the contribution margin is $p-v$. Revenue equals total cost at zero operating profit:
@@ -578,7 +576,6 @@ At 120 units, revenue is \ngn{960,000} and cost is \ngn{360,000} plus \ngn{600,0
 The model assumes that $p$ and $v$ are constant, fixed costs do not step up, units made are sold in the period, and the product or product mix is unchanged. Before planning 200 monthly units, confirm demand and whether a change in shifts, overtime or capacity alters the cost function. If a threshold lies outside the relevant range or feasible capacity, solve with the applicable cost segment or report that break-even cannot be reached at that capacity. Break-even is a short-run operating measure; investment value calls for discounted cash flows.
 
 \chapter{Payback and Profitability}
-\slides{56 to 61}
 
 \section{Payback and timing conventions}
 \begin{definition}
@@ -614,7 +611,7 @@ At 3.125 years the separate cash balance calculation is $-900+850+0.125(400)=0$ 
 \end{inlinefigure}
 
 \section{Simple ROI and NPV}
-With the deck's convention, simple annual ROI is annual accounting profit divided by the stated investment base, expressed as a percentage. Other problems may specify average book investment or different profit measures. State the convention and do not replace accounting profit with a cash receipt unless the problem equates them.
+Simple annual ROI is annual accounting profit divided by the stated investment base, expressed as a percentage. Other problems may specify average book investment or different profit measures. State the convention and do not replace accounting profit with a cash receipt unless the problem equates them.
 
 \begin{center}
 \begin{tabular}{@{}p{0.17\linewidth}p{0.31\linewidth}p{0.41\linewidth}@{}}
@@ -632,7 +629,6 @@ An internal rate of return (IRR) is a discount rate at which NPV is zero. Accoun
 
 
 \chapter{Depreciation and Equipment Replacement}
-\slides{62 to 67}
 
 \section{Depreciation, book value and market value}
 \begin{definition}
@@ -666,29 +662,12 @@ Use the remaining useful life: at Year 3, two of five years of the depreciable b
 \section{Defender and challenger}
 The defender is the asset in service; the challenger is the proposed replacement. The defender's original purchase price is sunk. If the defender could be sold today, keeping it sacrifices the proceeds. Compare equal service over the same study horizon and include future repairs, energy, downtime and terminal proceeds. Either charge the defender its current market value as an opportunity cost, or credit its sale against the challenger. Do not count both treatments in the same comparison.
 
-\begin{example}
-In a supplemental replacement case, an existing asset has a current sale value of \ngn{360,000}, annual operating cost of \ngn{300,000}, and salvage of \ngn{100,000} after three years. The challenger costs \ngn{970,000} installed, with annual operating cost of \ngn{75,000} and salvage of \ngn{260,000} after three years. Use 10\% and equivalent service.
-\end{example}
-\begin{assumptionbox}
-\AssumptionLabel Operating costs occur at year-end. Income taxes, transaction charges and service differences are excluded from this teaching case.
-\end{assumptionbox}
-\Solution
-Charge the defender the sale value forgone today. Use present cost with salvage subtracted. In NGN thousands,
-\begin{align*}
- PC_{\mathrm{keep}}&=360+300\pa{0.10}{3}-100/1.331=1{,}030.92412,\\
- PC_{\mathrm{buy}}&=970+75\pa{0.10}{3}-260/1.331=961.17205.
-\end{align*}
-\Verify
-From the actual-cash viewpoint, keeping has no sale or purchase today, so its cost is \ngn{670,924.12}. Buying and selling the defender now gives a net initial outflow of \ngn{610,000} and a present cost of \ngn{601,172.05}. Subtracting today's sale value from both opportunity-cost alternatives leaves the same \ngn{69,752.07} advantage for buying.
-\begin{finalanswer}
-\FinalAnswerLabel Replace under these assumptions. The challenger reduces three-year present cost by \ngn{69,752.07}.
-\end{finalanswer}
+
 
 
 
 \chapter{Inflation and Economic Risk}
 \label{ch:inflation}
-\slides{68 to 73}
 
 \section{General inflation and real purchasing power}
 Inflation is a sustained increase in the general price level. A rise in the price of one spare part is not sufficient evidence of general inflation. The price of a specific input may rise faster or slower than the general index. At constant inflation $f$, divide nominal Year $t$ money by $(1+f)^t$ to express it in base-date purchasing power. For a future cost that follows general prices, multiply its base-date cost by $(1+f)^t$ to estimate its nominal amount.
@@ -707,7 +686,7 @@ A basket costing \ngn{100} at the base date will cost \ngn{112}. The amount rece
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.90\linewidth]{figures/purchasing.png}
-\caption{A fixed nominal NGN 100 loses purchasing power under the hypothetical 12\% annual rate. The graph is not a forecast.}
+\caption{A fixed nominal NGN 100 loses purchasing power under an assumed 12\% annual rate. The graph is not a forecast.}
 \end{figure}
 
 \section{Nominal and real rates}
@@ -732,7 +711,7 @@ An initial nominal \ngn{100} becomes \ngn{118}. A basket of unchanged purchasing
 For a US dollar quote $U$ and a rate $x$ in NGN per USD, the local cost is $Ux$. A larger $x$ raises the local cost of a fixed foreign bill. Record the quote currency and date, then model different rates, logistics and any relevant duties. A quote in USD per NGN must be inverted before using this multiplication.
 
 \begin{example}
-An imported pump component costs USD 1,000. At hypothetical rates of 1,300 and 1,500 NGN per USD, find the local costs and the increase. Ignore freight and customs.
+An imported pump component costs USD 1,000. At assumed rates of 1,300 and 1,500 NGN per USD, find the local costs and the increase. Ignore freight and customs.
 \end{example}
 \Solution
 Multiply foreign price by the rate. The local costs are \ngn{1,300,000} and \ngn{1,500,000}. The rise is \ngn{200,000}, or $100(200{,}000/1{,}300{,}000)=15.38\%$ rounded.
@@ -747,7 +726,7 @@ The rate rises by 200 NGN per USD. Applying the difference to USD 1,000 gives \n
 \begin{inlinefigure}
 \centering
 \includegraphics[width=0.90\linewidth]{figures/scenarios.png}
-\caption{The deck's hypothetical annual running costs under three scenario assumptions. Lower costs are favourable for equivalent service.}
+\caption{Annual running costs under three scenario assumptions. Lower costs are favourable for equivalent service.}
 \end{inlinefigure}
 
 Risk describes outcomes for which credible probabilities can be assigned; uncertainty includes cases in which they cannot. One-way sensitivity varies one input and holds the others fixed. In scenario analysis, change a coherent set of inputs together. Where credible probabilities $p_j$ are supplied, with $\sum p_j=1$, the expected result is $\sum p_j X_j$. Without probabilities, a best, base and worst case comparison is a range of conditional outcomes, not a probability-weighted estimate.
@@ -755,15 +734,14 @@ Risk describes outcomes for which credible probabilities can be assigned; uncert
 
 
 \chapter{Engineering Economic Applications}
-\slides{74 to 81}
 
 \section{Integrated appraisal and reporting}
 For a project, specify the required service and study period; estimate capital, operating and terminal items; arrange them as dated net flows; evaluate the measures relevant to the decision; then report the choice, the basis and the uncertainties. Confirm capital availability separately from economic desirability. A positive NPV does not guarantee that the organisation can finance the initial outlay.
 
-A decision memorandum states the requirement, alternatives and exclusions; gives the study period, cash-flow basis, rate, sources and calculation method; then reports a recommendation and the conditions that would reverse it. Label hypothetical figures, record the origin and quotation date of real prices, and document team contributions to the evidence and calculations. For a Nigerian equipment decision, test exchange-rate exposure, fuel price, maintenance and parts availability against measured duty and downtime.
+A decision memorandum states the requirement, alternatives and exclusions; gives the study period, cash-flow basis, rate, sources and calculation method; then reports a recommendation and the conditions that would reverse it. Label assumed figures, record the origin and quotation date of real prices, and document team contributions to the evidence and calculations. For a Nigerian equipment decision, test exchange-rate exposure, fuel price, maintenance and parts availability against measured duty and downtime.
 
 \section{Power supply for a workshop}
-The slide deck gives a qualitative comparison of diesel and solar with battery storage. The numerical case below extends it using illustrative values. First check that both designs can serve the same load, required operating hours and reliability. Equal rated power alone is insufficient. Check energy delivered, uptime and battery autonomy at the design duty, and consider fuel delivery, emissions, space and battery replacement.
+Diesel generation and a solar installation with battery storage are compared for the same workshop duty. First check that both designs can serve the same load, required operating hours and reliability. Equal rated power alone is insufficient. Check energy delivered, uptime and battery autonomy at the design duty, and consider fuel delivery, emissions, space and battery replacement.
 
 \begin{figure}[!htbp]
 \centering
@@ -772,32 +750,9 @@ The slide deck gives a qualitative comparison of diesel and solar with battery s
 \end{figure}
 
 \clearpage
-\begin{example}
-Compare five-year present costs of two power supplies at 10\%. In NGN millions, diesel costs $2.00$ initially and $1.05$ annually, with terminal salvage $0.20$. Solar with battery costs $4.50$ initially and $0.24$ annually; battery replacement costs $0.80$ at the end of Year 3, and terminal salvage is $0.45$. Find the annual diesel operating cost that would make the two options tie.
-\end{example}
-\begin{assumptionbox}
-\AssumptionLabel Both options meet the same service and reliability requirements. Amounts and the discount rate are on a consistent money basis. Routine cash payments occur at year-end. Costs are positive and sale receipts reduce cost. Taxes and nonmonetised impacts are excluded from the cost computation.
-\end{assumptionbox}
-\Solution
-Discount each cost at its own date and subtract salvage. In NGN millions,
-\begin{align*}
- PC_{\mathrm{diesel}}&=2.00+1.05\pa{0.10}{5}-0.20(1.10)^{-5}=5.85614184,\\
- PC_{\mathrm{solar}}&=4.50+0.24\pa{0.10}{5}+0.80(1.10)^{-3}-0.45(1.10)^{-5}\\
- &=5.73142607.
-\end{align*}
-Let $x$ be diesel's annual cost in NGN millions. The cost equality is $2.00+x(P/A,10\%,5)-0.20(1.10)^{-5}=5.73142607$, giving $x=1.01710029$ to eight decimal places.
 
-\Verify
-Construct the year-by-year difference, diesel cost less solar cost. At Years 0 through 5 the differences in NGN millions are $-2.50$, $+0.81$, $+0.81$, $+0.01$, $+0.81$, $+1.06$. Rolling these to Year 5 yields $+0.200856$ million; converting back to Year 0 gives \ngn{124,715.77}. To erase that gap, the equivalent annual reduction in diesel operating cost is $0.124715773/3.790786769=0.032899707$ million. Deducting it from $1.05$ confirms the tie cost.
-\begin{finalanswer}
-\FinalAnswerLabel Present cost is \ngn{5,856,141.84} for diesel and \ngn{5,731,426.07} for solar with battery. Choose solar on the stated basis. Diesel would be cheaper below about \ngn{1,017,100.29} in annual operating cost with all other assumptions unchanged.
-\end{finalanswer}
-\begin{remark}
-The ranking is sensitive to diesel operating cost. A procurement recommendation should use comparable load and uptime evidence and recent fuel, battery and exchange-rate assumptions. A least-cost result also does not remove safety or environmental obligations.
-\end{remark}
 
-\section{Reading basis}
-The primary source is the supplied 81-slide \textit{GET 303 Engineering Economics} deck for 2026/2027, including the embedded charts and speaker-note marking guidance. The chapter references use physical slide numbers in the uploaded presentation. Charts are redrawn or simplified from the course concepts and example data. Effective-rate conversion, annuity factors, the numerical defender and challenger case, and the numerical power-supply case are supplemental applications of standard engineering-economy methods. The deck lists the following further readings:
+\section{Further reading}
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
 \item L. Blank and A. Tarquin, \textit{Engineering Economy}, ninth edition, McGraw Hill.
 \item C. S. Park, \textit{Fundamentals of Engineering Economics}, fourth edition, Pearson.
@@ -863,10 +818,9 @@ Price bases & Align base date and price basis before comparing amounts. Use nomi
 
 \chapter{Model Questions and Worked Answers}
 
-The 52 questions below are adapted from the thirteen weekly model-question slides. Mark values follow the deck. For each numerical answer, a second calculation or an independent check is shown. For a graph question, reproduce and label the axes, curves and relevant points rather than copying the figure caption alone.
+The 52 questions below cover the thirteen weeks. For each numerical answer, a second calculation or an independent check is shown. For a graph question, reproduce and label the axes, curves and relevant points rather than copying the figure caption alone.
 
 \section{Week 1: Introduction}
-\slides{7}
 \question{1}{Define engineering economics and give four applications.} \exammarks{6}
 Engineering economics systematically compares dated costs and benefits of technically feasible alternatives. Applications include project justification during planning, selection among feasible designs, energy and maintenance decisions during operation, and a repair or replacement decision at renewal.
 
@@ -888,7 +842,6 @@ Compute only the incremental change: the replacement premium is 480 and its thre
 \end{finalanswer}
 
 \section{Week 2: Fundamental principles}
-\slides{13}
 \question{1}{Explain scarcity with two engineering uses of one budget.} \exammarks{5}
 A department might use a limited capital budget for either a more reliable generator or a workshop equipment upgrade. If the budget cannot cover both, choosing one gives up the service or productivity benefits offered by the other.
 
@@ -910,7 +863,6 @@ Select the contribution method: 150 units each leave \ngn{4,500} after variable 
 \end{finalanswer}
 
 \section{Week 3: Engineering costs}
-\slides{19}
 \question{1}{Classify costs on four bases and give examples.} \exammarks{8}
 By behaviour, workshop rent is fixed whereas material per part is variable. By traceability, a job's steel is direct whereas shared security is indirect. By decision relevance, an avoidable future repair is relevant whereas the irrecoverable purchase payment is sunk. By timing or purpose, installation is capital expenditure whereas operating electricity is recurring expenditure.
 
@@ -932,7 +884,6 @@ The fixed allocation is \ngn{2,500} per unit. Adding \ngn{3,000} per unit indepe
 Capital cost is associated with acquiring or improving an asset, for example the installed price of a lathe. Operating cost arises in use, for example electricity and lubrication. Life-cycle cost brings acquisition, recurring operation, renewal and terminal cash consequences to a common date and can reverse an initial-price ranking.
 
 \section{Week 4: Cash flow}
-\slides{25}
 \question{1}{Define cash flow and give inflow and outflow examples.} \exammarks{6}
 A cash flow is a project receipt or payment at a stated date. Examples of inflows are a service receipt and salvage proceeds. Examples of outflows are installation and planned maintenance payments. Use signs from the viewpoint of the project owner.
 
@@ -971,7 +922,6 @@ Gross receipts total $3(200)=600$ in NGN thousands. The excess over the initial 
 \end{finalanswer}
 
 \section{Week 5: Interest}
-\slides{31}
 \question{1}{Define principal, interest and rate. Contrast the two models.} \exammarks{6}
 Principal is the initial amount invested or borrowed. Interest is the amount paid or earned for use of capital. The interest rate is a percentage of the relevant capital per period. Simple interest uses original principal only; compound interest uses the accumulated balance.
 
@@ -990,7 +940,6 @@ Four simple-interest credits of \ngn{40,000} add \ngn{160,000} to the principal.
 \end{finalanswer}
 
 \section{Week 6: Time value of money}
-\slides{37}
 \question{1}{Explain time value and give two reasons to use it.} \exammarks{6}
 Money now can earn a return before a later date, so equal amounts at different dates normally have different values at a positive rate. Using time value compares scheduled outlays and benefits on a common valuation date and tests whether future flows compensate for committing funds now instead of earning the stated benchmark return.
 
@@ -1012,7 +961,6 @@ For Question 2, annual credits of \ngn{80,000} and \ngn{88,000} give the require
 
 
 \section{Week 7: Investment appraisal}
-\slides{43}
 \question{1}{Define capital investment and classify its cash flows.} \exammarks{6}
 Capital investment is a present commitment of funds to an asset or project expected to provide future service. Initial flows include purchase and installation, operating flows include net revenues or cost savings, and terminal flows include resale proceeds less any disposal cost.
 
@@ -1037,7 +985,6 @@ At Year 3, the receipts build to $300{,}000(1.21+1.10+1)=993{,}000$ NGN, and the
 At the required rate, a positive NPV exceeds the requirement, a negative NPV fails it, and zero exactly meets it. Acceptance also requires technical and other applicable constraints to be met.
 
 \section{Week 8: Comparison of alternatives}
-\slides{49}
 \question{1}{Differentiate mutually exclusive and independent options.} \exammarks{6}
 Mutually exclusive options compete for one choice, as two substitute pumps for the same duty. Independent projects can each proceed without requiring rejection of the other, subject to capital or other practical constraints.
 
@@ -1059,7 +1006,6 @@ The net monetised benefit is \ngn{300,000}, exactly one quarter of the \ngn{1.2 
 It may use more energy, need more costly repairs and downtime, and have a shorter service life that requires earlier replacement. Terminal resale or disposal value can further change the ranking.
 
 \section{Week 9: Break-even}
-\slides{55}
 \question{1}{Define break-even and give its planning use.} \exammarks{5}
 It is the sales level at which total revenue equals total operating cost. It gives a minimum no-loss threshold to compare against expected market demand and operating capacity.
 
@@ -1081,7 +1027,6 @@ At 100 units, $TR=100(10{,}000)=1{,}000{,}000$ NGN and $TC=400{,}000+100(6{,}000
 Use Figure~\ref{fig:break} as the model. Put sales volume horizontally and money vertically. The revenue line has slope $p$ and zero intercept. The total cost line has slope $v$ and intercept $FC$. Label their intersection $Q^*$ and $pQ^*$. To its left, the vertical gap represents loss; to its right it represents profit within the relevant range.
 
 \section{Week 10: Payback and profitability}
-\slides{61}
 \question{1}{Define payback and give two strengths and two limits.} \exammarks{6}
 Simple payback is the time for cumulative undiscounted net receipts to recover the initial outlay. It is easy to compute and indicates the time that capital remains unrecovered. It ignores time value and the receipts or costs after recovery.
 
@@ -1111,7 +1056,6 @@ The investment contains nine amounts of \ngn{100,000}. Distributing the annual a
 A project can recover quickly and then generate little further value or incur a large disposal bill. A slower-recovery project can have larger discounted later gains and hence higher NPV. For mutually exclusive choices, payback is a secondary screen unless it is an explicit binding constraint.
 
 \section{Week 11: Depreciation and replacement}
-\slides{67}
 \question{1}{Define depreciation and explain three causes of value decline.} \exammarks{6}
 Accounting depreciation allocates an asset's depreciable amount over its useful life. Physical wear reduces performance during use, corrosion or calendar ageing can damage assets even when idle, and newer technology can make a functioning asset economically obsolete. These mechanisms reduce usefulness or market value; the book charge follows the adopted accounting method.
 
@@ -1130,7 +1074,6 @@ At the end of Year 4, three sevenths of the \ngn{700,000} depreciable base remai
 The defender's historical purchase is sunk because the choice today cannot recover or change it. Avoidable energy, repairs, downtime, disposal and future acquisition costs are relevant if they differ. The defender's market value now is also relevant as a receipt lost by keeping it.
 
 \section{Week 12: Inflation and risk}
-\slides{73}
 \question{1}{Define inflation and purchasing power.} \exammarks{6}
 Inflation is a sustained increase in the general price level. Purchasing power is the basket of goods and services a sum can buy. A single product's price may increase due to a sector-specific shortage, even without a rise in the general index.
 
@@ -1160,7 +1103,6 @@ The rate difference of 200 NGN per USD on USD 2,000 adds \ngn{400,000} to the fi
 Risk involves outcomes with defensible probability estimates. Under deeper uncertainty, such estimates may be unavailable. One-way sensitivity changes one input at a time, for example the fuel price, while holding utilisation and other inputs fixed, then recalculates the decision measure.
 
 \section{Week 13: Applications}
-\slides{79}
 \question{1}{Outline five stages of an engineering appraisal.} \exammarks{5}
 Specify service and constraints; estimate capital, operating and terminal effects; construct dated cash flows; evaluate on a common basis with the appropriate method; recommend and report the assumptions and risks.
 
@@ -1180,4 +1122,6 @@ At 100 units, revenue is \ngn{750,000}. Fixed cost plus \ngn{450,000} variable c
 \begin{finalanswer}
 \FinalAnswerLabel Break-even is 100 units in the stated cost period. Fewer units imply loss and more imply profit within the applicable range.
 \end{finalanswer}
+
+\appendix
 \end{document}
