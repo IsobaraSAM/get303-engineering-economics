@@ -1,0 +1,2331 @@
+GET 303 | Engineering Economics | PowerPoint text reference
+Source: GET303_Engineering_Economics_Course_Slides.pptx
+SHA-256: 2243b2b98cdafacf64dd5ec0c63fb5380045229641c2bb8e300b16d5409b25dd
+Text follows the deck order. Labels in square brackets are navigation aids.
+Chart text is kept separately in CHART_LABELS.md, with the original images in charts/.
+
+=== SLIDE 01: ENGINEERING ECONOMICS ===
+[Slide text]
+FEDERAL UNIVERSITY OF TECHNOLOGY, IKOT ABASI
+GET 303
+ENGINEERING ECONOMICS
+The economic evaluation of engineering alternatives, investments and operating decisions
+LEVEL
+300-level undergraduate
+LOAD
+2 credit units · 30 lecture hours
+SESSION
+First semester 2026/2027
+SCOPE
+13 weeks · concepts · calculations · applications
+
+[Speaker notes]
+Course entry point: engineering economics is about choosing economically defensible options among technically feasible designs. Course follows the supplied 13-week GET 303 outline. All naira examples are hypothetical unless stated otherwise.
+[Notes slide-number field]
+1
+
+=== SLIDE 02: Engineering Economics: Definition and Scope ===
+[Slide text]
+WEEK 01  /  Oct 27–30     INTRODUCTION TO ENGINEERING ECONOMICS
+Engineering Economics: Definition and Scope
+EXAM FOCUS    Define engineering economics and distinguish technical feasibility from economic desirability.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+02
+DEFINITION
+Engineering economics is the application of economic principles and quantitative analysis to the evaluation of costs and benefits associated with feasible engineering alternatives.
+AREAS OF APPLICATION
+Engineering design, capital investment, asset operation, maintenance, rehabilitation and replacement.
+BASIS OF ECONOMIC COMPARISON
+Relevant costs and benefits are estimated for defined dates, performance requirements and evaluation periods.
+PRINCIPLE OF SELECTION
+The preferred alternative must satisfy technical specifications, safety requirements and economic criteria.
+ILLUSTRATIVE ENGINEERING DECISION
+A water utility is considering repair of an existing pump or procurement of a replacement. Both alternatives must first meet the required flow rate and reliability. Their acquisition, operating and maintenance costs can then be evaluated over a common period.
+The lowest acquisition cost does not necessarily produce the minimum life-cycle cost.
+
+[Speaker notes]
+Week 1: Introduction to Engineering Economics.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+LECTURER NOTES
+The economic decision begins with verification that all proposed alternatives satisfy the required engineering duty, safety standards and reliability. Economic appraisal then compares their dated costs and benefits on a common analytical basis.
+[Notes slide-number field]
+2
+
+=== SLIDE 03: Applications of Engineering Economics ===
+[Slide text]
+WEEK 01  /  Oct 27–30     INTRODUCTION TO ENGINEERING ECONOMICS
+Applications of Engineering Economics
+EXAM FOCUS    Give three practical applications of engineering economics in a facility or manufacturing plant.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+03
+Engineering stage
+Economic consideration
+Indicative cost or value
+Planning
+Project justification, budget availability and expected benefits
+Capital budget; expected benefit
+Design
+Relative costs of technically acceptable designs
+Material, energy and operating costs
+Operation
+Operating efficiency and expenditure requirements
+Fuel, labour and maintenance costs
+Renewal
+Future repair, replacement and residual-value consequences
+Future cost, service life and salvage
+Economic evaluation supports selection among technically feasible options; safety, performance standards and environmental obligations remain mandatory.
+
+[Speaker notes]
+Week 1: Introduction to Engineering Economics.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+3
+
+=== SLIDE 04: Fundamental Economic Concepts in Engineering ===
+[Slide text]
+WEEK 01  /  Oct 27–30     INTRODUCTION TO ENGINEERING ECONOMICS
+Fundamental Economic Concepts in Engineering
+EXAM FOCUS    Explain scarcity and opportunity cost using an engineering example.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+04
+ECONOMIC BASIS
+Economics examines the allocation of scarce resources among competing uses. Engineering economics applies this principle to the evaluation of engineering investments and operating decisions.
+SCARCITY
+Scarcity is the condition in which available resources are insufficient to satisfy all competing requirements simultaneously.
+OPPORTUNITY COST
+Opportunity cost is the value of the best feasible alternative forgone when a resource is allocated to a particular use.
+EFFICIENCY
+Productive efficiency is the achievement of a specified output with the minimum practicable resource input under given technology.
+ILLUSTRATIVE RESOURCE ALLOCATION
+A university has ₦3 million for either generator rehabilitation or repairs to laboratory computers. Selection of one option prevents the same funds from being allocated to the other. The opportunity cost is the value of the best alternative not selected.
+
+[Speaker notes]
+Week 1: Introduction to Engineering Economics.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+4
+
+=== SLIDE 05: Stages of Engineering Economic Decision-Making ===
+[Slide text]
+WEEK 01  /  Oct 27–30     INTRODUCTION TO ENGINEERING ECONOMICS
+Stages of Engineering Economic Decision-Making
+EXAM FOCUS    Draw and explain the basic steps of an engineering economic decision.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+05
+Engineering economic evaluation converts a defined engineering need into feasible alternatives, estimated costs and benefits, a consistent economic comparison and a documented recommendation.
+01
+Define need
+Specify duty and constraints
+02
+List options
+Keep technically viable designs
+03
+Estimate
+Record costs and benefits
+04
+Evaluate
+Compare on a common basis
+05
+Recommend
+Justify and document
+ILLUSTRATIVE APPLICATION
+A campus water-supply study may compare repair, replacement and standby pumps using equal service requirements, expected life, initial investment, running cost and reliability.
+
+[Speaker notes]
+Week 1: Introduction to Engineering Economics.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+5
+
+=== SLIDE 06: Worked Case: Campus Water-Pump Alternatives ===
+[Slide text]
+WEEK 01  /  Oct 27–30     INTRODUCTION TO ENGINEERING ECONOMICS
+Worked Case: Campus Water-Pump Alternatives
+EXAM FOCUS    Show assumptions when comparing engineering alternatives.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+06
+CASE STUDY
+A campus must maintain reliable water supply for three years. Two technically feasible pump strategies are available.
+EVIDENCE / DATA
+•
+Repair: ₦480,000 now; ₦190,000 annually.
+•
+Replace: ₦960,000 now; ₦60,000 annually.
+•
+Ignore discounting for this first comparison.
+COMPARATIVE COST RESULT
+Repair: ₦480,000 + 3(₦190,000) = ₦1,050,000. Replacement: ₦960,000 + 3(₦60,000) = ₦1,140,000. Repair has an undiscounted cost advantage of ₦90,000, assuming equivalent service.
+The recommendation remains conditional on reliability, downtime and discounted cost differences.
+
+[Speaker notes]
+Week 1: Introduction to Engineering Economics.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+6
+
+=== SLIDE 07: Week 1 | Model questions ===
+[Slide text]
+WEEK 01  /  Oct 27–30     INTRODUCTION TO ENGINEERING ECONOMICS
+Week 1 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+07
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define engineering economics and identify four areas of engineering application. (6 marks)
+2
+Explain scarcity, opportunity cost and efficiency with appropriate engineering examples. (6 marks)
+3
+Outline five stages of an engineering economic decision process. (5 marks)
+4
+For the water-pump case, compute the undiscounted three-year cost of each option and state two limitations. (8 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 1: Introduction to Engineering Economics.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Define as systematic economic comparison of technically feasible alternatives; list design/operation/maintenance/replacement.
+Opportunity cost is the best forgone alternative, not all alternatives combined.
+Need → options → cash-flow estimation → analysis → recommendation.
+Repair ₦1,050,000; replacement ₦1,140,000; ignore discounting and unequal reliability.
+[Notes slide-number field]
+7
+
+=== SLIDE 08: Scarcity, Choice and the Production-Possibility Frontier ===
+[Slide text]
+WEEK 02  /  Nov 2–6     FUNDAMENTAL ECONOMIC PRINCIPLES
+Scarcity, Choice and the Production-Possibility Frontier
+EXAM FOCUS    Use a labelled production-possibility graph to explain scarcity and trade-offs.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+08
+[Embedded chart: charts/slide-08.png]
+INTERPRETATION OF THE PRODUCTION FRONTIER
+•
+The production-possibility frontier represents maximum feasible combinations of two outputs with available resources and technology.
+•
+Movement along the frontier illustrates opportunity cost: additional solar installations require resources diverted from pump installations.
+•
+Points on the frontier are efficient; interior points indicate underutilised resources, while exterior points are unattainable under the assumptions.
+
+[Speaker notes]
+Week 2: Fundamental Economic Principles.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+LECTURER NOTES
+The production-possibility frontier is a theoretical illustration of the trade-off between two outputs subject to fixed resource and technology assumptions. The example concerns competing demands for technicians, financial resources and machinery hours.
+[Notes slide-number field]
+8
+
+=== SLIDE 09: Opportunity Cost in Engineering Decisions ===
+[Slide text]
+WEEK 02  /  Nov 2–6     FUNDAMENTAL ECONOMIC PRINCIPLES
+Opportunity Cost in Engineering Decisions
+EXAM FOCUS    Distinguish opportunity cost from explicit expenditure and sunk cost.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+09
+DEFINITION
+Opportunity cost is the economic value of the most valuable feasible alternative sacrificed when a choice is made. It may arise without a direct cash payment.
+IMPLICIT ECONOMIC COST
+Opportunity cost need not involve an actual financial expenditure.
+RESOURCE ALLOCATION
+A building or machine assigned to one project is unavailable for its next-best alternative use.
+DISTINCTION FROM SUNK COST
+Sunk costs are past, irrecoverable expenditures and are normally excluded from a forward-looking comparison.
+EXAMPLE
+A fabrication shop has one machine-hour available. Job A yields ₦18,000 contribution and Job B yields ₦25,000 contribution. Choosing A sacrifices the ₦25,000 contribution available from B.
+
+[Speaker notes]
+Week 2: Fundamental Economic Principles.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+9
+
+=== SLIDE 10: Demand, Supply and Market Equilibrium ===
+[Slide text]
+WEEK 02  /  Nov 2–6     FUNDAMENTAL ECONOMIC PRINCIPLES
+Demand, Supply and Market Equilibrium
+EXAM FOCUS    Define demand, supply and equilibrium; distinguish curve shifts from movement along a curve.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+10
+[Embedded chart: charts/slide-10.png]
+DEFINITIONS AND MARKET RELATIONSHIPS
+•
+Demand is the quantity buyers are willing and able to purchase at specified prices during a given period, other influences unchanged.
+•
+Supply is the quantity sellers are willing and able to offer at specified prices during a given period, other influences unchanged.
+•
+Market equilibrium occurs when quantity demanded equals quantity supplied. Changes in production costs may shift the supply schedule.
+
+[Speaker notes]
+Week 2: Fundamental Economic Principles.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+10
+
+=== SLIDE 11: Total Cost, Revenue and Profit ===
+[Slide text]
+WEEK 02  /  Nov 2–6     FUNDAMENTAL ECONOMIC PRINCIPLES
+Total Cost, Revenue and Profit
+EXAM FOCUS    State the relationships among total revenue, total cost and profit.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+11
+CORE RELATIONSHIP
+Profit = Total Revenue − Total Cost
+REVENUE
+Total receipts from sales
+TOTAL COST
+All relevant production expenses
+PROFIT
+Revenue less total cost
+INTERPRETATION AND USE
+Profit is the excess of recognised revenue over recognised costs for an accounting period. Accounting profit differs from cash flow because credit transactions, capital purchases and depreciation may be treated differently.
+
+[Speaker notes]
+Week 2: Fundamental Economic Principles.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+11
+
+=== SLIDE 12: Worked example: a fabrication workshop ===
+[Slide text]
+WEEK 02  /  Nov 2–6     FUNDAMENTAL ECONOMIC PRINCIPLES
+Worked example: a fabrication workshop
+EXAM FOCUS    Always distinguish unit costs from total costs and state the period covered.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+12
+PROBLEM
+A workshop sells 120 brackets at ₦12,000 each. Fixed cost is ₦300,000; variable cost is ₦7,000 per bracket.
+DATA AND ASSUMPTIONS
+•
+Quantity Q = 120 brackets
+•
+Selling price = ₦12,000/unit
+•
+Fixed cost = ₦300,000
+•
+Variable cost = ₦7,000/unit
+SOLUTION
+1
+Revenue = 120 × ₦12,000 = ₦1,440,000
+2
+Cost = ₦300,000 + 120 × ₦7,000 = ₦1,140,000
+3
+Profit = ₦1,440,000 − ₦1,140,000 = ₦300,000
+Operating profit for the period = ₦300,000 (before any omitted costs or taxes).
+
+[Speaker notes]
+Week 2: Fundamental Economic Principles.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+12
+
+=== SLIDE 13: Week 2 | Model questions ===
+[Slide text]
+WEEK 02  /  Nov 2–6     FUNDAMENTAL ECONOMIC PRINCIPLES
+Week 2 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+13
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Explain scarcity and illustrate the concept with two competing engineering uses of a budget. (5 marks)
+2
+Distinguish opportunity cost from sunk cost, with examples. (6 marks)
+3
+Sketch and label a basic demand-and-supply diagram; identify market equilibrium. (6 marks)
+4
+A workshop sells 150 units at ₦9,000, with ₦280,000 fixed cost and ₦4,500 variable cost/unit. Calculate profit. (8 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 2: Fundamental Economic Principles.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Limited resources require trade-offs; examples are budget or machine-hours.
+Opportunity cost is the best forgone value; sunk cost is irrecoverable prior spending.
+Equilibrium at intersection of demand and supply.
+Revenue 1,350,000; cost 280,000 + 675,000 = 955,000; profit ₦395,000.
+[Notes slide-number field]
+13
+
+=== SLIDE 14: Classification of Engineering Costs ===
+[Slide text]
+WEEK 03  /  Nov 9–13     ENGINEERING COSTS
+Classification of Engineering Costs
+EXAM FOCUS    Classify costs by behaviour, traceability, time and relevance.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+14
+Basis
+Types
+Meaning / example
+Behaviour
+Fixed / variable
+Rent versus material consumed per unit
+Traceability
+Direct / indirect
+Steel for a project versus shared security
+Decision relevance
+Relevant / sunk
+Future repair cost versus past purchase price
+Timing
+Capital / operating
+Machine purchase versus electricity bills
+Scope
+Initial / life-cycle
+Acquisition alone versus entire service life
+Cost categories describe different attributes of expenditure. A single cost can simultaneously be direct, capital and relevant to a particular decision.
+
+[Speaker notes]
+Week 3: Engineering Costs.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+14
+
+=== SLIDE 15: Fixed Costs, Variable Costs and Cost Behaviour ===
+[Slide text]
+WEEK 03  /  Nov 9–13     ENGINEERING COSTS
+Fixed Costs, Variable Costs and Cost Behaviour
+EXAM FOCUS    State the relevant-range assumption when drawing cost behaviour curves.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+15
+[Embedded chart: charts/slide-15.png]
+COST BEHAVIOUR
+•
+Fixed cost is expenditure that remains unchanged in total within a specified relevant range of activity and time.
+•
+Variable cost changes in total with activity level. Under a linear model, variable cost per unit is assumed constant.
+•
+The linear total-cost function is TC = FC + vQ, where FC is fixed cost, v is unit variable cost and Q is output.
+
+[Speaker notes]
+Week 3: Engineering Costs.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+15
+
+=== SLIDE 16: Worked example: total production cost ===
+[Slide text]
+WEEK 03  /  Nov 9–13     ENGINEERING COSTS
+Worked example: total production cost
+EXAM FOCUS    Write the general cost equation before substituting values.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+16
+PROBLEM
+A machining shop incurs ₦250,000 fixed cost and ₦2,500 variable cost per component. Determine the cost of producing 100 components.
+DATA AND ASSUMPTIONS
+•
+Fixed cost, FC = ₦250,000
+•
+Variable unit cost, v = ₦2,500
+•
+Output, Q = 100 units
+SOLUTION
+1
+Total variable cost = vQ = ₦2,500 × 100 = ₦250,000
+2
+Total cost = FC + vQ = ₦500,000
+3
+Average cost = ₦500,000 / 100 = ₦5,000/unit
+At 100 units: total cost ₦500,000; average unit cost ₦5,000.
+
+[Speaker notes]
+Week 3: Engineering Costs.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+16
+
+=== SLIDE 17: Capital Expenditure and Operating Expenditure ===
+[Slide text]
+WEEK 03  /  Nov 9–13     ENGINEERING COSTS
+Capital Expenditure and Operating Expenditure
+EXAM FOCUS    Distinguish CAPEX from OPEX using two engineering examples.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+17
+Characteristic
+Capital expenditure (CAPEX)
+Operating expenditure (OPEX)
+Purpose
+Expenditure to acquire or improve an asset
+Expenditure arising from asset utilisation
+Timing
+Usually initial or occasional
+Usually recurring
+Engineering examples
+Pump, lathe, solar array, installation
+Fuel, lubricants, wages, repairs
+Decision relevance
+Sets initial cash requirement
+Dominates some life-cycle costs
+Common error
+Treating purchase as operating fuel
+Ignoring energy and maintenance growth
+Engineering alternatives should be assessed using both acquisition and relevant operating costs over a consistent evaluation period.
+
+[Speaker notes]
+Week 3: Engineering Costs.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+17
+
+=== SLIDE 18: Preliminary Cost Estimation and Life-Cycle Costing ===
+[Slide text]
+WEEK 03  /  Nov 9–13     ENGINEERING COSTS
+Preliminary Cost Estimation and Life-Cycle Costing
+EXAM FOCUS    Use quantities, units, dates and a transparent basis for all estimates.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+18
+ENGINEERING APPLICATION
+Preliminary capital-cost estimates are based on identified quantities, unit prices, installation requirements and explicitly stated allowances.
+EVIDENCE / DATA
+•
+Pump: ₦450,000; piping: ₦260,000.
+•
+Electrical work: ₦180,000; installation: ₦110,000.
+•
+Planning allowance: 10% of subtotal.
+ILLUSTRATIVE COST ESTIMATE
+Base capital estimate = ₦1,000,000. The stated 10% allowance is ₦100,000, giving a total budget estimate of ₦1,100,000. Life-cycle assessment additionally includes energy, repair, maintenance and disposal costs.
+Estimate reliability depends on quantity accuracy, quotation sources, pricing dates and allowance assumptions.
+
+[Speaker notes]
+Week 3: Engineering Costs.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+18
+
+=== SLIDE 19: Week 3 | Model questions ===
+[Slide text]
+WEEK 03  /  Nov 9–13     ENGINEERING COSTS
+Week 3 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+19
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Classify engineering costs under four different headings and give examples. (8 marks)
+2
+Explain fixed and variable costs; sketch total-cost behaviour against output. (6 marks)
+3
+For FC = ₦200,000, v = ₦3,000/unit and Q = 80, determine total and unit costs. (6 marks)
+4
+Distinguish capital and operating costs and explain the importance of life-cycle costing. (6 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 3: Engineering Costs.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Behaviour, traceability, relevance, timing; examples required.
+TC = FC + vQ with fixed intercept and rising total cost.
+TC = ₦440,000; cost per unit ₦5,500.
+Acquisition vs recurring use; include maintenance and energy.
+[Notes slide-number field]
+19
+
+=== SLIDE 20: Cash Flow: Definition and Classification ===
+[Slide text]
+WEEK 04  /  Nov 16–20     CASH FLOW ANALYSIS
+Cash Flow: Definition and Classification
+EXAM FOCUS    Identify inflows and outflows with correct signs and timing.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+20
+DEFINITION
+Cash flow is the monetary receipt or payment attributable to an engineering project at a specified time. Economic appraisal records both its amount and date.
+INFLOWS (+)
+Cash inflows include revenue receipts, service payments, salvage proceeds and realised cost savings.
+OUTFLOWS (−)
+Cash outflows include equipment acquisition, installation, energy purchases, maintenance payments and taxes.
+NON-CASH ITEMS
+Depreciation is an accounting allocation, not a cash payment during the depreciation period.
+SIGNIFICANCE OF PAYMENT TIMING
+An engineering asset can require a substantial initial payment while generating cost savings or operating revenue over several years. Economic equivalence depends on the dates and amounts of these receipts and payments.
+
+[Speaker notes]
+Week 4: Cash Flow Analysis.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+20
+
+=== SLIDE 21: Cash-flow table: equipment investment ===
+[Slide text]
+WEEK 04  /  Nov 16–20     CASH FLOW ANALYSIS
+Cash-flow table: equipment investment
+EXAM FOCUS    Prepare a cash-flow table before calculating any economic measure.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+21
+End of year
+Cash inflows (₦)
+Cash outflows (₦)
+Net flow (₦)
+0
+0
+900,000
+−900,000
+1
+420,000
+100,000
++320,000
+2
+450,000
+100,000
++350,000
+3
+660,000*
+100,000
++560,000
+*Year 3 includes ₦150,000 salvage receipts. End-of-year convention is assumed for annual cash flows.
+
+[Speaker notes]
+Week 4: Cash Flow Analysis.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+21
+
+=== SLIDE 22: Cash-Flow Diagrams and Sign Conventions ===
+[Slide text]
+WEEK 04  /  Nov 16–20     CASH FLOW ANALYSIS
+Cash-Flow Diagrams and Sign Conventions
+EXAM FOCUS    In examinations, label the horizontal time axis and the amount on every arrow or bar.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+22
+[Embedded chart: charts/slide-22.png]
+READ THE DIAGRAM
+•
+Year 0 is the point of investment: outflow is shown below the axis.
+•
+Positive net receipts in Years 1–3 appear above the axis.
+•
+A correctly constructed cash-flow diagram records the time, direction and magnitude of every relevant payment or receipt; it is not an income statement.
+
+[Speaker notes]
+Week 4: Cash Flow Analysis.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+22
+
+=== SLIDE 23: Net Cash Flow and Cumulative Cash Flow ===
+[Slide text]
+WEEK 04  /  Nov 16–20     CASH FLOW ANALYSIS
+Net Cash Flow and Cumulative Cash Flow
+EXAM FOCUS    Explain why net cash flow is not necessarily equal to profit.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+23
+CORE RELATIONSHIP
+Net CFₜ = Inflowsₜ − Outflowsₜ
+NET CF
+Cash flow within period t
+CUMULATIVE CF
+Sum of net flows up to t
+CONVENTION
+Payments and receipts at specified dates
+INTERPRETATION AND USE
+Net cash flow is the difference between receipts and payments during a period. Cumulative cash flow is the running sum of periodic net cash flows. A positive undiscounted cumulative balance does not, by itself, establish economic viability.
+
+[Speaker notes]
+Week 4: Cash Flow Analysis.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+23
+
+=== SLIDE 24: Worked example: cumulative cash position ===
+[Slide text]
+WEEK 04  /  Nov 16–20     CASH FLOW ANALYSIS
+Worked example: cumulative cash position
+EXAM FOCUS    Show the running balance when computing cumulative cash flow.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+24
+PROBLEM
+A project has net cash flows of −₦900,000, +₦320,000, +₦350,000 and +₦560,000 at Years 0–3.
+DATA AND ASSUMPTIONS
+•
+Year 0 = −₦900,000
+•
+Year 1 = +₦320,000
+•
+Year 2 = +₦350,000
+•
+Year 3 = +₦560,000
+SOLUTION
+1
+After Year 1: −900,000 + 320,000 = −₦580,000
+2
+After Year 2: −580,000 + 350,000 = −₦230,000
+3
+After Year 3: −230,000 + 560,000 = +₦330,000
+Undiscounted cumulative cash by Year 3 = +₦330,000. This is not NPV.
+
+[Speaker notes]
+Week 4: Cash Flow Analysis.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+24
+
+=== SLIDE 25: Week 4 | Model questions ===
+[Slide text]
+WEEK 04  /  Nov 16–20     CASH FLOW ANALYSIS
+Week 4 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+25
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define cash flow and distinguish inflows from outflows using engineering examples. (6 marks)
+2
+Prepare a cash-flow table for an equipment purchase and annual maintenance costs. (8 marks)
+3
+Draw a correctly signed cash-flow diagram for −₦500,000 at Year 0 and +₦200,000 at Years 1, 2 and 3. (6 marks)
+4
+For the project in Question 3, compute cumulative net cash at Year 3 and state one limitation. (5 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 4: Cash Flow Analysis.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Cash flow = dated receipt/payment; use two examples each.
+Provide year, inflow, outflow and net amount columns.
+Draw Year 0 negative and Years 1–3 positive.
+Cumulative +₦100,000; no TVM considered.
+[Notes slide-number field]
+25
+
+=== SLIDE 26: Interest, Interest Rates and Compounding ===
+[Slide text]
+WEEK 05  /  Nov 23–27     INTEREST AND INTEREST CALCULATIONS
+Interest, Interest Rates and Compounding
+EXAM FOCUS    Define principal, interest rate, interest period and compounding.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+26
+DEFINITION
+Interest is the amount paid for the use of borrowed capital, or earned on invested capital, during a specified period. The interest rate expresses this amount relative to the capital base and time period.
+PRINCIPAL (P)
+The principal, P, is the original sum invested or borrowed.
+INTEREST RATE (i)
+The rate i is expressed per compounding period; 12% annually corresponds to i = 0.12 per year.
+NUMBER OF PERIODS (n)
+The number n specifies the interest or compounding intervals in the study period.
+SIMPLE AND COMPOUND INTEREST
+Simple interest is computed only on the original principal. Compound interest is computed on the outstanding balance, including previously earned or charged interest.
+The time unit of i must agree with the period counted by n.
+
+[Speaker notes]
+Week 5: Interest and Interest Calculations.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+26
+
+=== SLIDE 27: Simple Interest: Principle and Calculation ===
+[Slide text]
+WEEK 05  /  Nov 23–27     INTEREST AND INTEREST CALCULATIONS
+Simple Interest: Principle and Calculation
+EXAM FOCUS    Express 12% as 0.12 and use consistent rate and period units.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+27
+CORE RELATIONSHIP
+I = Pin;      F = P + I = P(1 + in)
+P
+Original principal
+i
+Interest rate per period
+n
+Number of periods
+F
+Final amount
+INTERPRETATION AND USE
+Simple interest is calculated only on the original principal. With a constant periodic rate, the interest earned per period remains unchanged. In this notation, I is the amount of interest and i is the rate per period.
+
+[Speaker notes]
+Week 5: Interest and Interest Calculations.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+27
+
+=== SLIDE 28: Compound Interest: Principle and Calculation ===
+[Slide text]
+WEEK 05  /  Nov 23–27     INTEREST AND INTEREST CALCULATIONS
+Compound Interest: Principle and Calculation
+EXAM FOCUS    Do not confuse a quoted annual rate with a monthly rate.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+28
+CORE RELATIONSHIP
+F = P (1 + i)ⁿ
+P
+Present principal
+i
+Effective rate per period
+n
+Number of compounding periods
+F
+Future amount
+INTERPRETATION AND USE
+Compound interest is calculated on the accumulated balance, including prior interest. Under a positive constant periodic rate, the account balance grows geometrically with the number of compounding periods.
+
+[Speaker notes]
+Week 5: Interest and Interest Calculations.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+28
+
+=== SLIDE 29: Growth under simple and compound interest ===
+[Slide text]
+WEEK 05  /  Nov 23–27     INTEREST AND INTEREST CALCULATIONS
+Growth under simple and compound interest
+EXAM FOCUS    Use the graph to explain why compounding matters as time increases.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+29
+[Embedded chart: charts/slide-29.png]
+WHAT THE CURVES SHOW
+•
+At Year 0 both investments begin at the same principal.
+•
+Simple interest adds a fixed amount every period; the graph is a straight line.
+•
+Compound interest grows faster as accumulated interest also earns interest.
+
+[Speaker notes]
+Week 5: Interest and Interest Calculations.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+29
+
+=== SLIDE 30: Worked interest calculation ===
+[Slide text]
+WEEK 05  /  Nov 23–27     INTEREST AND INTEREST CALCULATIONS
+Worked interest calculation
+EXAM FOCUS    Show the formula, substitute and round only at the end.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+30
+PROBLEM
+Calculate the amount on ₦300,000 at 12% per annum for three years under (a) simple interest and (b) annual compounding.
+DATA AND ASSUMPTIONS
+•
+P = ₦300,000
+•
+i = 12% per year = 0.12
+•
+n = 3 years
+SOLUTION
+1
+Simple: I = 300,000 × 0.12 × 3 = ₦108,000; F = ₦408,000
+2
+Compound: F = 300,000(1.12)³ = ₦421,478.40
+3
+Difference = ₦13,478.40 due to interest on accumulated interest
+After 3 years: simple ₦408,000; compound ₦421,478.40.
+
+[Speaker notes]
+Week 5: Interest and Interest Calculations.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+30
+
+=== SLIDE 31: Week 5 | Model questions ===
+[Slide text]
+WEEK 05  /  Nov 23–27     INTEREST AND INTEREST CALCULATIONS
+Week 5 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+31
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define interest, interest rate and principal. Distinguish simple and compound interest. (6 marks)
+2
+Derive the simple-interest amount relation from I = Pin. (5 marks)
+3
+Find the amount on ₦500,000 at simple interest of 8% annually over 4 years. (6 marks)
+4
+Find the compounded amount on ₦500,000 at 8% annually over 4 years. (8 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 5: Interest and Interest Calculations.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Rate must be stated per period; compound interest charges interest on accumulated interest.
+F=P+Pin=P(1+in).
+F=₦660,000.
+F=₦500,000(1.08)^4=₦680,244.48.
+[Notes slide-number field]
+31
+
+=== SLIDE 32: Time Value of Money and Economic Equivalence ===
+[Slide text]
+WEEK 06  /  Nov 30–Dec 4     TIME VALUE OF MONEY
+Time Value of Money and Economic Equivalence
+EXAM FOCUS    Define the time value of money and economic equivalence.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+32
+PRINCIPLE
+The time value of money is the principle that cash amounts occurring at different times have different economic values when capital has a positive required rate of return.
+TIMING
+An amount available at the present date can be invested and may earn a return before a later date.
+REQUIRED RETURN
+A specified interest or discount rate provides the basis for comparing different payment dates.
+ECONOMIC EQUIVALENCE
+Economic equivalence exists when cash amounts at different dates have the same value at a stated interest rate.
+ILLUSTRATION OF EQUIVALENCE
+At 10% annual compounding, ₦800,000 available now is equivalent to ₦968,000 receivable after two years, because ₦800,000(1.10)² = ₦968,000. Equivalence depends on the selected interest rate and valuation dates.
+
+[Speaker notes]
+Week 6: Time Value of Money.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+32
+
+=== SLIDE 33: Future Value of a Present Amount ===
+[Slide text]
+WEEK 06  /  Nov 30–Dec 4     TIME VALUE OF MONEY
+Future Value of a Present Amount
+EXAM FOCUS    Clearly identify the valuation date and compounding convention.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+33
+CORE RELATIONSHIP
+F = P (1 + i)ⁿ
+P
+Present amount
+F
+Future equivalent
+i
+Interest rate per period
+n
+Number of periods
+INTERPRETATION AND USE
+Future value is the sum at a specified later date that is equivalent to a present amount at the assumed periodic interest rate. For example, ₦800,000 at 10% compounded annually becomes ₦968,000 after two years.
+
+[Speaker notes]
+Week 6: Time Value of Money.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+33
+
+=== SLIDE 34: Present Value of a Future Amount ===
+[Slide text]
+WEEK 06  /  Nov 30–Dec 4     TIME VALUE OF MONEY
+Present Value of a Future Amount
+EXAM FOCUS    State whether an amount is present or future before using the factor.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+34
+CORE RELATIONSHIP
+P = F / (1 + i)ⁿ
+F
+Future receipt or payment
+P
+Value today
+i
+Discount rate per period
+n
+Time to the future amount
+INTERPRETATION AND USE
+Present value is the amount at an earlier specified date that is economically equivalent to a future payment at a given discount rate. The present value decreases as the time to receipt increases when the rate is positive.
+
+[Speaker notes]
+Week 6: Time Value of Money.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+34
+
+=== SLIDE 35: Discounting a series of receipts ===
+[Slide text]
+WEEK 06  /  Nov 30–Dec 4     TIME VALUE OF MONEY
+Discounting a series of receipts
+EXAM FOCUS    Discount each receipt according to its own date.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+35
+[Embedded chart: charts/slide-35.png]
+READING THE DISCOUNTED VALUES
+•
+Three equal receipts of ₦200,000 occur at the ends of Years 1–3.
+•
+At 10%, the individual present values decrease as receipts occur later.
+•
+Combined present value is approximately ₦497,370—not ₦600,000.
+
+[Speaker notes]
+Week 6: Time Value of Money.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+35
+
+=== SLIDE 36: Worked example: equivalent present value ===
+[Slide text]
+WEEK 06  /  Nov 30–Dec 4     TIME VALUE OF MONEY
+Worked example: equivalent present value
+EXAM FOCUS    Do not discount every receipt by the same number of years.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+36
+PROBLEM
+A water project expects receipts of ₦200,000 at the end of each of the next three years. Find their combined value today at 10%.
+DATA AND ASSUMPTIONS
+•
+Annual receipt = ₦200,000
+•
+i = 0.10 annually
+•
+Year-end receipts in Years 1, 2 and 3
+SOLUTION
+1
+PV₁ = 200,000 / 1.10 = ₦181,818.18
+2
+PV₂ = 200,000 / (1.10)² = ₦165,289.26
+3
+PV₃ = 200,000 / (1.10)³ = ₦150,262.96
+Total present value = ₦497,370.40 (rounded to the nearest kobo).
+
+[Speaker notes]
+Week 6: Time Value of Money.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+36
+
+=== SLIDE 37: Week 6 | Model questions ===
+[Slide text]
+WEEK 06  /  Nov 30–Dec 4     TIME VALUE OF MONEY
+Week 6 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+37
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Explain the time value of money and give two reasons for its use in engineering decisions. (6 marks)
+2
+Determine the future value of ₦800,000 after two years at 10% annual compounding. (6 marks)
+3
+Find the present value of ₦1,331,000 receivable in three years at 10%. (6 marks)
+4
+Find the present value of ₦100,000 at each year-end for two years at 10%. (8 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 6: Time Value of Money.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Timing and opportunity to earn return; common-date comparison.
+₦800,000(1.1)^2 = ₦968,000.
+₦1,331,000/(1.1)^3 = ₦1,000,000.
+₦100,000/1.1 + ₦100,000/1.21 = ₦173,553.72.
+[Notes slide-number field]
+37
+
+=== SLIDE 38: Capital Investment and Project Appraisal ===
+[Slide text]
+WEEK 07  /  Dec 7–11     INVESTMENT APPRAISAL
+Capital Investment and Project Appraisal
+EXAM FOCUS    Differentiate investment cost, operating cash flow and terminal value.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+38
+DEFINITIONS
+Capital investment is the commitment of funds to an asset or project expected to provide future services or benefits. Investment appraisal evaluates whether these expected benefits justify the associated costs.
+INITIAL INVESTMENT
+The initial investment comprises acquisition, transportation, installation and commissioning expenditure.
+OPERATING CASH FLOW
+Operating cash flow is net project-specific revenue or savings after relevant recurring cash payments.
+TERMINAL CASH FLOW
+Terminal cash flow includes disposal proceeds, salvage value and other final-period receipts or costs.
+ENGINEERING APPLICATIONS
+Examples of capital investment include a high-efficiency compressor, a production machine, an upgraded water pump and inspection equipment. Such investments involve present capital commitments and expected future operating benefits.
+
+[Speaker notes]
+Week 7: Investment Appraisal.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+38
+
+=== SLIDE 39: Present-Worth Method of Project Evaluation ===
+[Slide text]
+WEEK 07  /  Dec 7–11     INVESTMENT APPRAISAL
+Present-Worth Method of Project Evaluation
+EXAM FOCUS    Present worth is a method of valuation; NPV is the signed result after costs and benefits are combined.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+39
+The present-worth method converts each relevant future receipt or payment into its equivalent value at a common base date, normally Year 0, using a specified discount rate.
+01
+Specify
+Define investment and study period
+02
+List
+Record dated net cash flows
+03
+Discount
+Bring each flow to Year 0
+04
+Sum
+Combine signed present values
+05
+Judge
+Apply decision rule
+COMPARABILITY REQUIREMENTS
+Valid alternative comparisons apply consistent service requirements, study periods, currencies, discount rates and assumptions about cash-flow timing.
+
+[Speaker notes]
+Week 7: Investment Appraisal.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+39
+
+=== SLIDE 40: Net Present Value: Definition and Decision Criterion ===
+[Slide text]
+WEEK 07  /  Dec 7–11     INVESTMENT APPRAISAL
+Net Present Value: Definition and Decision Criterion
+EXAM FOCUS    A project with NPV = 0 exactly meets the assumed discount-rate requirement.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+40
+CORE RELATIONSHIP
+NPV = Σ [CFₜ / (1 + i)ᵗ]      t = 0 … n
+CFₜ
+Net cash flow in year t
+i
+Discount rate per period
+t
+Time index of cash flow
+NPV
+Sum at Year 0
+INTERPRETATION AND USE
+Net present value is the algebraic sum of all discounted project cash flows, including the initial investment. A positive NPV indicates that an independent project exceeds the specified required rate of return under the assumed cash flows.
+
+[Speaker notes]
+Week 7: Investment Appraisal.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+40
+
+=== SLIDE 41: NPV as discounted cash-flow components ===
+[Slide text]
+WEEK 07  /  Dec 7–11     INVESTMENT APPRAISAL
+NPV as discounted cash-flow components
+EXAM FOCUS    Include the negative Year 0 investment when calculating NPV.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+41
+[Embedded chart: charts/slide-41.png]
+CLASS EXAMPLE AT 10%
+•
+Invest ₦1,000,000 now; receive ₦400,000 at Year 1, ₦400,000 at Year 2 and ₦600,000 at Year 3.
+•
+Present values of receipts are about ₦363,636; ₦330,579 and ₦450,789.
+•
+NPV ≈ +₦145,004; acceptance requires the cash flows and 10% rate to be credible.
+
+[Speaker notes]
+Week 7: Investment Appraisal.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+41
+
+=== SLIDE 42: Investment Acceptance and Alternative Selection ===
+[Slide text]
+WEEK 07  /  Dec 7–11     INVESTMENT APPRAISAL
+Investment Acceptance and Alternative Selection
+EXAM FOCUS    State an investment decision rule and its assumptions.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+42
+CASE STUDY
+The economic appraisal of a proposed production machine begins with confirmation of technical feasibility, applicable standards and project-specific cash-flow estimates.
+EVIDENCE / DATA
+•
+For an independent investment, NPV > 0 indicates economic acceptability at the stated discount rate.
+•
+Mutually exclusive alternatives are compared using a consistent appraisal basis and study period.
+•
+Budget limitations and unequal asset lives may restrict direct comparison.
+DECISION CRITERIA
+An independent project with NPV greater than zero is financially favourable under the assumed cash flows and discount rate. For mutually exclusive alternatives with comparable benefits and study periods, the alternative with the greater NPV is generally preferred after all technical and safety requirements are satisfied.
+The decision report must disclose the discount rate, analysis period, cash-flow estimates and applicable constraints.
+
+[Speaker notes]
+Week 7: Investment Appraisal.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+42
+
+=== SLIDE 43: Week 7 | Model questions ===
+[Slide text]
+WEEK 07  /  Dec 7–11     INVESTMENT APPRAISAL
+Week 7 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+43
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define capital investment and identify initial, operating and terminal cash flows. (6 marks)
+2
+Explain the present-worth approach and why a common valuation date is required. (6 marks)
+3
+Compute NPV for −₦600,000 now and +₦300,000 at the ends of Years 1–3 using 10%. (10 marks)
+4
+State the basic accept/reject rule for an independent investment under NPV. (4 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 7: Investment Appraisal.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Multiperiod asset commitment; flows classified by timing.
+Discount to Year 0 for equivalence.
+NPV = −600,000 + 300,000(1/1.1+1/1.21+1/1.331) ≈ +₦146,055.60.
+NPV positive accept if technical and other constraints met.
+[Notes slide-number field]
+43
+
+=== SLIDE 44: Engineering Alternatives and Their Comparability ===
+[Slide text]
+WEEK 08  /  Dec 14–18     ECONOMIC COMPARISON OF ALTERNATIVES
+Engineering Alternatives and Their Comparability
+EXAM FOCUS    Distinguish independent from mutually exclusive alternatives.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+44
+DEFINITION
+Engineering alternatives are distinct, technically feasible courses of action for meeting a specified functional requirement. Their economic consequences are compared on a common service basis.
+MUTUALLY EXCLUSIVE
+Mutually exclusive alternatives cannot be selected simultaneously for the same engineering requirement.
+INDEPENDENT
+Independent projects may be implemented separately, subject to available capital and other constraints.
+COMPARABILITY
+A valid comparison requires equivalent service capacity, reliability, quality, safety and evaluation duration.
+COMPARABILITY REQUIREMENT
+Consider two pumping systems with different rated capacities. Economic comparison is valid only after confirming that both can satisfy the required flow rate, operating duty and reliability. A lower-cost system that fails the specification is not a feasible alternative.
+
+[Speaker notes]
+Week 8: Economic Comparison of Alternatives.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+44
+
+=== SLIDE 45: Life-Cycle Cost Comparison of Engineering Assets ===
+[Slide text]
+WEEK 08  /  Dec 14–18     ECONOMIC COMPARISON OF ALTERNATIVES
+Life-Cycle Cost Comparison of Engineering Assets
+EXAM FOCUS    Explain why minimum initial cost may not imply minimum life-cycle cost.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+45
+Cost item
+Option A: repair
+Option B: replace
+Initial expenditure
+Lower initial outlay
+Higher initial outlay
+Annual running cost
+May be higher
+May be lower
+Maintenance
+Age-dependent; may escalate
+Potentially more predictable
+Salvage value
+May be negligible
+Potential resale value
+Economic comparison
+Discount relevant costs
+Discount same-period costs
+The minimum initial price does not necessarily represent the minimum life-cycle cost. Energy, maintenance, repair, downtime and residual values may determine the preferred alternative.
+
+[Speaker notes]
+Week 8: Economic Comparison of Alternatives.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+45
+
+=== SLIDE 46: Benefit–Cost Analysis of Public Engineering Projects ===
+[Slide text]
+WEEK 08  /  Dec 14–18     ECONOMIC COMPARISON OF ALTERNATIVES
+Benefit–Cost Analysis of Public Engineering Projects
+EXAM FOCUS    State what belongs in the numerator and denominator; avoid treating the ratio alone as a complete public decision.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  MIT OCW, 1.011 Project Evaluation
+46
+CORE RELATIONSHIP
+Benefit–Cost Ratio = PV(Benefits) / PV(Costs)
+PV(BENEFITS)
+Discounted measurable gains
+PV(COSTS)
+Discounted project costs
+INTERPRETATION AND USE
+For an economically defined project, a benefit–cost ratio greater than unity indicates that the present value of monetised benefits exceeds the present value of monetised costs. Unpriced social and environmental consequences must be assessed separately.
+
+[Speaker notes]
+Week 8: Economic Comparison of Alternatives.
+This slide is supported by MIT OCW, 1.011 Project Evaluation. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+46
+
+=== SLIDE 47: Worked cost comparison: pumping systems ===
+[Slide text]
+WEEK 08  /  Dec 14–18     ECONOMIC COMPARISON OF ALTERNATIVES
+Worked cost comparison: pumping systems
+EXAM FOCUS    Use present cost for alternatives with equivalent benefits and a common study period.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+47
+[Embedded chart: charts/slide-47.png]
+CONSISTENT PRESENT-COST COMPARISON
+•
+Option A: ₦1.2m initial + ₦0.32m yearly for five years.
+•
+Option B: ₦1.8m initial + ₦0.13m yearly; ₦0.2m salvage in Year 5.
+•
+At 10% discount, PV(cost) A ≈ ₦2.41m and B ≈ ₦2.17m. B is economically preferable if service is equivalent.
+
+[Speaker notes]
+Week 8: Economic Comparison of Alternatives.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+47
+
+=== SLIDE 48: Selection Criteria for Engineering Alternatives ===
+[Slide text]
+WEEK 08  /  Dec 14–18     ECONOMIC COMPARISON OF ALTERNATIVES
+Selection Criteria for Engineering Alternatives
+EXAM FOCUS    Support engineering choices with both calculations and qualitative criteria.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  MIT OCW, 1.011 Project Evaluation
+48
+CASE STUDY
+Two proposed drainage systems are compared for their capacity to provide a specified level of flood protection to a community.
+EVIDENCE / DATA
+•
+Consider present costs and maintenance.
+•
+Check reliability, safety and community access.
+•
+Document uncertainty in local cost estimates.
+APPRAISAL INTERPRETATION
+Where alternatives deliver equivalent quantified benefits, selection may be based on minimum present cost. Where benefits differ, both discounted benefits and costs must be compared, with additional consideration of public safety, access, displacement and environmental effects.
+An engineering recommendation should state its assumptions, uncertainties and conditions under which the decision could change.
+
+[Speaker notes]
+Week 8: Economic Comparison of Alternatives.
+This slide is supported by MIT OCW, 1.011 Project Evaluation. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+48
+
+=== SLIDE 49: Week 8 | Model questions ===
+[Slide text]
+WEEK 08  /  Dec 14–18     ECONOMIC COMPARISON OF ALTERNATIVES
+Week 8 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+49
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Differentiate mutually exclusive and independent engineering alternatives. (6 marks)
+2
+List four relevant cost items in the comparison of two pumping systems. (4 marks)
+3
+If PV(benefits) = ₦1.5m and PV(costs) = ₦1.2m, compute the B/C ratio and interpret it. (6 marks)
+4
+Explain three reasons why the cheapest initial purchase may not be the most economical choice. (6 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 8: Economic Comparison of Alternatives.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Exclusive alternative selection vs projects that may both proceed.
+Initial, operation, maintenance, salvage etc.
+B/C = 1.25; monetised benefits exceed monetised costs.
+Running cost, reliability/maintenance, service life, safety and salvage.
+[Notes slide-number field]
+49
+
+=== SLIDE 50: Break-Even Analysis: Definition and Cost Structure ===
+[Slide text]
+WEEK 09  /  Jan 4–8     BREAK-EVEN ANALYSIS
+Break-Even Analysis: Definition and Cost Structure
+EXAM FOCUS    Define break-even in terms of revenue, cost and zero profit.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+50
+DEFINITION
+Break-even analysis determines the level of output or sales at which total revenue exactly equals total cost, producing zero operating profit under the assumed price and cost relationships.
+FIXED COST (FC)
+Fixed cost is expenditure that does not change in total within the relevant range of activity.
+VARIABLE COST (V)
+Variable cost per unit is expenditure attributable to producing one additional unit in the linear model.
+SELLING PRICE (P)
+Unit selling price is the revenue attributable to one unit of output, assumed constant in the simple model.
+OPERATING INTERPRETATION
+Break-even quantity is the level of sales required for the unit contribution margin to recover total fixed costs. Below this level, the linear model predicts an operating loss; above it, a positive operating profit.
+
+[Speaker notes]
+Week 9: Break-even Analysis.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+50
+
+=== SLIDE 51: Break-Even Quantity and Contribution Margin ===
+[Slide text]
+WEEK 09  /  Jan 4–8     BREAK-EVEN ANALYSIS
+Break-Even Quantity and Contribution Margin
+EXAM FOCUS    Check that p > v; otherwise no finite positive break-even output exists in this linear model.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+51
+CORE RELATIONSHIP
+Q* = FC / (p − v)
+Q*
+Break-even quantity
+FC
+Fixed operating cost
+p
+Selling price per unit
+v
+Variable cost per unit
+INTERPRETATION AND USE
+The contribution margin is the difference between unit selling price and unit variable cost (p − v). Each unit sold contributes towards recovery of fixed cost. A finite positive break-even quantity requires p > v.
+
+[Speaker notes]
+Week 9: Break-even Analysis.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+51
+
+=== SLIDE 52: Worked example: production break-even ===
+[Slide text]
+WEEK 09  /  Jan 4–8     BREAK-EVEN ANALYSIS
+Worked example: production break-even
+EXAM FOCUS    Always state whether your answer is units per day, month or year.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+52
+PROBLEM
+A workshop has ₦360,000 fixed monthly cost. Each unit sells for ₦8,000 and costs ₦5,000 to make.
+DATA AND ASSUMPTIONS
+•
+FC = ₦360,000 per month
+•
+p = ₦8,000/unit
+•
+v = ₦5,000/unit
+•
+Assume all output is sold
+SOLUTION
+1
+Unit contribution = p − v = ₦3,000
+2
+Break-even output Q* = 360,000/3,000 = 120 units
+3
+At 150 units, profit = (8,000−5,000)150 − 360,000 = ₦90,000
+Break-even = 120 units/month; at 150 units, operating profit = ₦90,000.
+
+[Speaker notes]
+Week 9: Break-even Analysis.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+52
+
+=== SLIDE 53: Break-even chart: cost and revenue lines ===
+[Slide text]
+WEEK 09  /  Jan 4–8     BREAK-EVEN ANALYSIS
+Break-even chart: cost and revenue lines
+EXAM FOCUS    Label both axes and identify the intersection and loss/profit regions.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+53
+[Embedded chart: charts/slide-53.png]
+GRAPH INTERPRETATION
+•
+Total revenue and total cost meet at 120 units and ₦960,000.
+•
+Below 120 units, total cost exceeds revenue; above it, revenue exceeds cost.
+•
+The simple chart assumes constant unit price and unit variable cost within the relevant range.
+
+[Speaker notes]
+Week 9: Break-even Analysis.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+53
+
+=== SLIDE 54: Assumptions and Limitations of Break-Even Analysis ===
+[Slide text]
+WEEK 09  /  Jan 4–8     BREAK-EVEN ANALYSIS
+Assumptions and Limitations of Break-Even Analysis
+EXAM FOCUS    List the assumptions of a linear break-even model.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+54
+CASE STUDY
+A manufacturing workshop proposes to increase monthly output from the calculated break-even quantity of 120 units to 200 units.
+EVIDENCE / DATA
+•
+Expected market demand at the proposed output level
+•
+Constancy of selling price and unit variable cost
+•
+Additional fixed expenditure from overtime or capacity expansion
+MODEL LIMITATIONS
+The linear break-even model assumes constant unit selling price, constant unit variable cost and fixed expenditure within a specified activity range. Changes in capacity, overtime requirements, demand or product mix may invalidate these assumptions.
+Break-even is a short-run cost–volume measure; it does not replace discounted investment appraisal.
+
+[Speaker notes]
+Week 9: Break-even Analysis.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+54
+
+=== SLIDE 55: Week 9 | Model questions ===
+[Slide text]
+WEEK 09  /  Jan 4–8     BREAK-EVEN ANALYSIS
+Week 9 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+55
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define break-even point and explain its importance in production planning. (5 marks)
+2
+Derive the break-even formula from TR = TC. (6 marks)
+3
+For FC = ₦400,000, p = ₦10,000 and v = ₦6,000, calculate break-even quantity. (6 marks)
+4
+Sketch and interpret a labelled break-even chart, including profit and loss regions. (8 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 9: Break-even Analysis.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Revenue exactly equals total operating costs.
+pQ = FC + vQ; Q = FC/(p-v).
+Q* = 400,000/4,000 = 100 units.
+Revenue line through origin and cost line with FC intercept.
+[Notes slide-number field]
+55
+
+=== SLIDE 56: Simple Payback Period: Definition and Use ===
+[Slide text]
+WEEK 10  /  Jan 11–15     PAYBACK AND PROFITABILITY
+Simple Payback Period: Definition and Use
+EXAM FOCUS    Define payback and state two limitations.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+56
+DEFINITION
+The simple payback period is the elapsed time required for accumulated undiscounted net cash inflows to equal the initial investment outlay.
+CONSTANT ANNUAL RECEIPTS
+For constant annual net receipts, payback equals initial investment divided by the annual receipt.
+UNEQUAL RECEIPTS
+For unequal receipts, cumulative inflows are calculated until the initial investment is recovered.
+INTERPRETATION
+Simple payback indicates the duration of capital recovery, not the total economic return.
+APPLICATION AND LIMITATIONS
+Payback analysis is used as an elementary measure of liquidity and capital recovery. Its simple form disregards the time value of money and cash flows occurring after the investment has been recovered.
+
+[Speaker notes]
+Week 10: Payback and Profitability.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+56
+
+=== SLIDE 57: Payback Period with Unequal Cash Receipts ===
+[Slide text]
+WEEK 10  /  Jan 11–15     PAYBACK AND PROFITABILITY
+Payback Period with Unequal Cash Receipts
+EXAM FOCUS    State the interpolation assumption when receipts are given only at year-end.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+57
+PROBLEM
+A machine requires an initial investment of ₦900,000 and generates net receipts of ₦200,000, ₦300,000, ₦350,000 and ₦400,000 in Years 1–4.
+DATA AND ASSUMPTIONS
+•
+Initial cash cost ₦900,000
+•
+Receipts Y1–Y4: ₦200k, ₦300k, ₦350k, ₦400k
+•
+Assume cash receipts accrue uniformly within Year 4
+SOLUTION
+1
+Cumulative recovery after Year 2 = ₦500,000
+2
+After Year 3 = ₦850,000; amount unrecovered = ₦50,000
+3
+Fraction of Year 4 = ₦50,000 / ₦400,000 = 0.125
+Payback = 3.125 years under uniform Year 4 receipts; if receipts occur only at year-end, recovery is in Year 4.
+
+[Speaker notes]
+Week 10: Payback and Profitability.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+
+PAYBACK CONVENTION: The fractional result of 3.125 years assumes the Year 4 net receipt accrues evenly over the year. If all stated cash flows occur strictly at year-end, the initial investment is recovered at the end of Year 4. Make the assumed receipt timing explicit when marking exam solutions.
+[Notes slide-number field]
+57
+
+=== SLIDE 58: Cumulative Cash Flow and Payback Time ===
+[Slide text]
+WEEK 10  /  Jan 11–15     PAYBACK AND PROFITABILITY
+Cumulative Cash Flow and Payback Time
+EXAM FOCUS    Payback occurs where cumulative net cash first reaches zero.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+58
+[Embedded chart: charts/slide-58.png]
+READING THE CURVE
+•
+At the time of purchase, cumulative cash balance begins at −₦900,000.
+•
+The line approaches zero as cash receipts recover the investment.
+•
+Crossing between Years 3 and 4 requires a within-year receipt assumption for fractional-year interpolation.
+
+[Speaker notes]
+Week 10: Payback and Profitability.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+58
+
+=== SLIDE 59: Simple Return on Investment (ROI) ===
+[Slide text]
+WEEK 10  /  Jan 11–15     PAYBACK AND PROFITABILITY
+Simple Return on Investment (ROI)
+EXAM FOCUS    Explain the ROI convention used in the question before calculating.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+59
+CORE RELATIONSHIP
+Simple ROI = Annual net profit / Investment × 100%
+NUMERATOR
+Defined annual net profit
+DENOMINATOR
+Defined investment base
+OUTPUT
+Percentage for stated period
+INTERPRETATION AND USE
+Simple return on investment is the ratio of a specified annual accounting profit to a defined investment base, expressed as a percentage. It is convention-dependent and does not discount cash flows; it must not be equated with IRR or NPV.
+
+[Speaker notes]
+Week 10: Payback and Profitability.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+59
+
+=== SLIDE 60: Comparison of Payback, ROI and Net Present Value ===
+[Slide text]
+WEEK 10  /  Jan 11–15     PAYBACK AND PROFITABILITY
+Comparison of Payback, ROI and Net Present Value
+EXAM FOCUS    Compare the decision information supplied by payback, ROI and NPV.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+60
+Method
+Main question answered
+Important limitation
+Payback
+Time required to recover initial cash outlay
+Omits cash flows after recovery
+Simple ROI
+Annual accounting profit relative to invested capital
+Definition-dependent; ignores timing
+NPV
+Present value of net project cash benefits
+Depends on rates and cash-flow forecasts
+Decision practice
+Use indicators together when needed
+Preserve technical and safety constraints
+Payback, simple ROI and NPV measure different characteristics of a project and may produce different rankings. Selection should be based on a stated criterion.
+
+[Speaker notes]
+Week 10: Payback and Profitability.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+60
+
+=== SLIDE 61: Week 10 | Model questions ===
+[Slide text]
+WEEK 10  /  Jan 11–15     PAYBACK AND PROFITABILITY
+Week 10 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+61
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define simple payback and list two strengths and two limitations. (6 marks)
+2
+An equipment purchase costs ₦1,000,000 and saves ₦250,000 yearly. Find simple payback. (6 marks)
+3
+Compute simple annual ROI if net annual profit is ₦180,000 on an investment of ₦900,000. (6 marks)
+4
+Explain why a project with shorter payback need not be the best investment. (5 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 10: Payback and Profitability.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Time for cumulative undiscounted inflows to recover outlay.
+1m / 250k = 4 years.
+180k/900k ×100 = 20% annually.
+Later cash flows and TVM omitted.
+[Notes slide-number field]
+61
+
+=== SLIDE 62: Depreciation: Accounting Concept and Physical Causes ===
+[Slide text]
+WEEK 11  /  Jan 18–22     DEPRECIATION AND EQUIPMENT REPLACEMENT
+Depreciation: Accounting Concept and Physical Causes
+EXAM FOCUS    Distinguish depreciation, physical deterioration and market value.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+62
+DEFINITION
+Depreciation is the systematic allocation of the depreciable amount of a tangible asset over its estimated useful life. Physical deterioration and obsolescence may also reduce the asset’s economic or market value.
+PHYSICAL DETERIORATION
+Physical deterioration includes wear, corrosion, fatigue and progressive loss of mechanical performance.
+FUNCTIONAL OBSOLESCENCE
+Functional obsolescence occurs when an asset becomes less useful or competitive because of technological change.
+ACCOUNTING DISTINCTION
+Accounting depreciation is a non-cash expense; repairs and replacement expenditure are cash outflows.
+BOOK VALUE VERSUS MARKET VALUE
+Book value is the recorded acquisition value less accumulated accounting depreciation. Market value is the amount obtainable through sale under current market conditions. These values need not coincide.
+
+[Speaker notes]
+Week 11: Depreciation and Equipment Replacement.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+62
+
+=== SLIDE 63: Straight-Line Depreciation and Book Value ===
+[Slide text]
+WEEK 11  /  Jan 18–22     DEPRECIATION AND EQUIPMENT REPLACEMENT
+Straight-Line Depreciation and Book Value
+EXAM FOCUS    Keep book value distinct from projected resale price.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+63
+CORE RELATIONSHIP
+Annual D = (Initial Cost − Salvage Value) / Useful Life
+INITIAL COST
+Acquisition basis
+SALVAGE VALUE
+Expected residual value
+USEFUL LIFE
+Number of years
+ANNUAL D
+Constant periodic charge
+INTERPRETATION AND USE
+Straight-line depreciation allocates the depreciable amount—initial cost less estimated salvage value—equally across an asset’s useful life. Book value declines by a constant amount each period under this method.
+
+[Speaker notes]
+Week 11: Depreciation and Equipment Replacement.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+63
+
+=== SLIDE 64: Worked example: annual depreciation ===
+[Slide text]
+WEEK 11  /  Jan 18–22     DEPRECIATION AND EQUIPMENT REPLACEMENT
+Worked example: annual depreciation
+EXAM FOCUS    Show the depreciation base and the year for which book value is requested.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+64
+PROBLEM
+A workshop machine costs ₦1,200,000, has an estimated salvage value of ₦200,000 and useful life of 5 years.
+DATA AND ASSUMPTIONS
+•
+Initial cost = ₦1,200,000
+•
+Salvage value = ₦200,000
+•
+Useful life = 5 years
+SOLUTION
+1
+Depreciable amount = ₦1,200,000 − ₦200,000 = ₦1,000,000
+2
+Annual straight-line D = 1,000,000/5 = ₦200,000
+3
+Book value after 3 years = 1,200,000 − 3(200,000) = ₦600,000
+Annual D = ₦200,000; book value after Year 3 = ₦600,000.
+
+[Speaker notes]
+Week 11: Depreciation and Equipment Replacement.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+64
+
+=== SLIDE 65: Book value and salvage value ===
+[Slide text]
+WEEK 11  /  Jan 18–22     DEPRECIATION AND EQUIPMENT REPLACEMENT
+Book value and salvage value
+EXAM FOCUS    Identify whether a question asks for book value or physical resale value.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+65
+[Embedded chart: charts/slide-65.png]
+READ THE ASSET-VALUE TREND
+•
+Straight-line depreciation produces a constant annual decline in book value.
+•
+The dashed line marks the assumed ₦200,000 end-of-life salvage value.
+•
+Declining-balance methods allocate more depreciation to early years; the model and rate must be stated.
+
+[Speaker notes]
+Week 11: Depreciation and Equipment Replacement.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+65
+
+=== SLIDE 66: Economic Analysis of Equipment Replacement ===
+[Slide text]
+WEEK 11  /  Jan 18–22     DEPRECIATION AND EQUIPMENT REPLACEMENT
+Economic Analysis of Equipment Replacement
+EXAM FOCUS    Explain relevant costs in a defender-versus-challenger comparison.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+66
+CASE STUDY
+Equipment replacement compares continued operation of an existing asset (the defender) with acquisition of a proposed alternative (the challenger).
+EVIDENCE / DATA
+•
+Future energy, repairs, maintenance and downtime
+•
+Replacement purchase price, installation and current disposal receipts
+•
+Equivalent service capacity and evaluation period
+RELEVANT REPLACEMENT COSTS
+The defender’s original acquisition expenditure is a sunk cost. Replacement analysis considers the defender’s present disposal value, its future operating and maintenance costs, and the challenger’s acquisition, operating and terminal cash flows.
+Equipment age alone does not constitute an economic justification for replacement.
+
+[Speaker notes]
+Week 11: Depreciation and Equipment Replacement.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+66
+
+=== SLIDE 67: Week 11 | Model questions ===
+[Slide text]
+WEEK 11  /  Jan 18–22     DEPRECIATION AND EQUIPMENT REPLACEMENT
+Week 11 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+67
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define depreciation and explain three causes of asset-value decline. (6 marks)
+2
+Calculate annual straight-line depreciation of an ₦800,000 machine with ₦100,000 salvage over 7 years. (6 marks)
+3
+Determine its book value after 4 years using the straight-line method. (6 marks)
+4
+Explain the difference between sunk cost and relevant future cost in equipment replacement. (6 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 11: Depreciation and Equipment Replacement.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Accounting allocation; wear, ageing and obsolescence.
+D=(800k-100k)/7=₦100,000/year.
+BV=800k−4(100k)=₦400,000.
+Past paid price is sunk; future operating, disposal and replacement costs are relevant.
+[Notes slide-number field]
+67
+
+=== SLIDE 68: Inflation, General Prices and Purchasing Power ===
+[Slide text]
+WEEK 12  /  Jan 25–29     INFLATION AND ECONOMIC RISK
+Inflation, General Prices and Purchasing Power
+EXAM FOCUS    Define inflation and distinguish general inflation from a price change for one good.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+68
+DEFINITION
+Inflation is a sustained rise in the general price level of goods and services across an economy, associated with a decline in the purchasing power of a unit of money.
+PRICE LEVEL
+The general price level represents the aggregate prices of a representative collection of goods and services.
+PROJECT BUDGETS
+Expected price escalation may increase nominal costs of fuel, labour, equipment and maintenance.
+RATE CONSISTENCY
+Projected nominal cash flows should be evaluated with consistent nominal discount rates; real flows require real rates.
+NIGERIAN ENGINEERING CONTEXT
+In Nigerian engineering projects, inflation can affect energy expenses, equipment maintenance and input procurement. Project estimates should identify the pricing date and distinguish verified quotations from hypothetical teaching assumptions.
+
+[Speaker notes]
+Week 12: Inflation and Economic Risk.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+68
+
+=== SLIDE 69: Inflation and the purchasing power of money ===
+[Slide text]
+WEEK 12  /  Jan 25–29     INFLATION AND ECONOMIC RISK
+Inflation and the purchasing power of money
+EXAM FOCUS    Purchasing power falls as the general price level rises, other things equal.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  OpenStax (2022), Principles of Economics, 3e
+69
+[Embedded chart: charts/slide-69.png]
+ECONOMIC INTERPRETATION
+•
+At 12% assumed annual inflation, ₦100 loses purchasing power relative to the base year.
+•
+One-year equivalent purchasing power is 100/1.12 ≈ 89.29 base-year units.
+•
+The chart illustrates a hypothetical constant inflation rate, not a forecast for Nigeria.
+
+[Speaker notes]
+Week 12: Inflation and Economic Risk.
+This slide is supported by OpenStax (2022), Principles of Economics, 3e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+69
+
+=== SLIDE 70: Nominal Interest Rates and Real Returns ===
+[Slide text]
+WEEK 12  /  Jan 25–29     INFLATION AND ECONOMIC RISK
+Nominal Interest Rates and Real Returns
+EXAM FOCUS    Do not simply subtract high rates without noting it is an approximation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+70
+CORE RELATIONSHIP
+1 + iₙ = (1 + iᵣ)(1 + f)
+Iₙ
+Nominal interest rate
+Iᵣ
+Real rate of return
+F
+Assumed inflation rate
+INTERPRETATION AND USE
+The nominal interest rate measures monetary growth, whereas the real rate measures growth after allowing for general price inflation. For 18% nominal return and 12% inflation, the real return is (1.18/1.12) − 1 = 5.36%.
+
+[Speaker notes]
+Week 12: Inflation and Economic Risk.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+70
+
+=== SLIDE 71: Exchange-rate exposure on imported equipment ===
+[Slide text]
+WEEK 12  /  Jan 25–29     INFLATION AND ECONOMIC RISK
+Exchange-rate exposure on imported equipment
+EXAM FOCUS    Always label the currency pair and exchange-rate units.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+71
+PROBLEM
+An imported pump component costs US$1,000. Compare its naira purchase cost at assumed rates of ₦1,300/$ and ₦1,500/$.
+DATA AND ASSUMPTIONS
+•
+Foreign currency price = $1,000
+•
+Scenario A: ₦1,300 per $1
+•
+Scenario B: ₦1,500 per $1
+•
+Ignore customs and freight
+SOLUTION
+1
+Cost at Scenario A = 1,000 × 1,300 = ₦1,300,000
+2
+Cost at Scenario B = 1,000 × 1,500 = ₦1,500,000
+3
+Difference = ₦200,000, or 15.38% of Scenario A
+A weaker naira in this hypothetical scenario raises the imported cost by ₦200,000.
+
+[Speaker notes]
+Week 12: Inflation and Economic Risk.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+71
+
+=== SLIDE 72: Risk, Uncertainty and Scenario Analysis ===
+[Slide text]
+WEEK 12  /  Jan 25–29     INFLATION AND ECONOMIC RISK
+Risk, Uncertainty and Scenario Analysis
+EXAM FOCUS    List influential assumptions and evaluate more than one plausible scenario.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  MIT OCW, 1.011 Project Evaluation
+72
+[Embedded chart: charts/slide-72.png]
+DEFINITIONS AND SCENARIO ANALYSIS
+•
+Risk concerns possible outcomes for which probabilities can be estimated or meaningfully assigned.
+•
+Uncertainty concerns incomplete knowledge of future outcomes, including cases where credible probabilities are unavailable.
+•
+Scenario analysis evaluates project results under internally consistent best-case, base-case and worst-case assumptions.
+
+[Speaker notes]
+Week 12: Inflation and Economic Risk.
+This slide is supported by MIT OCW, 1.011 Project Evaluation. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+72
+
+=== SLIDE 73: Week 12 | Model questions ===
+[Slide text]
+WEEK 12  /  Jan 25–29     INFLATION AND ECONOMIC RISK
+Week 12 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+73
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Define inflation and purchasing power; distinguish general inflation from a single price increase. (6 marks)
+2
+Calculate the one-year real purchasing power of ₦100 at 10% assumed inflation. (5 marks)
+3
+Find the naira cost of a $2,000 component at ₦1,400/$ and ₦1,600/$. (6 marks)
+4
+Differentiate risk from uncertainty and explain one-way sensitivity analysis. (6 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 12: Inflation and Economic Risk.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+General price-level rise, not one isolated product.
+100/1.10 = 90.91 units of base-year purchasing power.
+₦2.8m and ₦3.2m; increase ₦400,000.
+Test model outcome by varying one assumption, holding others constant.
+[Notes slide-number field]
+73
+
+=== SLIDE 74: Integrated Engineering Project Cost Analysis ===
+[Slide text]
+WEEK 13  /  Feb 1–5     ENGINEERING ECONOMIC APPLICATIONS
+Integrated Engineering Project Cost Analysis
+EXAM FOCUS    Set out the calculation method and engineering assumptions before recommending a project.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+74
+Engineering project appraisal combines technical requirements, estimated costs and benefits, dated cash flows, an appropriate study period and explicit economic selection criteria.
+01
+Specify
+Service level; study period
+02
+Estimate
+CAPEX, OPEX, salvage
+03
+Model
+Dated net cash flows
+04
+Assess
+NPV, break-even, payback
+05
+Report
+Choice, assumptions, risks
+ILLUSTRATIVE ENGINEERING DECISION
+A campus water project should document service-capacity requirements and the assumptions used to estimate capital outlay, maintenance, energy, asset life and residual value.
+
+[Speaker notes]
+Week 13: Engineering Economic Applications.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+74
+
+=== SLIDE 75: Evaluation Checklist for Engineering Investments ===
+[Slide text]
+WEEK 13  /  Feb 1–5     ENGINEERING ECONOMIC APPLICATIONS
+Evaluation Checklist for Engineering Investments
+EXAM FOCUS    Describe the factors required for an engineering investment recommendation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Park (2022), Fundamentals of Engineering Economics, 4e
+75
+Question
+Engineering evidence
+Economic evidence
+Can it do the work?
+Capacity, quality and reliability
+Infeasible options excluded
+What will it cost?
+Installation, energy, maintenance
+Dated cost and salvage estimates
+How long will it serve?
+Life, duty cycle and downtime
+Common evaluation period
+Can we afford it?
+Implementation schedule
+Initial cash demand / finance
+What could change?
+Critical components and operations
+Price, forex and sensitivity
+Engineering investment appraisal excludes technically infeasible or unsafe alternatives before applying financial selection criteria.
+
+[Speaker notes]
+Week 13: Engineering Economic Applications.
+This slide is supported by Park (2022), Fundamentals of Engineering Economics, 4e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+75
+
+=== SLIDE 76: Nigerian Case Study: Alternative Power-Supply Systems ===
+[Slide text]
+WEEK 13  /  Feb 1–5     ENGINEERING ECONOMIC APPLICATIONS
+Nigerian Case Study: Alternative Power-Supply Systems
+EXAM FOCUS    Compare alternatives over an identical study period and output requirement.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  MIT OCW, 1.011 Project Evaluation
+76
+CASE STUDY
+A Nigerian workshop is evaluating a diesel generator and solar–battery installation that are specified to deliver equivalent electrical output and required service reliability.
+EVIDENCE / DATA
+•
+Diesel generation: relatively low initial cost but recurring fuel, servicing and emissions impacts.
+•
+Solar–battery supply: higher initial expenditure and battery replacement needs, but limited purchased fuel.
+•
+Availability, downtime, energy demand and component replacement should be quantified.
+ECONOMIC COMPARISON
+The alternatives should be evaluated over a common service life, with present values calculated for initial investment, energy, maintenance and replacement costs. Changes in fuel prices and equipment availability should be tested through sensitivity or scenario analysis.
+The preferred system depends on project-specific technical performance and documented economic assumptions.
+
+[Speaker notes]
+Week 13: Engineering Economic Applications.
+This slide is supported by MIT OCW, 1.011 Project Evaluation. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+76
+
+=== SLIDE 77: Technical Decision Memoranda and Engineering Reporting ===
+[Slide text]
+WEEK 13  /  Feb 1–5     ENGINEERING ECONOMIC APPLICATIONS
+Technical Decision Memoranda and Engineering Reporting
+EXAM FOCUS    Write conclusions as recommendations with an explicit reason and qualification.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  MIT OCW, 1.011 Project Evaluation
+77
+DEFINITION
+An engineering decision memorandum is a concise professional report presenting a specified engineering problem, feasible alternatives, evaluation methods, quantitative findings and a reasoned recommendation.
+PROBLEM AND ALTERNATIVES
+Statement of the functional requirement and feasible alternatives considered.
+METHOD AND RESULTS
+Description of the study period, discount rate, relevant data and calculation procedure.
+RECOMMENDATION
+Selection of the preferred alternative with supporting evidence and principal uncertainties.
+ACADEMIC INTEGRITY
+All cost data should identify their origin and date; hypothetical figures must be labelled accordingly. Calculations, assumptions and individual project contributions should be traceable and documented.
+
+[Speaker notes]
+Week 13: Engineering Economic Applications.
+This slide is supported by MIT OCW, 1.011 Project Evaluation. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+77
+
+=== SLIDE 78: Revision Summary: Engineering Economic Formulae ===
+[Slide text]
+WEEK 13  /  Feb 1–5     ENGINEERING ECONOMIC APPLICATIONS
+Revision Summary: Engineering Economic Formulae
+EXAM FOCUS    Recognise which method fits each type of engineering-economy problem.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+78
+Method
+Core relationship
+Typical use
+Total cost
+TC = FC + vQ
+Estimate operating cost
+Compound interest
+F = P(1+i)ⁿ
+Move money forward in time
+Present value
+P = F/(1+i)ⁿ
+Move money to time zero
+NPV
+Σ CFₜ/(1+i)ᵗ
+Judge investment value
+Break-even
+Q* = FC/(p−v)
+Find zero-profit output
+Straight-line D
+D = (C−S)/n
+Estimate annual book charge
+Examination solutions should define variables, specify interest periods, show intermediate calculations, retain units and provide an interpretation of the result.
+
+[Speaker notes]
+Week 13: Engineering Economic Applications.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+[Notes slide-number field]
+78
+
+=== SLIDE 79: Week 13 | Model questions ===
+[Slide text]
+WEEK 13  /  Feb 1–5     ENGINEERING ECONOMIC APPLICATIONS
+Week 13 | Model questions
+EXAM FOCUS    Prepare concise definitions, transparent workings and an economic interpretation.
+GET 303  ·  Engineering Economics  ·  2026/2027
+READING  Blank & Tarquin (2024), Engineering Economy, 9e
+79
+MODEL EXAMINATION AND TUTORIAL QUESTIONS
+1
+Outline five stages in the economic appraisal of an engineering project. (5 marks)
+2
+Compare a generator and a solar–battery alternative using four technical and economic criteria. (8 marks)
+3
+State and explain three sources of uncertainty in a Nigerian equipment investment. (6 marks)
+4
+A workshop has FC ₦300,000, price ₦7,500 and unit variable cost ₦4,500. Compute break-even quantity and interpret. (6 marks)
+Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+
+[Speaker notes]
+Week 13: Engineering Economic Applications.
+This slide is supported by Blank & Tarquin (2024), Engineering Economy, 9e. Values in class examples are hypothetical naira amounts unless separately sourced.
+
+INDICATIVE MARKING GUIDANCE
+Specification, estimate, cash flows, appraisal, recommendation.
+Performance, initial cost, fuel/energy, maintenance, reliability, replacement and risk.
+Inflation, forex, fuel costs, supplier price changes and downtime.
+Q* = 300k/(7.5k−4.5k)=100 units; operating result zero at 100 units.
+[Notes slide-number field]
+79
+
+=== SLIDE 80: Core textbooks and open learning sources ===
+[Slide text]
+Core textbooks and open learning sources
+Blank, L. T., & Tarquin, A. J. (2024). Engineering Economy (9th ed.). McGraw Hill.
+Publisher: mheducation.com/highered/product/engineering-economy-blank.html
+Park, C. S. (2022). Fundamentals of Engineering Economics (4th ed.). Pearson.
+Publisher: pearson.com/en-us/subject-catalog/p/fundamentals-of-engineering-economics/
+OpenStax (2022). Principles of Economics 3e. Rice University.
+Free open textbook: openstax.org/details/books/principles-economics-3e/
+MIT OpenCourseWare (2011). 1.011 Project Evaluation.
+Open lecture material: ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/
+GET 303  |  REFERENCE MATERIALS
+80
+
+[Speaker notes]
+
+[Notes slide-number field]
+80
+
+=== SLIDE 81: Reference use and revision conventions ===
+[Slide text]
+Reference use and revision conventions
+Content basis
+The 13-week topics and four subtopics per week follow the uploaded GET303_Course_Outline(1).pdf.
+Textbook use
+Definitions are academically grounded paraphrases; no textbook passage is reproduced verbatim.
+Worked examples
+All prices, interest rates and exchange-rate scenarios are illustrative, not real-time Nigerian quotations.
+Examination method
+Show formulas, dates, rate conventions, units, intermediate steps and an interpreted decision.
+GET 303  |  REFERENCE MATERIALS
+81
+
+[Speaker notes]
+
+[Notes slide-number field]
+81
+
