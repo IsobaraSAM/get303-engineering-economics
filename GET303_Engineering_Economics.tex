@@ -130,13 +130,21 @@
 \makeatletter
 \newenvironment{inlinefigure}{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\def\@captype{figure}}{\end{minipage}\par\medskip}
 \makeatother
+
+\newcommand{\slidemark}[1]{\par\vspace{-4pt}{\raggedleft\small Slide #1\par}\vspace{2pt}}
+\newcommand{\srclabel}[1]{\par\medskip\noindent\textbf{#1}\par\nopagebreak\smallskip}
+\newcommand{\plainterms}[1]{\par\smallskip\noindent\rule{1.2em}{0.4pt}\;\textit{In plain terms.} #1\par\medskip}
+\newenvironment{lecturernote}{\par\smallskip\small\begin{quote}}{\end{quote}\normalsize}
+\newcommand{\weekfocus}[1]{\par\medskip\noindent\textbf{Exam focus.} \textit{#1}\par}
+\raggedbottom
 \begin{document}
+
 \hypersetup{pageanchor=false}
 \begin{titlepage}
   \centering
-  \vspace*{2.4cm}
+  \vspace*{2.6cm}
   {\small FEDERAL UNIVERSITY OF TECHNOLOGY, IKOT ABASI}\par
-  \vspace{1.85cm}
+  \vspace{1.8cm}
   {\color{accent}\rule{\linewidth}{0.9pt}}\par
   \vspace{0.55cm}
   {\Large\bfseries GET 303}\par
@@ -144,37 +152,64 @@
   {\Huge\bfseries Engineering Economics}\par
   \vspace{0.6cm}
   {\color{accent}\rule{\linewidth}{0.9pt}}\par
-  \vspace{1.05cm}
-  {\large Lecture notes, worked examples and model answers}\par
-  \vspace{1.25cm}
-  {\normalsize 300 level \quad $\cdot$ \quad 2 credit units \quad $\cdot$ \quad 30 lecture hours}\par
+  \vspace{1.2cm}
+  {\large Lecture notes and worked examples}\par
+  \vspace{0.4cm}
+  {\small The economic evaluation of engineering alternatives, investments and operating decisions}\par
+  \vspace{0.9cm}
+  {\small 300-level undergraduate \quad $\cdot$ \quad 2 credit units \quad $\cdot$ \quad 30 lecture hours}\par
+  \vspace{0.2cm}
+  {\small SESSION: First semester 2026/2027 \quad $\cdot$ \quad 13 weeks: concepts, calculations, applications}\par
   \vfill
   {\normalsize First semester, 2026/2027}\par
 \end{titlepage}
 \hypersetup{pageanchor=true}
 \tableofcontents
 \clearpage
+\chapter*{How to use these notes}
+\addcontentsline{toc}{chapter}{How to use these notes}
+The notes follow the thirteen weeks of the course in the order the lectures take
+them. Each week opens with what it covers and how it follows the week before.
+Every lecture slide then becomes one numbered section, under its own title, with
+the headings and wording of the lecture kept in place.
 
-\chapter{Introduction to Engineering Economics}
+A short italic note under a section, marked In plain terms, explains the idea in
+simpler language. It is a reading aid, never a replacement for the lecture text
+above it.
 
-These notes follow the thirteen teaching weeks of GET 303. The questions at the end of each chapter are the course model questions, with worked answers. Monetary amounts are in Nigerian naira, written NGN.
+The questions at the end of each week are the course's model questions, with their
+marks and the marking guidance.
 
-\section{Feasibility before economic selection}
-\begin{definition}
-Engineering economics is the application of economic principles and quantitative analysis to the evaluation of costs and benefits associated with feasible engineering alternatives.
-\end{definition}
-
-\textbf{Basis of economic comparison.} Relevant costs and benefits are estimated for defined dates, performance requirements and evaluation periods.
-
-\textbf{Areas of application.} Engineering design; capital investment; asset operation; maintenance; rehabilitation; replacement.
-
-\textbf{Principle of selection.} The preferred alternative must satisfy technical specifications, safety requirements and economic criteria.
-A design is technically feasible when it can meet the required duty, capacity, reliability, safety and applicable standards. Economic desirability asks which feasible design makes better use of scarce resources, under the stated decision criterion. A lower cost cannot make an unsafe design feasible.
-
+\chapter{Week 1: Introduction to Engineering Economics}
+\noindent\textbf{This week.} The subject, its vocabulary and the shape of a decision.\par
+\noindent\textbf{How it follows the last week.} Nothing precedes this week. It establishes why an engineering choice is an economic choice, what scarcity and opportunity cost mean here, and the five stages every later week fills in.\par
+\weekfocus{Define engineering economics, explain scarcity and opportunity cost, and lay out the decision stages.}
+\medskip
+\section{Engineering Economics: Definition and Scope}
+\slidemark{2}
+\srclabel{DEFINITION}
+Engineering economics is the application of economic principles and quantitative analysis to the evaluation of costs and benefits associated with feasible engineering alternatives.\par
+\srclabel{AREAS OF APPLICATION}
+Engineering design, capital investment, asset operation, maintenance, rehabilitation and replacement.\par
+\srclabel{BASIS OF ECONOMIC COMPARISON}
+Relevant costs and benefits are estimated for defined dates, performance requirements and evaluation periods.\par
+\srclabel{PRINCIPLE OF SELECTION}
+The preferred alternative must satisfy technical specifications, safety requirements and economic criteria.\par
+\srclabel{ILLUSTRATIVE ENGINEERING DECISION}
+A water utility is considering repair of an existing pump or procurement of a replacement. Both alternatives must first meet the required flow rate and reliability. Their acquisition, operating and maintenance costs can then be evaluated over a common period.\par
+The lowest acquisition cost does not necessarily produce the minimum life-cycle cost.\par
+\plainterms{The subject compares options that already work technically, using dated cash rather than opinion. A cheaper pump that fails the duty is not a cheaper option, it is not an option.}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+The economic decision begins with verification that all proposed alternatives satisfy the required engineering duty, safety standards and reliability. Economic appraisal then compares their dated costs and benefits on a common analytical basis.\par
+\end{lecturernote}
+\section{Applications of Engineering Economics}
+\slidemark{3}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
 \begin{center}
-\begin{tabular}{@{}p{0.16\linewidth}p{0.46\linewidth}p{0.28\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.50\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}@{}}
 \toprule
-Engineering stage & Economic consideration & Indicative cost or value \\
+\textbf{Engineering stage} & \textbf{Economic consideration} & \textbf{Indicative cost or value} \\
 \midrule
 Planning & Project justification, budget availability and expected benefits & Capital budget; expected benefit \\
 Design & Relative costs of technically acceptable designs & Material, energy and operating costs \\
@@ -182,946 +217,1377 @@ Operation & Operating efficiency and expenditure requirements & Fuel, labour and
 Renewal & Future repair, replacement and residual-value consequences & Future cost, service life and salvage \\
 \bottomrule
 \end{tabular}
-\end{center}
-
-\textbf{Scarcity.} Scarcity is the condition in which available resources are insufficient to satisfy all competing requirements simultaneously. \textbf{Opportunity cost.} Opportunity cost is the value of the best feasible alternative forgone when a resource is allocated to a particular use. \textbf{Productive efficiency.} Productive efficiency is the achievement of a specified output with the minimum practicable resource input under given technology.
-
-A university has \ngn{3 million} for either generator rehabilitation or repairs to laboratory computers. Selection of one option prevents the same funds from being allocated to the other, so the opportunity cost is the value of the best alternative not selected.
-
-\clearpage
-\section{Decision process and pump case}
-The five stages are to define the need and constraints, identify feasible alternatives, estimate their dated costs and benefits, compare on a common basis, and document the recommendation with its assumptions. For a water system, the service basis includes flow, usable storage and reliability, not merely the pump's purchase price.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.85\linewidth]{figures/pump_sketch.png}
-\caption{Simplified campus water supply. The repair and replacement options are evaluated against the same water delivery requirement.}
-\end{figure}
-
-\begin{example}
-A campus needs a pump for three years. Repair costs \ngn{480,000} now and \ngn{190,000} a year. Replacement costs \ngn{960,000} now and \ngn{60,000} a year. Compare the undiscounted costs.
-\end{example}
-\begin{assumptionbox}
-\AssumptionLabel Both options meet the same service requirement. No salvage, different downtime cost, or additional outlay is specified. The listed costs are the only amounts counted, and discounting is excluded as directed.
-\end{assumptionbox}
-\Solution
-Undiscounted cost is the initial payment plus all listed annual payments. In NGN thousands,
-\[
- C_{\mathrm{repair}}=480+3(190)=1{,}050,
- \qquad C_{\mathrm{replace}}=960+3(60)=1{,}140.
-\]
-\Verify
-Replacement requires \ngn{480,000} more now and saves \ngn{130,000} in each of three years. Its operating savings total \ngn{390,000}, leaving \ngn{90,000} of the premium unrecovered.
-\begin{finalanswer}
-\FinalAnswerLabel Repair costs \ngn{1,050,000}, replacement \ngn{1,140,000}. Repair is cheaper by \ngn{90,000} on the stated basis.
-\end{finalanswer}
-\begin{remark}
-If repair causes additional downtime or if replacement has significant resale proceeds, include those dated differences before relying on the ranking. Report both the decision and the assumption that makes it valid.
-\end{remark}
-
-
-
-\chapter{Fundamental Economic Principles}
-
-\section{Scarcity and the production frontier}
-A production possibility frontier shows the greatest attainable output combinations with fixed resources and technology. Moving from A to B in Figure~\ref{fig:frontier} raises solar installations but gives up pump installations. The graph's slope measures the rate of that trade-off. A point inside the frontier is feasible but productively inefficient. A point outside is infeasible with the resources and technology assumed. Its outward reach can change with more technicians, machine hours or better technology.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.91\linewidth]{figures/frontier.png}
-\caption{Illustrative production frontier. A and B are efficient combinations at the assumed capacity.}
-\label{fig:frontier}
-\end{figure}
-
-An explicit cost is an actual payment. An opportunity cost can arise without one. If one fabrication machine-hour can earn contribution of \ngn{18,000} from job A or \ngn{25,000} from job B, the opportunity cost of choosing A is B's \ngn{25,000}. The \ngn{7,000} difference is A's disadvantage, found equivalently by subtracting B from A to get a net gain of negative \ngn{7,000}. The machine's nonrecoverable past purchase payment is a sunk cost and does not enter this forward choice.
-
-\clearpage
-\section{Demand, supply and market equilibrium}
-Demand is the relationship between price and the quantity buyers are willing and able to buy per period, other influences held constant. Supply gives the quantity sellers are willing and able to offer. At equilibrium, $Q_d=Q_s$. A price above equilibrium creates excess supply on these curves, while a price below creates excess demand. A change in the good's own price causes movement along a given curve. Higher input costs shift the supply curve left; higher income generally shifts demand for a normal good right.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.91\linewidth]{figures/market.png}
-\caption{Demand and supply schedules. Horizontal and vertical projections from $E$ identify equilibrium price and quantity.}
-\label{fig:market}
-\end{figure}
-
-\section{Revenue, total cost and profit}
-With price $p$, quantities produced and sold both equal to $Q$, fixed cost $FC$, and variable cost $v$ per unit,
-\[
- TR=pQ,\qquad TC=FC+vQ,\qquad \pi=TR-TC=(p-v)Q-FC.
-\]
-Accounting profit uses recognised revenue and expenses. Cash flow instead tracks the dates at which payments and receipts occur. A credit sale can raise profit before cash is collected; depreciation can reduce profit without a new payment.
-
-\begin{example}
-A workshop sells 120 brackets at \ngn{12,000} each. Fixed cost is \ngn{300,000} and variable cost is \ngn{7,000} per bracket. Determine operating profit for the period.
-\end{example}
-\Solution
-Apply revenue less total cost. In NGN thousands,
-\[
- TR=120(12)=1{,}440,\qquad TC=300+120(7)=1{,}140,
- \qquad \pi=300.
-\]
-\Verify
-The contribution left after variable cost is \ngn{5,000} per bracket, hence \ngn{600,000} in total. After fixed cost, half remains as operating profit.
-\begin{finalanswer}
-\FinalAnswerLabel Operating profit is \ngn{300,000} before taxes and any costs not given.
-\end{finalanswer}
-
-
-
-\chapter{Engineering Costs}
-
-\section{Cost classification and behaviour}
-A cost may be classified on several bases simultaneously. Steel bought for a single machine can be direct, capital and relevant to that machine's acquisition decision. Treat categories as answers to different questions.
-\begin{center}
-\begin{tabular}{@{}p{0.19\linewidth}p{0.72\linewidth}@{}}
-\toprule
-Basis & Categories and examples \\
-\midrule
-Behaviour & Fixed total within the relevant range, such as rent; variable with output, such as raw material. \\
-Traceability & Direct to the chosen cost object, such as dedicated steel; indirect, such as shared security. \\
-Relevance & Relevant if a future receipt or cost differs across options. A sunk cost is past and irrecoverable. \\
-Timing & Capital outlay acquires or improves an asset; operating expenditure arises from using it. \\
-Scope & Initial cost covers entry into service; life-cycle cost includes subsequent operation, maintenance, renewal and disposal. \\
-\bottomrule
-\end{tabular}
-\end{center}
-Fixed cost is fixed in total for a specified period and output range. At constant $v$, total variable cost is $vQ$ and total cost is $FC+vQ$. At $Q>0$ the average cost is $FC/Q+v$. As output rises within this range, the fixed charge per unit falls. A second shift or extra production line may increase fixed cost, so the original line need not apply beyond the range.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.87\linewidth]{figures/cost.png}
-\caption{Fixed, variable and total cost lines for the machining example. Total cost begins at the fixed-cost intercept.}
-\label{fig:cost}
-\end{figure}
-
-\clearpage
-\begin{example}
-A shop has \ngn{250,000} in fixed costs and \ngn{2,500} in variable cost per component. Find total and average cost at 100 components.
-\end{example}
-\Solution
-$TC=FC+vQ=250{,}000+2{,}500(100)=500{,}000$ NGN; $AC=TC/Q=5{,}000$ NGN per component.
-\Verify
-Allocate fixed cost first: \ngn{2,500} per component, plus \ngn{2,500} variable. Multiplying the resulting \ngn{5,000} per unit by 100 recovers the total of \ngn{500,000}.
-\begin{finalanswer}
-\FinalAnswerLabel Total cost is \ngn{500,000}; average cost is \ngn{5,000} per component.
-\end{finalanswer}
-
-\section{Capital estimates and life-cycle costs}
-Capital expenditure (CAPEX) includes acquiring and commissioning equipment. Operating expenditure (OPEX) includes energy, labour, lubricants and routine maintenance. Present cost over the entire service period also accounts for replacements, decommissioning and salvage. Estimates should record their quantities, unit prices, quotation sources and dates, currencies, and the purpose and base of any allowance.
-
-\begin{example}
-Estimate the capital budget for a pump, piping, electrical work and installation at \ngn{450,000}, \ngn{260,000}, \ngn{180,000} and \ngn{110,000}, with a planning allowance of 10\% of the subtotal.
-\end{example}
-\Solution
-Apply the allowance once to the base estimate. In NGN thousands, the subtotal is $450+260+180+110=1{,}000$. The allowance is $0.10(1{,}000)=100$, giving a total of $1{,}100$.
-\Verify
-Increasing each quoted amount by 10\% yields $495+286+198+121=1{,}100$ in NGN thousands. The increases $45+26+18+11=100$ recover the allowance independently of the subtotal method.
-\begin{finalanswer}
-\FinalAnswerLabel Estimated capital budget: \ngn{1,100,000}, including a \ngn{100,000} planning allowance.
-\end{finalanswer}
-
-\chapter{Cash Flow Analysis}
-
-\section{Signs, dates and cash-flow tables}
-\begin{definition}
-A project cash flow is a receipt or payment attributable to an option at a specified date. From the project's viewpoint, receipts and realised cost savings are positive, and acquisition, operating payments, maintenance and taxes are negative.
-\end{definition}
-Use $t=0$ for the present date. Unless specified otherwise, put each annual operating flow at that year's end. Salvage proceeds are recorded when an asset is sold; a disposal charge can make the terminal flow negative. Accounting depreciation is excluded as a direct cash payment. If taxes are explicitly modelled, any change in tax payments caused by depreciation can affect cash flow.
-
-For gross receipts $R_t$ and payments $E_t$ both written as positive magnitudes, net flow is $CF_t=R_t-E_t$. Cumulative undiscounted flow through $t$ is $S_t=\sum_{k=0}^t CF_k$. On a cash-flow diagram positive arrows point up, negative arrows down and the horizontal axis gives the dates. One arrow can represent a net amount, or separate arrows can show the underlying gross flows.
-
-\begin{inlinefigure}
-\centering
-\includegraphics[width=0.90\linewidth]{figures/cashflow.png}
-\caption{The net cash flows by year. The last inflow is net of the Year 3 payment and includes salvage once.}
-\end{inlinefigure}
-
-\clearpage
-\section{Equipment investment and cumulative cash}
-\begin{example}
-An asset costs \ngn{900,000} initially. Gross receipts in Years 1, 2 and 3 are \ngn{420,000}, \ngn{450,000} and \ngn{660,000}. The Year 3 figure already includes \ngn{150,000} in salvage. Annual outflow is \ngn{100,000}. Construct the net and cumulative cash flows.
-\end{example}
-\Solution
-Subtract payments from receipts in each row, then add that year's net flow to the prior cumulative balance. All entries below are in NGN thousands.
-
-\begin{center}
-\begin{tabular}{@{}rrrrr@{}}
-\toprule
-Year & Receipts & Payments & Net flow & Cumulative \\
-\midrule
-0 & 0 & 900 & $-900$ & $-900$ \\
-1 & 420 & 100 & $+320$ & $-580$ \\
-2 & 450 & 100 & $+350$ & $-230$ \\
-3 & 660 & 100 & $+560$ & $+330$ \\
-\bottomrule
-\end{tabular}
-\end{center}
-\Verify
-Sum gross totals first. Through Year 1, receipts of 420 less payments of 1,000 give $-580$. Through Year 2, 870 less 1,100 gives $-230$. Through Year 3, 1,530 less 1,200 gives $+330$. The annual net amounts are independently recovered by differencing these balances.
-\begin{finalanswer}
-\FinalAnswerLabel The undiscounted cumulative balance first turns positive at the end of Year 3 and ends at \ngn{330,000}.
-\end{finalanswer}
-
-
-\begin{remark}
-An undiscounted balance does not establish that an investment earns its required return. For a present-value decision, discount each dated cash flow before summing it.
-\end{remark}
-
-
-
-\chapter{Interest and Interest Calculations}
-
-\section{Simple and compound accumulation}
-Interest is the price of borrowing or the return for lending a principal $P$. The interest amount has currency units; the periodic rate $i$ is a fraction of the relevant capital base. If interest is simple, each of $n$ periods earns $Pi$ on the original principal, so
-\[
- I=Pin,\qquad F=P+I=P(1+in).
-\]
-Under compounding, $F_t=F_{t-1}(1+i)$ with $F_0=P$. Repeated substitution gives $F=P(1+i)^n$ and compound interest earned is $F-P$. Compounding is geometric; simple accumulation is linear. The rates and periods must use the same time unit.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.90\linewidth]{figures/growth.png}
-\caption{Simple and compound balances from the same initial principal and annual rate.}
-\end{figure}
-
-\begin{example}
-Find the amount on \ngn{300,000} at 12\% per year over three years, with simple interest and with annual compounding.
-\end{example}
-\Solution
-In NGN,
-\[
- F_{\mathrm{s}}=300{,}000[1+0.12(3)]=408{,}000,
- \qquad F_{\mathrm{c}}=300{,}000(1.12)^3=421{,}478.40.
-\]
-\Verify
-A period ledger credits \ngn{36,000} each year in the simple case. In the compound case the year-end balances are \ngn{336,000}, \ngn{376,320} and \ngn{421,478.40}. Relative to the simple case, the compound credits in Years 2 and 3 are larger by \ngn{4,320} and \ngn{9,158.40}, which independently add to \ngn{13,478.40}.
-\begin{finalanswer}
-\FinalAnswerLabel Simple interest gives \ngn{408,000}; annual compounding gives \ngn{421,478.40}. The compound advantage is \ngn{13,478.40}.
-\end{finalanswer}
-
-\section{Quoted rates and effective rates}
-For a nominal annual quote $j$ convertible $m$ times each year, the periodic rate is $i_p=j/m$, the effective annual rate is $i_{\mathrm{eff}}=(1+j/m)^m-1$, and $n=mT$ for $T$ years. If an effective annual rate is already given, convert by $i_p=(1+i_{\mathrm{eff}})^{1/m}-1$. This convention concerns within-year compounding; Chapter~\ref{ch:inflation} uses nominal to mean unadjusted for inflation.
-
-\begin{example}
-Suppose 12\% is an annual nominal quote compounded monthly. Find the monthly rate and the annual effective rate. The same method covers a quoted annual rate.
-\end{example}
-\Solution
-With 12 compounding intervals, $i_p=0.12/12=0.01$, and $(1.01)^{12}-1=0.12682503$ to eight decimal places.
-\Verify
-The quote reconstructed by adding twelve stated monthly rates is 12\%. Start a separate balance ledger at \ngn{1,000} and credit 1\% of the running amount each month. Without rounding each credit, the Year 1 closing balance is \ngn{1,126.82503}; the increase per \ngn{1,000} confirms the effective rate.
-\begin{finalanswer}
-\FinalAnswerLabel The rates are 1\% per month and about 12.6825\% effective per year.
-\end{finalanswer}
-
-
-
-\chapter{Time Value of Money}
-
-\section{Economic equivalence and single amounts}
-\begin{definition}
-Two cash amounts at different dates are economically equivalent if they have the same value when translated to a common date at the same stated interest rate.
-\end{definition}
-At a positive return, money available earlier can earn interest. To move a single amount forward $n$ periods, multiply by $(1+i)^n$. To move it backward, divide by $(1+i)^n$:
-\[
- F=P(1+i)^n,\qquad P=F(1+i)^{-n}.
-\]
-At 10\%, \ngn{800,000} now equals \ngn{968,000} at the end of Year 2. Two successive annual credits of \ngn{80,000} and \ngn{88,000} confirm the difference of \ngn{168,000}. Equivalence changes if the rate or the date changes. The tutorial revisits both valuation directions.
-
-\section{Several amounts and uniform series}
-Present value is additive after all dated amounts are discounted to the same base date. A level ordinary annuity pays $A$ at the end of each of $n$ periods. The finite geometric sum with ratio $(1+i)^{-1}$ gives
-\[
- P=A\sum_{t=1}^n (1+i)^{-t}=A\pa{i}{n}.
-\]
-This is the $P/A$ factor. Standard notation $(P/A,i,n)$ means ``find $P$ given $A$ at rate $i$ for $n$ periods.'' At $i=0$ it is $n$. A start-of-period series with the same number of payments is shifted one period earlier, multiplying the present value by $1+i$.
-
-\clearpage
-\begin{inlinefigure}
-\centering
-\includegraphics[width=0.90\linewidth]{figures/discount.png}
-\caption{Three equal receipts have unequal present equivalents because they arrive on different dates.}
-\end{inlinefigure}
-
-\begin{example}
-A water project expects \ngn{200,000} at the end of each of the next three years. Find the equivalent today at a 10\% annual discount rate.
-\end{example}
-\Solution
-Discount each receipt by its own time index. The equivalents are \ngn{181,818.18}, \ngn{165,289.26} and \ngn{150,262.96} to the nearest kobo. Summing the unrounded amounts gives \ngn{497,370.40} to the nearest kobo.
-\Verify
-Move the payments forward to Year 3 instead. The first two payments earn two and one years of interest respectively. Their combined Year 3 value with the final payment is $200{,}000(1.21+1.10+1)=662{,}000$ NGN. Moving that single total back to today gives $662{,}000/1.331=497{,}370.40$ NGN, rounded.
-\begin{finalanswer}
-\FinalAnswerLabel Present equivalent at 10\%: \ngn{497,370.40}.
-\end{finalanswer}
-
-
-
-\chapter{Investment Appraisal}
-
-\section{Relevant flows and present worth}
-Capital investment commits resources now for future service. Initial investment includes purchase, transport, installation and commissioning. Operating cash flows are project-specific receipts or savings less operating payments. Terminal cash flows include salvage, removal cost and any other project cash consequences at the study horizon.
-
-To apply the present-worth method, specify the option, base date and horizon; list relevant dated flows; discount them; sum their signed equivalents; then apply a decision rule. At discount rate $i$, the signed present sum is net present value:
-\[
- \mathrm{NPV}=\sum_{t=0}^{n}\frac{CF_t}{(1+i)^t}=CF_0+\frac{CF_1}{1+i}+\dots+\frac{CF_n}{(1+i)^n}.
-\]
-The Year 0 amount is included and is not discounted. A minimum attractive rate of return (MARR) is the required threshold rate used for appraisal. For an independent project, positive NPV exceeds that threshold, zero NPV exactly meets it, and negative NPV falls short. At zero NPV the decision maker is economically indifferent to the benchmark under the model. Safety, affordability and other constraints still apply.
-
-\clearpage
-\begin{inlinefigure}
-\centering
-\includegraphics[width=0.90\linewidth]{figures/npv.png}
-\caption{Signed present-value contributions. Values in the chart are rounded to whole NGN thousands; the calculation uses unrounded terms.}
-\end{inlinefigure}
-
-\begin{example}
-A project requires \ngn{1,000,000} now and returns \ngn{400,000}, \ngn{400,000} and \ngn{600,000} at the ends of Years 1, 2 and 3. Evaluate it at 10\%.
-\end{example}
-\Solution
-Net present value is the signed sum on the initial date. In NGN thousands,
-\[
- \mathrm{NPV}=-1{,}000+\frac{400}{1.10}+\frac{400}{1.21}+\frac{600}{1.331}
- =145.0037566.
-\]
-\Verify
-Accumulate the first three amounts to Year 3 and add the final receipt. The Year 3 net surplus is $-1{,}331+484+440+600=193$ in NGN thousands. Its Year 0 equivalent is $193/1.331=145.0037566$, agreeing with the present-worth calculation.
-\begin{finalanswer}
-\FinalAnswerLabel $\mathrm{NPV}=+145{,}003.76$ NGN. The project is economically acceptable as an independent option at 10\%, assuming feasible service and credible cash flows.
-\end{finalanswer}
-
-
-
-\section{Choosing among investments}
-Independent projects can be accepted separately if capital and other inputs permit. Mutually exclusive designs serve the same decision and cannot all be selected. Among comparable feasible options with different benefits, compare their net present values at the same basis and choose the greatest, allowing a valid do-nothing option where available. With a binding capital cap, individually positive NPV is not enough to justify taking every project. Compare feasible combinations within the budget.
-
-
-
-\chapter{Economic Comparison of Alternatives}
-
-\section{Common service and life-cycle cost}
-Compare alternatives at equivalent capacity, quality, safety and reliability, over the same service horizon. If economic benefits are genuinely equivalent, minimize positive present cost. Otherwise compare all relevant costs and benefits. A bidder with lower acquisition cost can have higher fuel, downtime, maintenance or disposal costs, or lower terminal value.
-
-With positive cost magnitudes $C_0,C_t$ and net terminal resale proceeds $S_n$, define
-\[
- PC=C_0+\sum_{t=1}^{n}\frac{C_t}{(1+i)^t}-\frac{S_n}{(1+i)^n}.
-\]
-A disposal cost goes into the cost sum or makes net salvage negative. Add economically relevant downtime costs or disclose the remaining service differences. For unequal asset lives, model actual replacements and terminal values within a common study period. An annual-worth comparison based on individual lives requires a defensible repeatability assumption, or a common horizon with all differences modelled.
-
-\begin{example}
-System A costs \ngn{1.2 million} now and \ngn{0.32 million} yearly for five years. System B costs \ngn{1.8 million} now and \ngn{0.13 million} yearly, and pays \ngn{0.2 million} in Year 5 salvage. Compare at 10\%.
-\end{example}
-\begin{assumptionbox}
-\AssumptionLabel Service is equivalent. Recurring payments occur at year-end. No other costs or salvage are specified, so A's salvage is counted as zero.
-\end{assumptionbox}
-\Solution
-The five-year $P/A$ factor at 10\% is $3.790786769$. In NGN millions,
-\begin{align*}
- PC_A&=1.2+0.32(3.790786769)=2.413051766,\\
- PC_B&=1.8+0.13(3.790786769)-0.2(1.10)^{-5}=2.168618015.
-\end{align*}
-\Verify
-Follow the incremental savings of B at Year 5. B's extra initial outlay has a future cost of $0.6(1.10)^5=0.966306$ million. The five annual savings accumulate to $0.19(1+1.10+1.21+1.331+1.4641)=1.159969$ million; B also receives $0.2$ million in salvage. The Year 5 advantage is $0.393663$ million, worth \ngn{244,433.75} now.
-\begin{finalanswer}
-\FinalAnswerLabel A's present cost is \ngn{2,413,051.77}; B's is \ngn{2,168,618.02}. B saves \ngn{244,433.75} in present terms for equal service.
-\end{finalanswer}
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.85\linewidth]{figures/pumps_cost.png}
-\caption{Present costs of two equivalent-service pumping systems.}
-\end{figure}
-
-\section{Public benefit and cost}
-From the stated public or social perspective, discount monetised gains and costs at a consistent rate and dates. For $PV(C)>0$,
-\[
- B/C=\frac{PV(B)}{PV(C)},\qquad \text{net monetised benefit}=PV(B)-PV(C).
-\]
-A ratio above one implies positive net monetised benefit. Be explicit about classification: a positive external benefit such as avoided flood damage differs from a cost such as maintenance or relocation. Avoid double-counting a gain both as a benefit and as a cost reduction. For mutually exclusive projects of different scale, compare net benefits or use incremental benefit and cost; the largest stand-alone ratio need not yield the largest net benefit.
-
-A drainage recommendation should start with the required flood protection and feasibility. For alternatives delivering the same quantified protection, compare present costs and report unpriced differences, including access, displacement, safety and environmental impact. Where quantified benefits differ, compare net benefit and document the consequences left outside the calculation.
-
-
-
-\chapter{Break-even Analysis}
-
-\section{Derivation and decision limits}
-With fixed cost $FC>0$, selling price $p$ per unit, variable cost $v$ per unit and output sold $Q$, the contribution margin is $p-v$. Revenue equals total cost at zero operating profit:
-\[
- pQ=FC+vQ,\qquad Q^*=\frac{FC}{p-v} \quad (p>v).
-\]
-Break-even sales revenue is $pQ^*$. Below this threshold there is a loss; above it there is a profit within the applicable activity range. If $p\le v$ and $FC>0$, no positive output can cover all cost. For indivisible output, round a noninteger $Q^*$ up to find the smallest whole number of units with nonnegative profit. For a target profit $\pi^*$, use $Q=(FC+\pi^*)/(p-v)$ and the same rounding rule.
-
-\begin{example}
-Monthly fixed cost is \ngn{360,000}, price is \ngn{8,000} per unit and variable cost is \ngn{5,000} per unit. Find the break-even quantity and profit at 150 units sold.
-\end{example}
-\Solution
-Each unit contributes \ngn{3,000} toward fixed cost. The break-even volume is $360{,}000/3{,}000=120$ units per month. At 150 units, profit is $150(3{,}000)-360{,}000=90{,}000$ NGN.
-\Verify
-At 120 units, revenue is \ngn{960,000} and cost is \ngn{360,000} plus \ngn{600,000}, so the two match. At 150 units, receipt of \ngn{1,200,000} less total cost of \ngn{1,110,000} produces the same profit.
-\begin{finalanswer}
-\FinalAnswerLabel Break-even occurs at 120 units per month and \ngn{960,000} in monthly sales. At 150 units per month, operating profit is \ngn{90,000}.
-\end{finalanswer}
-
-
-
-\clearpage
-\begin{inlinefigure}
-\centering
-\includegraphics[width=0.90\linewidth]{figures/breakeven.png}
-\caption{Revenue starts at the origin and total cost at the fixed-cost intercept. Their intersection marks break-even.}
-\label{fig:break}
-\end{inlinefigure}
-
-\section{Production planning assumptions}
-The model assumes that $p$ and $v$ are constant, fixed costs do not step up, units made are sold in the period, and the product or product mix is unchanged. Before planning 200 monthly units, confirm demand and whether a change in shifts, overtime or capacity alters the cost function. If a threshold lies outside the relevant range or feasible capacity, solve with the applicable cost segment or report that break-even cannot be reached at that capacity. Break-even is a short-run operating measure; investment value calls for discounted cash flows.
-
-\chapter{Payback and Profitability}
-
-\section{Payback and timing conventions}
-\begin{definition}
-Simple payback is the time at which cumulative undiscounted net receipts first recover the initial investment.
-\end{definition}
-For investment $C_0$ and constant positive net receipts $A$, the usual interpolated result is $C_0/A$ periods, provided sufficient cash is received within the asset life. If all receipts occur strictly at year-end, the first recovery date is the first integer year at which the cumulative balance is nonnegative. With uneven receipts, cumulate flows and, when uniform receipt within the recovery year is assumed, use
-\[
- \mathrm{Payback}=(k-1)+\frac{\text{unrecovered amount at end of Year }(k-1)}{\text{net cash receipt in Year }k}.
-\]
-Payback is easy to explain and indicates exposure to a long recovery period. It ignores receipts after first recovery and, in its simple form, the time value of money. Later major outflows can even make the cumulative balance negative again. Discounted payback applies the running-balance test to present equivalents but still omits flows beyond its recovery threshold as a decision measure.
-
-\begin{example}
-A machine costs \ngn{900,000} and produces net receipts of \ngn{200,000}, \ngn{300,000}, \ngn{350,000} and \ngn{400,000} in Years 1 to 4. Determine payback.
-\end{example}
-\begin{assumptionbox}
-\AssumptionLabel Use uniform accrual of the net receipt within Year 4 for the fractional answer. Also report the recovery date if the receipt is a single year-end amount.
-\end{assumptionbox}
-\Solution
-The first three receipts recover $200+300+350=850$ in NGN thousands, leaving 50 unrecovered. Interpolation gives $3+50/400=3.125$ years. Strictly year-end receipts leave the project at negative \ngn{50,000} until the end of Year 4.
-\Verify
-At 3.125 years the separate cash balance calculation is $-900+850+0.125(400)=0$ in NGN thousands. With discrete dates, the Year 4 closing balance is $-50+400=350$, confirming recovery at that date.
-\begin{finalanswer}
-\FinalAnswerLabel Payback is 3.125 years if Year 4 cash accrues uniformly, and the end of Year 4 if payments occur only at year-end.
-\end{finalanswer}
-
-
-
-\clearpage
-\begin{inlinefigure}
-\centering
-\includegraphics[width=0.90\linewidth]{figures/payback.png}
-\caption{Two timing conventions for the same payback problem. The dashed segment is the uniform-accrual assumption in the recovery year.}
-\end{inlinefigure}
-
-\section{Simple ROI and NPV}
-Simple annual ROI is annual accounting profit divided by the stated investment base, expressed as a percentage. Other problems may specify average book investment or different profit measures. State the convention and do not replace accounting profit with a cash receipt unless the problem equates them.
-
-\begin{center}
-\begin{tabular}{@{}p{0.17\linewidth}p{0.31\linewidth}p{0.41\linewidth}@{}}
-\toprule
-Method & What it measures & Main limitation \\
-\midrule
-Payback & Recovery time & Simple payback ignores timing value and cash beyond recovery. \\
-Simple ROI & Profit relative to investment & Depends on the accounting and investment-basis convention. \\
-NPV & Total value added at the base date & Sensitive to estimated flows and the chosen rate. \\
-\bottomrule
-\end{tabular}
-\end{center}
-An internal rate of return (IRR) is a discount rate at which NPV is zero. Accounting ROI has no such interpretation. For mutually exclusive options, payback and simple ROI may give a different ranking from NPV because their criteria differ.
-
-
-
-\chapter{Depreciation and Equipment Replacement}
-
-\section{Depreciation, book value and market value}
-\begin{definition}
-Depreciation systematically allocates the depreciable amount of a tangible asset over its estimated useful life. Under straight-line depreciation the allocation is equal each period.
-\end{definition}
-Physical wear and deterioration, ageing and functional obsolescence can reduce market value or usefulness. Accounting depreciation is not a fresh cash expenditure. Book value $BV_t$ is the acquisition basis $C$ less cumulative charges. Market value is the price obtainable by selling the asset at the date in question. The end-of-life salvage assumption $S$ used in the depreciation schedule need not describe any earlier sale price.
-
-For $n$ equal accounting periods with no revision of estimates,
-\[
- D=\frac{C-S}{n},\qquad BV_t=C-tD,\qquad 0\le t\le n.
-\]
-Declining-balance depreciation instead applies a specified rate to opening book value and usually allocates more to early years; any salvage-floor rule or prescribed switch must be stated. An economic appraisal counts disposal receipts and tax effects where relevant, not depreciation as a second purchase cost.
-
-\begin{example}
-A machine costs \ngn{1,200,000}. Its estimated salvage is \ngn{200,000} at the end of five years. Find annual straight-line depreciation and book value at the end of Year 3.
-\end{example}
-\Solution
-The depreciation base is \ngn{1,000,000}. Divide by five to obtain \ngn{200,000} per year. Three charges bring book value to $1{,}200{,}000-3(200{,}000)=600{,}000$ NGN.
-\Verify
-Use the remaining useful life: at Year 3, two of five years of the depreciable base remain. Adding $2(1{,}000{,}000)/5$ to terminal salvage gives \ngn{600,000}. The full allocated amount plus salvage equals the acquisition basis.
-\begin{finalanswer}
-\FinalAnswerLabel Annual depreciation is \ngn{200,000}; book value at Year 3 is \ngn{600,000}.
-\end{finalanswer}
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.90\linewidth]{figures/book.png}
-\caption{Straight-line book value ends at the assumed salvage value. The slope is the negative annual depreciation charge.}
-\end{figure}
-
-\section{Defender and challenger}
-The defender is the asset in service; the challenger is the proposed replacement. The defender's original purchase price is sunk. If the defender could be sold today, keeping it sacrifices the proceeds. Compare equal service over the same study horizon and include future repairs, energy, downtime and terminal proceeds. Either charge the defender its current market value as an opportunity cost, or credit its sale against the challenger. Do not count both treatments in the same comparison.
-
-
-
-
-
-\chapter{Inflation and Economic Risk}
-\label{ch:inflation}
-
-\section{General inflation and real purchasing power}
-Inflation is a sustained increase in the general price level. A rise in the price of one spare part is not sufficient evidence of general inflation. The price of a specific input may rise faster or slower than the general index. At constant inflation $f$, divide nominal Year $t$ money by $(1+f)^t$ to express it in base-date purchasing power. For a future cost that follows general prices, multiply its base-date cost by $(1+f)^t$ to estimate its nominal amount.
-
-\begin{example}
-Find the purchasing power, in base-date naira, of a fixed \ngn{100} received after one year at 12\% inflation.
-\end{example}
-\Solution
-Deflate the fixed nominal sum by the new price index factor: $100/1.12=89.285714$.
-\Verify
-A basket costing \ngn{100} at the base date will cost \ngn{112}. The amount received buys $100/112$ of that basket, which amounts to \ngn{89.29} worth of the original basket to the nearest kobo.
-\begin{finalanswer}
-\FinalAnswerLabel The Year 1 receipt has purchasing power of about \ngn{89.29} at base-date prices.
-\end{finalanswer}
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.90\linewidth]{figures/purchasing.png}
-\caption{A fixed nominal NGN 100 loses purchasing power under an assumed 12\% annual rate. The graph is not a forecast.}
-\end{figure}
-
-\section{Nominal and real rates}
-If $i_n$ is an annual rate expressed in current money and $i_r$ in constant purchasing power, consistency of growth factors requires
-\[
- 1+i_n=(1+i_r)(1+f),\qquad i_r=\frac{1+i_n}{1+f}-1.
-\]
-Discount nominal flows with a nominal rate, and real flows with a real rate. The equivalence follows period by period because $CF_t^{\mathrm{nom}}=CF_t^{\mathrm{real}}(1+f)^t$. Specific price escalation should still be modelled when an input does not follow general inflation. State the pricing date and distinguish observed quotations from forecast assumptions.
-
-\begin{example}
-A project has an 18\% nominal annual return when inflation is 12\% per year. Find the real return.
-\end{example}
-\Solution
-Divide the growth factors: $i_r=1.18/1.12-1=0.05357143$.
-\Verify
-An initial nominal \ngn{100} becomes \ngn{118}. A basket of unchanged purchasing power costs \ngn{112}, leaving \ngn{6} in Year 1 money. Its real gain relative to the basket is $6/112=0.05357143$.
-\begin{finalanswer}
-\FinalAnswerLabel Real return is about 5.36\% per year. Simply subtracting the rates gives 6\%, which is only an approximation.
-\end{finalanswer}
-
-\section{Currency exposure, risk and scenarios}
-For a US dollar quote $U$ and a rate $x$ in NGN per USD, the local cost is $Ux$. A larger $x$ raises the local cost of a fixed foreign bill. Record the quote currency and date, then model different rates, logistics and any relevant duties. A quote in USD per NGN must be inverted before using this multiplication.
-
-\begin{example}
-An imported pump component costs USD 1,000. At assumed rates of 1,300 and 1,500 NGN per USD, find the local costs and the increase. Ignore freight and customs.
-\end{example}
-\Solution
-Multiply foreign price by the rate. The local costs are \ngn{1,300,000} and \ngn{1,500,000}. The rise is \ngn{200,000}, or $100(200{,}000/1{,}300{,}000)=15.38\%$ rounded.
-\Verify
-The rate rises by 200 NGN per USD. Applying the difference to USD 1,000 gives \ngn{200,000} directly. Because the foreign amount is fixed, the cost rises by the same fraction as the exchange rate, $200/1{,}300$.
-\begin{finalanswer}
-\FinalAnswerLabel The local bill rises from \ngn{1,300,000} to \ngn{1,500,000}, an increase of \ngn{200,000} or about 15.38\%.
-\end{finalanswer}
-
-\clearpage
-\section{Sensitivity and scenario analysis}
-\begin{inlinefigure}
-\centering
-\includegraphics[width=0.90\linewidth]{figures/scenarios.png}
-\caption{Annual running costs under three scenario assumptions. Lower costs are favourable for equivalent service.}
-\end{inlinefigure}
-
-Risk describes outcomes for which credible probabilities can be assigned; uncertainty includes cases in which they cannot. One-way sensitivity varies one input and holds the others fixed. In scenario analysis, change a coherent set of inputs together. Where credible probabilities $p_j$ are supplied, with $\sum p_j=1$, the expected result is $\sum p_j X_j$. Without probabilities, a best, base and worst case comparison is a range of conditional outcomes, not a probability-weighted estimate.
-
-
-
-\chapter{Engineering Economic Applications}
-
-\section{Integrated appraisal and reporting}
-For a project, specify the required service and study period; estimate capital, operating and terminal items; arrange them as dated net flows; evaluate the measures relevant to the decision; then report the choice, the basis and the uncertainties. Confirm capital availability separately from economic desirability. A positive NPV does not guarantee that the organisation can finance the initial outlay.
-
-A decision memorandum states the requirement, alternatives and exclusions; gives the study period, cash-flow basis, rate, sources and calculation method; then reports a recommendation and the conditions that would reverse it. Label assumed figures, record the origin and quotation date of real prices, and document team contributions to the evidence and calculations. For a Nigerian equipment decision, test exchange-rate exposure, fuel price, maintenance and parts availability against measured duty and downtime.
-
-\section{Power supply for a workshop}
-Diesel generation and a solar installation with battery storage are compared for the same workshop duty. First check that both designs can serve the same load, required operating hours and reliability. Equal rated power alone is insufficient. Check energy delivered, uptime and battery autonomy at the design duty, and consider fuel delivery, emissions, space and battery replacement.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.88\linewidth]{figures/power_sketch.png}
-\caption{Conceptual diesel and solar with battery supply paths. Each alternative must independently serve the same specified workshop load.}
-\end{figure}
-
-\clearpage
-
-
-\section{Further reading}
-\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
-\item L. Blank and A. Tarquin, \textit{Engineering Economy}, ninth edition, McGraw Hill.
-\item C. S. Park, \textit{Fundamentals of Engineering Economics}, fourth edition, Pearson.
-\item OpenStax, \href{https://openstax.org/details/books/principles-economics-3e}{\textit{Principles of Economics 3e}}, Rice University.
-\item MIT OpenCourseWare, \href{https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/}{\textit{1.011 Project Evaluation}}.
-\end{itemize}
-
-\chapter{Formula and Exam Reference}
-
-\section{Core formula sheet}
-Use one cash-flow sign convention, one base date and one currency basis throughout an appraisal. Specify what each symbol means before substituting.
-
-\begin{center}
-\begin{tabular}{@{}p{0.25\linewidth}p{0.67\linewidth}@{}}
-\toprule
-Problem type & Relation and condition \\
-\midrule
-Cost, revenue, profit & $TC=FC+vQ$, $AC=FC/Q+v$ for $Q>0$, $TR=pQ$, $\pi=(p-v)Q-FC$. \\
-Dated and cumulative flow & $CF_t=R_t-E_t$, $S_t=\sum_{k=0}^{t}CF_k$ without discounting. \\
-Simple interest & $I=Pin$ and $F=P(1+in)$. \\
-Compound single amount & $F=P(1+i)^n$, $P=F(1+i)^{-n}$. \\
-Uniform year-end series & $P=A[1-(1+i)^{-n}]/i$; use $P=nA$ at $i=0$. \\
-Net present value & $\mathrm{NPV}=\sum_{t=0}^n CF_t(1+i)^{-t}$. Include $CF_0$. \\
-Present cost & $PC=C_0+\sum_{t=1}^n C_t(1+i)^{-t}-S_n(1+i)^{-n}$ for positive cost magnitudes and salvage $S_n$. \\
-Public appraisal & $B/C=PV(B)/PV(C)$ if $PV(C)>0$. Net benefit is $PV(B)-PV(C)$. \\
-Break-even & $Q^*=FC/(p-v)$ when $p>v$ and $FC>0$. Sales at this point: $pQ^*$. \\
-Simple payback & Equal receipts: $C_0/A$ if interpolation is appropriate. Otherwise cumulate and find the first recovery date. \\
-Fractional payback & $(k-1)+U_{k-1}/CF_k$ for uniform positive receipt within recovery year $k$, where $U_{k-1}$ is the amount still unrecovered. \\
-Simple annual ROI & $100\times$ annual accounting profit divided by the stated investment base, as a percentage. \\
-Straight-line depreciation & $D=(C-S)/n$, $BV_t=C-tD$. Here $S$ is estimated salvage. \\
-Inflation adjustment & $CF_t^{\mathrm{real}}=CF_t^{\mathrm{nom}}/(1+f)^t$ and $1+i_n=(1+i_r)(1+f)$. \\
-Exchange-rate cost & Local cost $=U x$, where $U$ is the foreign-currency amount and $x$ is local currency per unit of foreign currency. \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-\section{Units, scales and rate conversions}
-\begin{center}
-\begin{tabular}{@{}p{0.25\linewidth}p{0.67\linewidth}@{}}
-\toprule
-Input & Conversion or unit check \\
-\midrule
-Naira and kobo & 1 NGN equals 100 kobo. NGN 1,000 equals one thousand; NGN 1,000,000 equals one million. \\
-Percentage & Divide by 100 for calculations: 12\% becomes $0.12$. Multiply a decimal rate by 100 to report the percent number. \\
-Calendar period & One year contains 12 months or 4 quarters. For $m$ equal periods per year over $T$ years, $n=mT$. \\
-Nominal compounding quote $j$ & $i_p=j/m$; annual effective rate $=(1+i_p)^m-1$. \\
-Effective annual rate $i_a$ & Equivalent periodic rate $=(1+i_a)^{1/m}-1$. Dividing $i_a$ by $m$ is generally not equivalent. \\
-Output and contribution & Fixed cost in NGN/month divided by contribution in NGN/unit yields units/month. \\
-Foreign currency & Multiply USD by NGN/USD to obtain NGN; invert a USD/NGN rate before multiplying. \\
-Price bases & Align base date and price basis before comparing amounts. Use nominal with nominal, and real with real. \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-\section{What to show in an examination}
-\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
-\item Name the requested quantity and use the model that measures it. An output threshold is break-even; a recovery date is payback; value added at a date is NPV.
-\item Draw a timeline or make a cash-flow table for a multi-year problem. Mark Year 0, payment signs, operating periods and the terminal receipt or cost.
-\item Record consistency conditions: equal service for a cost-only choice, rate per period, cash timing and treatment of inflation or exchange rates where relevant.
-\item Write the governing equation, substitute with units, retain working precision, and round only the reported result.
-\item State a decision and what it depends on. Check the result by reversing the calculation, testing an equivalent date, or solving from an independent cost or cash-flow viewpoint.
+\end{center}}
+\medskip
+Economic evaluation supports selection among technically feasible options; safety, performance standards and environmental obligations remain mandatory.\par
+\plainterms{The money question changes with the stage. Planning asks whether to spend at all, design asks which feasible design costs least over its life, operation asks how to run it, renewal asks repair or replace.}
+\section{Fundamental Economic Concepts in Engineering}
+\slidemark{4}
+\srclabel{ECONOMIC BASIS}
+Economics examines the allocation of scarce resources among competing uses. Engineering economics applies this principle to the evaluation of engineering investments and operating decisions.\par
+\srclabel{SCARCITY}
+Scarcity is the condition in which available resources are insufficient to satisfy all competing requirements simultaneously.\par
+\srclabel{OPPORTUNITY COST}
+Opportunity cost is the value of the best feasible alternative forgone when a resource is allocated to a particular use.\par
+\srclabel{EFFICIENCY}
+Productive efficiency is the achievement of a specified output with the minimum practicable resource input under given technology.\par
+\srclabel{ILLUSTRATIVE RESOURCE ALLOCATION}
+A university has NGN 3 million for either generator rehabilitation or repairs to laboratory computers. Selection of one option prevents the same funds from being allocated to the other. The opportunity cost is the value of the best alternative not selected.\par
+\plainterms{Scarcity is why a choice exists. Opportunity cost is what the chosen option gives up, measured by the best alternative. The NGN 3 million example is a single budget that cannot fund both jobs.}
+\section{Stages of Engineering Economic Decision-Making}
+\slidemark{5}
+Engineering economic evaluation converts a defined engineering need into feasible alternatives, estimated costs and benefits, a consistent economic comparison and a documented recommendation.\par
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define need}\\ Specify duty and constraints
+\item \textbf{List options}\\ Keep technically viable designs
+\item \textbf{Estimate}\\ Record costs and benefits
+\item \textbf{Evaluate}\\ Compare on a common basis
+\item \textbf{Recommend}\\ Justify and document
 \end{enumerate}
-
-\chapter{Model Questions and Worked Answers}
-
-The 52 questions below cover the thirteen weeks. For each numerical answer, a second calculation or an independent check is shown. For a graph question, reproduce and label the axes, curves and relevant points rather than copying the figure caption alone.
-
-\section{Week 1: Introduction}
-\question{1}{Define engineering economics and give four applications.} \exammarks{6}
-Engineering economics systematically compares dated costs and benefits of technically feasible alternatives. Applications include project justification during planning, selection among feasible designs, energy and maintenance decisions during operation, and a repair or replacement decision at renewal.
-
-\question{2}{Explain scarcity, opportunity cost and efficiency.} \exammarks{6}
-Scarcity exists when the resources needed for competing uses exceed availability, as when one budget cannot fund both generator repair and laboratory renewal. Opportunity cost is the value of the best feasible use forgone, here the laboratory renewal if it is the next best use. Productive efficiency means meeting a specified duty with the least practicable inputs, such as choosing a compliant pump that delivers the required volume per day using less energy.
-
-\question{3}{Outline the five decision stages.} \exammarks{5}
-Define the need and performance constraints; identify feasible alternatives; estimate dated cash flows; compare on a common service, time and valuation basis; recommend and document the choice, key assumptions and risks.
-
-\begin{example}[Question 4]
-Find the undiscounted three-year repair and replacement costs for the campus pump. Repair is \ngn{480,000} plus \ngn{190,000} per year; replacement is \ngn{960,000} plus \ngn{60,000} per year. State two limitations. \exammarks{8}
-\end{example}
-\Solution
-All annual payments are added to the initial cost. In NGN thousands, repair gives $480+190+190+190=1{,}050$ and replacement gives $960+60+60+60=1{,}140$. No time value is allowed for, and unequal downtime or reliability could change the recommendation.
-\Verify
-Compute only the incremental change: the replacement premium is 480 and its three years of operating savings total $3(190-60)=390$, leaving a 90 cost disadvantage in NGN thousands.
-\begin{finalanswer}
-\FinalAnswerLabel Repair: \ngn{1,050,000}; replace: \ngn{1,140,000}. Repair saves \ngn{90,000} if service is equivalent and discounting is ignored.
-\end{finalanswer}
-
-\section{Week 2: Fundamental principles}
-\question{1}{Explain scarcity with two engineering uses of one budget.} \exammarks{5}
-A department might use a limited capital budget for either a more reliable generator or a workshop equipment upgrade. If the budget cannot cover both, choosing one gives up the service or productivity benefits offered by the other.
-
-\question{2}{Distinguish opportunity cost from sunk cost.} \exammarks{6}
-Opportunity cost is the return from the best feasible alternative sacrificed, such as today's sale proceeds given up by retaining a machine. Sunk cost is an unrecoverable past expenditure, such as that machine's original purchase payment. The sale proceeds matter for a forward comparison; the prior payment does not.
-
-\question{3}{Sketch and label demand, supply and equilibrium.} \exammarks{6}
-Use Figure~\ref{fig:market} as the model. Put price on the vertical axis and quantity on the horizontal. Draw downward sloping demand and upward sloping supply. Label their intersection $E$, and project to both axes to show equilibrium price $P_e$ and quantity $Q_e$. At $E$, willing purchases match units offered.
-
-\begin{example}[Question 4]
-A workshop sells 150 units at \ngn{9,000} each. Fixed cost is \ngn{280,000} and variable cost is \ngn{4,500} per unit. Find operating profit. \exammarks{8}
-\end{example}
-\Solution
-Profit is sales revenue less total cost. In NGN thousands, $TR=150(9)=1{,}350$, $TC=280+150(4.5)=955$, and $\pi=1{,}350-955=395$.
-\Verify
-Select the contribution method: 150 units each leave \ngn{4,500} after variable costs. Their \ngn{675,000} total contribution less \ngn{280,000} fixed cost gives \ngn{395,000}.
-\begin{finalanswer}
-\FinalAnswerLabel Operating profit is \ngn{395,000} for the stated period.
-\end{finalanswer}
-
-\section{Week 3: Engineering costs}
-\question{1}{Classify costs on four bases and give examples.} \exammarks{8}
-By behaviour, workshop rent is fixed whereas material per part is variable. By traceability, a job's steel is direct whereas shared security is indirect. By decision relevance, an avoidable future repair is relevant whereas the irrecoverable purchase payment is sunk. By timing or purpose, installation is capital expenditure whereas operating electricity is recurring expenditure.
-
-\question{2}{Explain fixed and variable cost and sketch total cost.} \exammarks{6}
-Fixed cost stays constant in total over the relevant range and period. Variable cost increases with production; in the linear model the increment per unit is $v$. On cost versus output axes, draw the total cost line with intercept $FC$ and positive slope $v$, as in Figure~\ref{fig:cost}.
-
-\begin{example}[Question 3]
-Find total and average cost for $FC=\ngn{200,000}$, $v=\ngn{3,000}$ per unit and $Q=80$ units. \exammarks{6}
-\end{example}
-\Solution
-$TC=FC+vQ=200{,}000+3{,}000(80)=440{,}000$ NGN. Divide by 80 for average cost of \ngn{5,500} per unit.
-\Verify
-The fixed allocation is \ngn{2,500} per unit. Adding \ngn{3,000} per unit independently gives \ngn{5,500}; pricing all output at that average recovers \ngn{440,000} of total cost.
-\begin{finalanswer}
-\FinalAnswerLabel Total cost is \ngn{440,000}; average cost is \ngn{5,500} per unit.
-\end{finalanswer}
-
-\question{4}{Distinguish capital and operating costs and explain life-cycle cost.} \exammarks{6}
-Capital cost is associated with acquiring or improving an asset, for example the installed price of a lathe. Operating cost arises in use, for example electricity and lubrication. Life-cycle cost brings acquisition, recurring operation, renewal and terminal cash consequences to a common date and can reverse an initial-price ranking.
-
-\section{Week 4: Cash flow}
-\question{1}{Define cash flow and give inflow and outflow examples.} \exammarks{6}
-A cash flow is a project receipt or payment at a stated date. Examples of inflows are a service receipt and salvage proceeds. Examples of outflows are installation and planned maintenance payments. Use signs from the viewpoint of the project owner.
-
-\question{2}{Prepare a cash-flow table for purchase and annual maintenance.} \exammarks{8}
-Use $C_0$ for the initial installed price, $M_t$ for each maintenance payment, $S$ for terminal salvage if specified, and $n$ for life. The question gives no cash amounts; the following schedule keeps every amount explicit rather than inventing them. Annual rows are assumed to fall at year-end.
+\srclabel{ILLUSTRATIVE APPLICATION}
+A campus water-supply study may compare repair, replacement and standby pumps using equal service requirements, expected life, initial investment, running cost and reliability.\par
+\plainterms{The order is the discipline. Options are only comparable after the duty is fixed, the costs are dated, and one basis is chosen for the comparison.}
+\section{Worked Case: Campus Water-Pump Alternatives}
+\slidemark{6}
+\srclabel{CASE STUDY}
+A campus must maintain reliable water supply for three years. Two technically feasible pump strategies are available.\par
+\srclabel{EVIDENCE / DATA}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Repair: NGN 480,000 now; NGN 190,000 annually.
+\item Replace: NGN 960,000 now; NGN 60,000 annually.
+\item Ignore discounting for this first comparison.
+\end{itemize}
+\srclabel{COMPARATIVE COST RESULT}
+Repair: NGN 480,000 + 3(NGN 190,000) = NGN 1,050,000. Replacement: NGN 960,000 + 3(NGN 60,000) = NGN 1,140,000. Repair has an undiscounted cost advantage of NGN 90,000, assuming equivalent service.\par
+The recommendation remains conditional on reliability, downtime and discounted cost differences.\par
+\plainterms{Both options must deliver the same service before the money is compared. This first comparison ignores the time value of money, which is why it is a screening result, not the final decision.}
+\section{Week 1 | Model questions}
+\slidemark{7}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define engineering economics and identify four areas of engineering application. (6 marks)}
+\item \textbf{Explain scarcity, opportunity cost and efficiency with appropriate engineering examples. (6 marks)}
+\item \textbf{Outline five stages of an engineering economic decision process. (5 marks)}
+\item \textbf{For the water-pump case, compute the undiscounted three-year cost of each option and state two limitations. (8 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Define as systematic economic comparison of technically feasible alternatives; list design/operation/maintenance/replacement.\par
+Opportunity cost is the best forgone alternative, not all alternatives combined.\par
+Need → options → cash-flow estimation → analysis → recommendation.\par
+Repair NGN 1,050,000; replacement NGN 1,140,000; ignore discounting and unequal reliability.\par
+\end{lecturernote}
+\section*{Week 1 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Define engineering economics and distinguish technical feasibility from economic desirability.
+\item Give three practical applications of engineering economics in a facility or manufacturing plant.
+\item Explain scarcity and opportunity cost using an engineering example.
+\item Draw and explain the basic steps of an engineering economic decision.
+\item Show assumptions when comparing engineering alternatives.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Define engineering economics, explain scarcity and opportunity cost, and lay out the decision stages.\par
+\chapter{Week 2: Fundamental Economic Principles}
+\noindent\textbf{This week.} Fundamental economic principles.\par
+\noindent\textbf{How it follows the last week.} Week 1 established that options must be compared. This week explains what is being compared: scarce resources, forgone alternatives, and the market prices that sit behind cost figures.\par
+\weekfocus{Explain scarcity and opportunity cost with an engineering example, and read a demand and supply diagram.}
+\medskip
+\section{Scarcity, Choice and the Production-Possibility Frontier}
+\slidemark{8}
+[Embedded chart: charts/slide-08.png]\par
+\srclabel{INTERPRETATION OF THE PRODUCTION FRONTIER}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item The production-possibility frontier represents maximum feasible combinations of two outputs with available resources and technology.
+\item Movement along the frontier illustrates opportunity cost: additional solar installations require resources diverted from pump installations.
+\item Points on the frontier are efficient; interior points indicate underutilised resources, while exterior points are unattainable under the assumptions.
+\end{itemize}
 \begin{center}
-\begin{tabular}{@{}lrrr@{}}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-08.png}
+\end{center}
+\plainterms{Move right along the curve and solar installations rise while pump installations fall. That fall is the opportunity cost of the extra solar work. Inside the curve resources are idle, outside it the combination is not attainable with today's resources.}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+The production-possibility frontier is a theoretical illustration of the trade-off between two outputs subject to fixed resource and technology assumptions. The example concerns competing demands for technicians, financial resources and machinery hours.\par
+\end{lecturernote}
+\section{Opportunity Cost in Engineering Decisions}
+\slidemark{9}
+\srclabel{DEFINITION}
+Opportunity cost is the economic value of the most valuable feasible alternative sacrificed when a choice is made. It may arise without a direct cash payment.\par
+\srclabel{IMPLICIT ECONOMIC COST}
+Opportunity cost need not involve an actual financial expenditure.\par
+\srclabel{RESOURCE ALLOCATION}
+A building or machine assigned to one project is unavailable for its next-best alternative use.\par
+\srclabel{DISTINCTION FROM SUNK COST}
+Sunk costs are past, irrecoverable expenditures and are normally excluded from a forward-looking comparison.\par
+\srclabel{EXAMPLE}
+A fabrication shop has one machine-hour available. Job A yields NGN 18,000 contribution and Job B yields NGN 25,000 contribution. Choosing A sacrifices the NGN 25,000 contribution available from B.\par
+\plainterms{An explicit cost takes money out of the account. Opportunity cost can be the income given up by using a resource elsewhere. A past payment that cannot be recovered is sunk and does not belong in a forward comparison.}
+\section{Demand, Supply and Market Equilibrium}
+\slidemark{10}
+[Embedded chart: charts/slide-10.png]\par
+\srclabel{DEFINITIONS AND MARKET RELATIONSHIPS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Demand is the quantity buyers are willing and able to purchase at specified prices during a given period, other influences unchanged.
+\item Supply is the quantity sellers are willing and able to offer at specified prices during a given period, other influences unchanged.
+\item Market equilibrium occurs when quantity demanded equals quantity supplied. Changes in production costs may shift the supply schedule.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-10.png}
+\end{center}
+\plainterms{At equilibrium the quantity buyers want equals the quantity sellers offer. A price change moves you along the curves. A change in costs, income or technology shifts a whole curve.}
+\section{Total Cost, Revenue and Profit}
+\slidemark{11}
+\srclabel{CORE RELATIONSHIP}
+Profit = Total Revenue \ensuremath{-} Total Cost\par
+\srclabel{REVENUE}
+Total receipts from sales\par
+\srclabel{TOTAL COST}
+All relevant production expenses\par
+\srclabel{PROFIT}
+Revenue less total cost\par
+\srclabel{INTERPRETATION AND USE}
+Profit is the excess of recognised revenue over recognised costs for an accounting period. Accounting profit differs from cash flow because credit transactions, capital purchases and depreciation may be treated differently.\par
+\plainterms{Profit is what remains after costs. Accounting profit follows recognition rules, cash flow follows dates, so a profitable month can still be a month with no money in the bank.}
+\section{Worked example: a fabrication workshop}
+\slidemark{12}
+\srclabel{PROBLEM}
+A workshop sells 120 brackets at NGN 12,000 each. Fixed cost is NGN 300,000; variable cost is NGN 7,000 per bracket.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Quantity Q = 120 brackets
+\item Selling price = NGN 12,000/unit
+\item Fixed cost = NGN 300,000
+\item Variable cost = NGN 7,000/unit
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Revenue = 120 \ensuremath{\times} NGN 12,000 = NGN 1,440,000}
+\item \textbf{Cost = NGN 300,000 + 120 \ensuremath{\times} NGN 7,000 = NGN 1,140,000}
+\item \textbf{Profit = NGN 1,440,000 \ensuremath{-} NGN 1,140,000 = NGN 300,000}\\ Operating profit for the period = NGN 300,000 (before any omitted costs or taxes).
+\end{enumerate}
+\plainterms{Every unit sold contributes the gap between price and variable cost. Fixed cost is then recovered from the total contribution, not from the price of one unit.}
+\section{Week 2 | Model questions}
+\slidemark{13}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Explain scarcity and illustrate the concept with two competing engineering uses of a budget. (5 marks)}
+\item \textbf{Distinguish opportunity cost from sunk cost, with examples. (6 marks)}
+\item \textbf{Sketch and label a basic demand-and-supply diagram; identify market equilibrium. (6 marks)}
+\item \textbf{A workshop sells 150 units at NGN 9,000, with NGN 280,000 fixed cost and NGN 4,500 variable cost/unit. Calculate profit. (8 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Limited resources require trade-offs; examples are budget or machine-hours.\par
+Opportunity cost is the best forgone value; sunk cost is irrecoverable prior spending.\par
+Equilibrium at intersection of demand and supply.\par
+Revenue 1,350,000; cost 280,000 + 675,000 = 955,000; profit NGN 395,000.\par
+\end{lecturernote}
+\section*{Week 2 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Use a labelled production-possibility graph to explain scarcity and trade-offs.
+\item Distinguish opportunity cost from explicit expenditure and sunk cost.
+\item Define demand, supply and equilibrium; distinguish curve shifts from movement along a curve.
+\item State the relationships among total revenue, total cost and profit.
+\item Always distinguish unit costs from total costs and state the period covered.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Explain scarcity and opportunity cost with an engineering example, and read a demand and supply diagram.\par
+\chapter{Week 3: Engineering Costs}
+\noindent\textbf{This week.} Costs and how they behave.\par
+\noindent\textbf{How it follows the last week.} Week 2 worked with prices and profit. This week takes a cost figure apart: what is fixed, what varies, what is capital, what recurs, and what a preliminary estimate actually contains.\par
+\weekfocus{Classify costs on four bases, sketch cost behaviour, and distinguish capital from operating spending.}
+\medskip
+\section{Classification of Engineering Costs}
+\slidemark{14}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}@{}}
 \toprule
-Year & Inflow & Outflow magnitude & Signed net flow \\
+\textbf{Basis} & \textbf{Types} & \textbf{Meaning / example} \\
 \midrule
-0 & 0 & $C_0$ & $-C_0$ \\
-$t=1,\ldots,n-1$ & 0 & $M_t$ & $-M_t$ \\
-$n$ & $S$ & $M_n$ & $S-M_n$ \\
+Behaviour & Fixed / variable & Rent versus material consumed per unit \\
+Traceability & Direct / indirect & Steel for a project versus shared security \\
+Decision relevance & Relevant / sunk & Future repair cost versus past purchase price \\
+Timing & Capital / operating & Machine purchase versus electricity bills \\
+Scope & Initial / life-cycle & Acquisition alone versus entire service life \\
 \bottomrule
 \end{tabular}
+\end{center}}
+\medskip
+Cost categories describe different attributes of expenditure. A single cost can simultaneously be direct, capital and relevant to a particular decision.\par
+\plainterms{These categories are attributes, not exclusive boxes. The same steel can be direct, capital and relevant at once. The question decides which attribute matters.}
+\section{Fixed Costs, Variable Costs and Cost Behaviour}
+\slidemark{15}
+[Embedded chart: charts/slide-15.png]\par
+\srclabel{COST BEHAVIOUR}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Fixed cost is expenditure that remains unchanged in total within a specified relevant range of activity and time.
+\item Variable cost changes in total with activity level. Under a linear model, variable cost per unit is assumed constant.
+\item The linear total-cost function is TC = FC + vQ, where FC is fixed cost, v is unit variable cost and Q is output.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-15.png}
 \end{center}
-Set $S=0$ if there is no salvage. If actual costs are given, substitute them in the appropriate rows and keep the outflow sign only in the net column.
-
-\question{3}{Draw the diagram for a 500,000 NGN outlay and 200,000 NGN yearly receipts.} \exammarks{6}
-Place the outlay below the axis at Year 0 and the three equal receipts above it at Years 1, 2 and 3.
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.86\linewidth]{figures/practice_cashflow.png}
-\caption{The cash flows in Week 4, Questions 3 and 4, in NGN thousands.}
-\end{figure}
-
-\begin{example}[Question 4]
-Find the Year 3 cumulative balance for Question 3 and state one limitation. \exammarks{5}
-\end{example}
-\Solution
-Cumulative net cash is the running undiscounted sum. In NGN thousands it is $-500$, $-300$, $-100$ and $+100$ at Years 0 through 3.
-\Verify
-Gross receipts total $3(200)=600$ in NGN thousands. The excess over the initial payment of 500 is 100, confirming the last balance. It does not measure value added at a discount rate.
-\begin{finalanswer}
-\FinalAnswerLabel The balance is positive \ngn{100,000} at the end of Year 3, without discounting.
-\end{finalanswer}
-
-\section{Week 5: Interest}
-\question{1}{Define principal, interest and rate. Contrast the two models.} \exammarks{6}
-Principal is the initial amount invested or borrowed. Interest is the amount paid or earned for use of capital. The interest rate is a percentage of the relevant capital per period. Simple interest uses original principal only; compound interest uses the accumulated balance.
-
-\question{2}{Derive the simple-interest amount.} \exammarks{5}
-Each of $n$ periods earns the same $Pi$ on original principal $P$, giving $I=nPi$. The amount at the end is principal plus interest, $F=P+I=P(1+in)$.
-
-\begin{example}[Questions 3 and 4]
-Find the amount on \ngn{500,000} at 8\% per year over four years under simple interest and under annual compounding. \exammarks{6 and 8}
-\end{example}
-\Solution
-Simple accumulation gives $500{,}000[1+0.08(4)]=660{,}000$ NGN. Compounding gives $500{,}000(1.08)^4=680{,}244.48$ NGN.
-\Verify
-Four simple-interest credits of \ngn{40,000} add \ngn{160,000} to the principal. With compounding, balances in NGN are 540,000, 583,200, 629,856 and 680,244.48. The Year 4 credit is 8\% of 629,856, or \ngn{50,388.48}.
-\begin{finalanswer}
-\FinalAnswerLabel Question 3: \ngn{660,000}. Question 4: \ngn{680,244.48}.
-\end{finalanswer}
-
-\section{Week 6: Time value of money}
-\question{1}{Explain time value and give two reasons to use it.} \exammarks{6}
-Money now can earn a return before a later date, so equal amounts at different dates normally have different values at a positive rate. Using time value compares scheduled outlays and benefits on a common valuation date and tests whether future flows compensate for committing funds now instead of earning the stated benchmark return.
-
-\begin{example}[Questions 2, 3 and 4]
-At 10\% annually, find (2) the Year 2 value of \ngn{800,000} now, (3) the present value of \ngn{1,331,000} in Year 3, and (4) the present value of \ngn{100,000} at each of the next two year-ends. \exammarks{6, 6 and 8}
-\end{example}
-\Solution
-Use accumulation forward and discounting backward. In NGN,
-\begin{align*}
- F_2&=800{,}000(1.10)^2=968{,}000,\\
- P_3&=1{,}331{,}000/(1.10)^3=1{,}000{,}000,\\
- P_{\mathrm{series}}&=100{,}000/1.10+100{,}000/1.21=173{,}553.72\quad\text{(rounded)}.
-\end{align*}
-\Verify
-For Question 2, annual credits of \ngn{80,000} and \ngn{88,000} give the required balance. For Question 3, the ledger starting at NGN 1 million closes at 1.10, 1.21 and finally 1.331 million. For Question 4, the two receipts are worth \ngn{210,000} at Year 2. Discounting this single sum verifies the present value.
-\begin{finalanswer}
-\FinalAnswerLabel Question 2: \ngn{968,000} at Year 2. Question 3: \ngn{1,000,000} today. Question 4: \ngn{173,553.72} today.
-\end{finalanswer}
-
-
-\section{Week 7: Investment appraisal}
-\question{1}{Define capital investment and classify its cash flows.} \exammarks{6}
-Capital investment is a present commitment of funds to an asset or project expected to provide future service. Initial flows include purchase and installation, operating flows include net revenues or cost savings, and terminal flows include resale proceeds less any disposal cost.
-
-\question{2}{Explain present worth and the need for a common date.} \exammarks{6}
-Choose a study period and a rate per period. Identify the dated receipts and payments, discount each signed net flow to Year 0, and sum them. A common date is needed because each amount has a different opportunity to earn interest before or after that date.
-
-\begin{example}[Question 3]
-At 10\%, evaluate a project that costs \ngn{600,000} now and pays \ngn{300,000} at each of the next three year-ends. \exammarks{10}
-\end{example}
-\Solution
-Use the present equivalent of the uniform series less the initial outlay:
-\[
- \mathrm{NPV}=-600{,}000+300{,}000\pa{0.10}{3}=146{,}055.60\ \text{NGN, rounded}.
-\]
-\Verify
-At Year 3, the receipts build to $300{,}000(1.21+1.10+1)=993{,}000$ NGN, and the outlay to $600{,}000(1.331)=798{,}600$ NGN. The difference of \ngn{194,400} at Year 3 is worth \ngn{146,055.60} today.
-\begin{finalanswer}
-\FinalAnswerLabel $\mathrm{NPV}=+146{,}055.60$ NGN. Accept financially at 10\% if independent and otherwise feasible.
-\end{finalanswer}
-
-\question{4}{State the NPV rule for an independent investment.} \exammarks{4}
-At the required rate, a positive NPV exceeds the requirement, a negative NPV fails it, and zero exactly meets it. Acceptance also requires technical and other applicable constraints to be met.
-
-\section{Week 8: Comparison of alternatives}
-\question{1}{Differentiate mutually exclusive and independent options.} \exammarks{6}
-Mutually exclusive options compete for one choice, as two substitute pumps for the same duty. Independent projects can each proceed without requiring rejection of the other, subject to capital or other practical constraints.
-
-\question{2}{List four relevant costs for comparing pumping systems.} \exammarks{4}
-Installed acquisition cost, electricity, routine maintenance, and net disposal cost or resale proceeds. Include them for a common service period with dates and signs.
-
-\begin{example}[Question 3]
-Benefits have a present value of \ngn{1.5 million}; costs have a present value of \ngn{1.2 million}. Find and interpret the benefit-to-cost ratio. \exammarks{6}
-\end{example}
-\Solution
-The ratio uses benefits in the numerator and positive cost in the denominator: $B/C=1.5/1.2=1.25$.
-\Verify
-The net monetised benefit is \ngn{300,000}, exactly one quarter of the \ngn{1.2 million} cost. Hence benefits are cost plus 25\% of cost, or 1.25 times cost.
-\begin{finalanswer}
-\FinalAnswerLabel $B/C=1.25$; every NGN 1 of discounted cost yields NGN 1.25 in discounted monetised benefits. Unpriced effects still require assessment.
-\end{finalanswer}
-
-\question{4}{Why might the cheapest purchase be less economical?} \exammarks{6}
-It may use more energy, need more costly repairs and downtime, and have a shorter service life that requires earlier replacement. Terminal resale or disposal value can further change the ranking.
-
-\section{Week 9: Break-even}
-\question{1}{Define break-even and give its planning use.} \exammarks{5}
-It is the sales level at which total revenue equals total operating cost. It gives a minimum no-loss threshold to compare against expected market demand and operating capacity.
-
-\question{2}{Derive the break-even formula.} \exammarks{6}
-Set $TR=pQ$ equal to $TC=FC+vQ$. Collect output terms to get $(p-v)Q=FC$. At $p>v$ and $FC>0$, the positive solution is $Q^*=FC/(p-v)$.
-
-\begin{example}[Question 3]
-Fixed cost is \ngn{400,000}, price \ngn{10,000} per unit and variable cost \ngn{6,000} per unit. Find break-even output. \exammarks{6}
-\end{example}
-\Solution
-The contribution is \ngn{4,000} per unit. Hence $Q^*=400{,}000/4{,}000=100$ units.
-\Verify
-At 100 units, $TR=100(10{,}000)=1{,}000{,}000$ NGN and $TC=400{,}000+100(6{,}000)=1{,}000{,}000$ NGN. Operating profit is zero.
-\begin{finalanswer}
-\FinalAnswerLabel Break-even is 100 units in the period to which the given fixed cost applies.
-\end{finalanswer}
-
-\question{4}{Sketch and interpret a break-even chart.} \exammarks{8}
-Use Figure~\ref{fig:break} as the model. Put sales volume horizontally and money vertically. The revenue line has slope $p$ and zero intercept. The total cost line has slope $v$ and intercept $FC$. Label their intersection $Q^*$ and $pQ^*$. To its left, the vertical gap represents loss; to its right it represents profit within the relevant range.
-
-\section{Week 10: Payback and profitability}
-\question{1}{Define payback and give two strengths and two limits.} \exammarks{6}
-Simple payback is the time for cumulative undiscounted net receipts to recover the initial outlay. It is easy to compute and indicates the time that capital remains unrecovered. It ignores time value and the receipts or costs after recovery.
-
-\begin{example}[Question 2]
-Equipment costs \ngn{1,000,000} and saves \ngn{250,000} net each year. Find simple payback. \exammarks{6}
-\end{example}
-\Solution
-With level receipts through recovery, $C_0/A=1{,}000{,}000/250{,}000=4$ years.
-\Verify
-Under the end-of-year convention, the outstanding balance falls to \ngn{250,000} at Year 3. The fourth payment clears it, earlier balances being negative.
-\begin{finalanswer}
-\FinalAnswerLabel Simple payback is four years if the savings continue through Year 4.
-\end{finalanswer}
-
-\begin{example}[Question 3]
-Find simple annual ROI on accounting profit of \ngn{180,000} per year and a stated investment base of \ngn{900,000}. \exammarks{6}
-\end{example}
-\Solution
-Divide annual net accounting profit by the given base and express it as a percentage: $100(180{,}000/900{,}000)=20$.
-\Verify
-The investment contains nine amounts of \ngn{100,000}. Distributing the annual accounting profit equally across them gives \ngn{20,000} on each \ngn{100,000}, confirming NGN 20 per NGN 100 each year.
-\begin{finalanswer}
-\FinalAnswerLabel Simple annual ROI is 20\% on the investment base specified.
-\end{finalanswer}
-
-\question{4}{Why can shorter payback be inferior?} \exammarks{5}
-A project can recover quickly and then generate little further value or incur a large disposal bill. A slower-recovery project can have larger discounted later gains and hence higher NPV. For mutually exclusive choices, payback is a secondary screen unless it is an explicit binding constraint.
-
-\section{Week 11: Depreciation and replacement}
-\question{1}{Define depreciation and explain three causes of value decline.} \exammarks{6}
-Accounting depreciation allocates an asset's depreciable amount over its useful life. Physical wear reduces performance during use, corrosion or calendar ageing can damage assets even when idle, and newer technology can make a functioning asset economically obsolete. These mechanisms reduce usefulness or market value; the book charge follows the adopted accounting method.
-
-\begin{example}[Questions 2 and 3]
-A machine costs \ngn{800,000}, with \ngn{100,000} salvage after seven years. Find its annual straight-line depreciation and Year 4 book value. \exammarks{6 and 6}
-\end{example}
-\Solution
-Depreciable amount is \ngn{700,000}. Apply $D=(C-S)/n$ and $BV_t=C-tD$: $D=700{,}000/7=100{,}000$ NGN per year, and $BV_4=800{,}000-4(100{,}000)=400{,}000$ NGN.
-\Verify
-At the end of Year 4, three sevenths of the \ngn{700,000} depreciable base remains. This is \ngn{300,000}; adding \ngn{100,000} salvage gives \ngn{400,000}. Seven equal charges plus salvage recover the original basis.
-\begin{finalanswer}
-\FinalAnswerLabel Question 2: \ngn{100,000} per year. Question 3: \ngn{400,000} at the end of Year 4.
-\end{finalanswer}
-
-\question{4}{Explain sunk and relevant future costs in replacement.} \exammarks{6}
-The defender's historical purchase is sunk because the choice today cannot recover or change it. Avoidable energy, repairs, downtime, disposal and future acquisition costs are relevant if they differ. The defender's market value now is also relevant as a receipt lost by keeping it.
-
-\section{Week 12: Inflation and risk}
-\question{1}{Define inflation and purchasing power.} \exammarks{6}
-Inflation is a sustained increase in the general price level. Purchasing power is the basket of goods and services a sum can buy. A single product's price may increase due to a sector-specific shortage, even without a rise in the general index.
-
-\begin{example}[Question 2]
-At 10\% assumed inflation, what is the Year 1 purchasing power of nominal \ngn{100} in base-date money? \exammarks{5}
-\end{example}
-\Solution
-Divide by the price-index factor: $100/1.10=90.909091$ base-date NGN.
-\Verify
-A base-date basket costing \ngn{100} will cost \ngn{110}. The fixed receipt buys ten elevenths of the basket, worth about \ngn{90.91} in base-date money.
-\begin{finalanswer}
-\FinalAnswerLabel About \ngn{90.91} in base-date purchasing power.
-\end{finalanswer}
-
-\begin{example}[Question 3]
-Find the local cost of a USD 2,000 component at 1,400 and 1,600 NGN per USD. \exammarks{6}
-\end{example}
-\Solution
-Multiply the USD amount by each NGN-per-USD quote. The two bills are \ngn{2,800,000} and \ngn{3,200,000}.
-\Verify
-The rate difference of 200 NGN per USD on USD 2,000 adds \ngn{400,000} to the first bill. Also, dividing each naira bill by its own rate recovers USD 2,000.
-\begin{finalanswer}
-\FinalAnswerLabel The bills are \ngn{2,800,000} and \ngn{3,200,000}. The increase is \ngn{400,000}.
-\end{finalanswer}
-
-\question{4}{Differentiate risk and uncertainty; explain one-way sensitivity.} \exammarks{6}
-Risk involves outcomes with defensible probability estimates. Under deeper uncertainty, such estimates may be unavailable. One-way sensitivity changes one input at a time, for example the fuel price, while holding utilisation and other inputs fixed, then recalculates the decision measure.
-
-\section{Week 13: Applications}
-\question{1}{Outline five stages of an engineering appraisal.} \exammarks{5}
-Specify service and constraints; estimate capital, operating and terminal effects; construct dated cash flows; evaluate on a common basis with the appropriate method; recommend and report the assumptions and risks.
-
-\question{2}{Compare diesel and solar with battery storage on four criteria.} \exammarks{8}
-First, compare delivered energy and reliability at the required load, accounting for refuelling and battery autonomy. Second, compare installed capital cost at a common price date. Third, compare routine expenditure, including diesel fuel, servicing and electrical maintenance. Fourth, compare scheduled renewals and terminal proceeds over the same study period, including battery replacement and residual value. Account for emissions and site constraints in the recommendation where material.
-
-\question{3}{Explain three potential uncertainties in a Nigerian equipment investment.} \exammarks{6}
-Exchange-rate movements can change the naira cost of imported machinery or spares. Fuel-price and supply changes affect energy cost or service continuity. Supplier lead times and parts availability can lengthen downtime and raise repair costs. Record the assumptions, vary the influential inputs, and show whether the choice changes.
-
-\begin{example}[Question 4]
-A workshop has \ngn{300,000} fixed cost, price of \ngn{7,500} and variable cost of \ngn{4,500} per unit. Find and interpret break-even. \exammarks{6}
-\end{example}
-\Solution
-Use $Q^*=FC/(p-v)$. The contribution is \ngn{3,000} per unit, so $Q^*=300{,}000/3{,}000=100$ units.
-\Verify
-At 100 units, revenue is \ngn{750,000}. Fixed cost plus \ngn{450,000} variable cost also totals \ngn{750,000}, leaving zero profit.
-\begin{finalanswer}
-\FinalAnswerLabel Break-even is 100 units in the stated cost period. Fewer units imply loss and more imply profit within the applicable range.
-\end{finalanswer}
-
-\appendix
+\plainterms{Fixed cost is fixed only inside the relevant range and the stated period. Add a second shift and the fixed line itself can move.}
+\section{Worked example: total production cost}
+\slidemark{16}
+\srclabel{PROBLEM}
+A machining shop incurs NGN 250,000 fixed cost and NGN 2,500 variable cost per component. Determine the cost of producing 100 components.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Fixed cost, FC = NGN 250,000
+\item Variable unit cost, v = NGN 2,500
+\item Output, Q = 100 units
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Total variable cost = vQ = NGN 2,500 \ensuremath{\times} 100 = NGN 250,000}
+\item \textbf{Total cost = FC + vQ = NGN 500,000}
+\item \textbf{Average cost = NGN 500,000 / 100 = NGN 5,000/unit}\\ At 100 units: total cost NGN 500,000; average unit cost NGN 5,000.
+\end{enumerate}
+\plainterms{Fixed cost per unit falls as output rises because the same total is spread over more units. Total cost still rises, and it rises by the variable cost of each extra unit.}
+\section{Capital Expenditure and Operating Expenditure}
+\slidemark{17}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.39\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}@{}}
+\toprule
+\textbf{Characteristic} & \textbf{Capital expenditure (CAPEX)} & \textbf{Operating expenditure (OPEX)} \\
+\midrule
+Purpose & Expenditure to acquire or improve an asset & Expenditure arising from asset utilisation \\
+Timing & Usually initial or occasional & Usually recurring \\
+Engineering examples & Pump, lathe, solar array, installation & Fuel, lubricants, wages, repairs \\
+Decision relevance & Sets initial cash requirement & Dominates some life-cycle costs \\
+Common error & Treating purchase as operating fuel & Ignoring energy and maintenance growth \\
+\bottomrule
+\end{tabular}
+\end{center}}
+\medskip
+Engineering alternatives should be assessed using both acquisition and relevant operating costs over a consistent evaluation period.\par
+\plainterms{Capital spending buys or improves the asset. Operating spending keeps it running. Comparing purchase prices alone ignores the operating side, which often dominates a life-cycle comparison.}
+\section{Preliminary Cost Estimation and Life-Cycle Costing}
+\slidemark{18}
+\srclabel{ENGINEERING APPLICATION}
+Preliminary capital-cost estimates are based on identified quantities, unit prices, installation requirements and explicitly stated allowances.\par
+\srclabel{EVIDENCE / DATA}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Pump: NGN 450,000; piping: NGN 260,000.
+\item Electrical work: NGN 180,000; installation: NGN 110,000.
+\item Planning allowance: 10\% of subtotal.
+\end{itemize}
+\srclabel{ILLUSTRATIVE COST ESTIMATE}
+Base capital estimate = NGN 1,000,000. The stated 10\% allowance is NGN 100,000, giving a total budget estimate of NGN 1,100,000. Life-cycle assessment additionally includes energy, repair, maintenance and disposal costs.\par
+Estimate reliability depends on quantity accuracy, quotation sources, pricing dates and allowance assumptions.\par
+\plainterms{An estimate is a set of quantities, unit prices and a stated allowance on a stated date. Life-cycle costing adds energy, repair and disposal, so the cheapest purchase can lose.}
+\section{Week 3 | Model questions}
+\slidemark{19}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Classify engineering costs under four different headings and give examples. (8 marks)}
+\item \textbf{Explain fixed and variable costs; sketch total-cost behaviour against output. (6 marks)}
+\item \textbf{For FC = NGN 200,000, v = NGN 3,000/unit and Q = 80, determine total and unit costs. (6 marks)}
+\item \textbf{Distinguish capital and operating costs and explain the importance of life-cycle costing. (6 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Behaviour, traceability, relevance, timing; examples required.\par
+TC = FC + vQ with fixed intercept and rising total cost.\par
+TC = NGN 440,000; cost per unit NGN 5,500.\par
+Acquisition vs recurring use; include maintenance and energy.\par
+\end{lecturernote}
+\section*{Week 3 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Classify costs by behaviour, traceability, time and relevance.
+\item State the relevant-range assumption when drawing cost behaviour curves.
+\item Write the general cost equation before substituting values.
+\item Distinguish CAPEX from OPEX using two engineering examples.
+\item Use quantities, units, dates and a transparent basis for all estimates.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Classify costs on four bases, sketch cost behaviour, and distinguish capital from operating spending.\par
+\chapter{Week 4: Cash Flow Analysis}
+\noindent\textbf{This week.} Cash flow, and why its dates matter.\par
+\noindent\textbf{How it follows the last week.} Week 3 produced cost amounts. This week gives each amount a date and a sign, because a payment now and a payment in three years are not the same money.\par
+\weekfocus{Prepare a cash-flow table and diagram, and compute a cumulative balance.}
+\medskip
+\section{Cash Flow: Definition and Classification}
+\slidemark{20}
+\srclabel{DEFINITION}
+Cash flow is the monetary receipt or payment attributable to an engineering project at a specified time. Economic appraisal records both its amount and date.\par
+INFLOWS (+)\par
+Cash inflows include revenue receipts, service payments, salvage proceeds and realised cost savings.\par
+OUTFLOWS (-)\par
+Cash outflows include equipment acquisition, installation, energy purchases, maintenance payments and taxes.\par
+\srclabel{NON-CASH ITEMS}
+Depreciation is an accounting allocation, not a cash payment during the depreciation period.\par
+\srclabel{SIGNIFICANCE OF PAYMENT TIMING}
+An engineering asset can require a substantial initial payment while generating cost savings or operating revenue over several years. Economic equivalence depends on the dates and amounts of these receipts and payments.\par
+\plainterms{A cash flow has three properties: an amount, a date and a direction. A receipt is positive from the project's viewpoint, a payment is negative.}
+\section{Cash-flow table: equipment investment}
+\slidemark{21}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+\textbf{End of year} & \textbf{Cash inflows (NGN)} & \textbf{Cash outflows (NGN)} & \textbf{Net flow (NGN)} \\
+\midrule
+0 & 0 & 900,000 & -900,000 \\
+1 & 420,000 & 100,000 & +320,000 \\
+2 & 450,000 & 100,000 & +350,000 \\
+3 & 660,000* & 100,000 & +560,000 \\
+\bottomrule
+\end{tabular}
+\end{center}}
+\medskip
+*Year 3 includes NGN 150,000 salvage receipts. End-of-year convention is assumed for annual cash flows.\par
+\plainterms{Build the table first. Year, receipts, payments, net. Everything later, including the diagram, comes from this table.}
+\section{Cash-Flow Diagrams and Sign Conventions}
+\slidemark{22}
+[Embedded chart: charts/slide-22.png]\par
+\srclabel{READ THE DIAGRAM}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Year 0 is the point of investment: outflow is shown below the axis.
+\item Positive net receipts in Years 1-3 appear above the axis.
+\item A correctly constructed cash-flow diagram records the time, direction and magnitude of every relevant payment or receipt; it is not an income statement.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-22.png}
+\end{center}
+\plainterms{The diagram is a scale picture of the table. Up for receipts, down for payments, left to right for time. A mixed flow can be drawn as one net arrow or as separate arrows.}
+\section{Net Cash Flow and Cumulative Cash Flow}
+\slidemark{23}
+\srclabel{CORE RELATIONSHIP}
+Net CF\textsubscript{t} = Inflows\textsubscript{t} \ensuremath{-} Outflows\textsubscript{t}\par
+\srclabel{NET CF}
+Cash flow within period t\par
+\srclabel{CUMULATIVE CF}
+Sum of net flows up to t\par
+\srclabel{CONVENTION}
+Payments and receipts at specified dates\par
+\srclabel{INTERPRETATION AND USE}
+Net cash flow is the difference between receipts and payments during a period. Cumulative cash flow is the running sum of periodic net cash flows. A positive undiscounted cumulative balance does not, by itself, establish economic viability.\par
+\plainterms{Net flow is one period. Cumulative flow is the running total. A positive cumulative balance means the cash is back, not that the project earned its required return.}
+\section{Worked example: cumulative cash position}
+\slidemark{24}
+\srclabel{PROBLEM}
+A project has net cash flows of -NGN 900,000, +NGN 320,000, +NGN 350,000 and +NGN 560,000 at Years 0-3.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Year 0 = -NGN 900,000
+\item Year 1 = +NGN 320,000
+\item Year 2 = +NGN 350,000
+\item Year 3 = +NGN 560,000
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{After Year 1: -900,000 + 320,000 = -NGN 580,000}
+\item \textbf{After Year 2: -580,000 + 350,000 = -NGN 230,000}
+\item \textbf{After Year 3: -230,000 + 560,000 = +NGN 330,000}\\ Undiscounted cumulative cash by Year 3 = +NGN 330,000. This is not NPV.
+\end{enumerate}
+\plainterms{Add each year to the running balance. The balance turns positive at Year 3 in this case. That is an undiscounted statement and would change under a discount rate.}
+\section{Week 4 | Model questions}
+\slidemark{25}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define cash flow and distinguish inflows from outflows using engineering examples. (6 marks)}
+\item \textbf{Prepare a cash-flow table for an equipment purchase and annual maintenance costs. (8 marks)}
+\item \textbf{Draw a correctly signed cash-flow diagram for -NGN 500,000 at Year 0 and +NGN 200,000 at Years 1, 2 and 3. (6 marks)}
+\item \textbf{For the project in Question 3, compute cumulative net cash at Year 3 and state one limitation. (5 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Cash flow = dated receipt/payment; use two examples each.\par
+Provide year, inflow, outflow and net amount columns.\par
+Draw Year 0 negative and Years 1-3 positive.\par
+Cumulative +NGN 100,000; no TVM considered.\par
+\end{lecturernote}
+\section*{Week 4 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Identify inflows and outflows with correct signs and timing.
+\item Prepare a cash-flow table before calculating any economic measure.
+\item In examinations, label the horizontal time axis and the amount on every arrow or bar.
+\item Explain why net cash flow is not necessarily equal to profit.
+\item Show the running balance when computing cumulative cash flow.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Prepare a cash-flow table and diagram, and compute a cumulative balance.\par
+\chapter{Week 5: Interest and Interest Calculations}
+\noindent\textbf{This week.} Interest: the price of time.\par
+\noindent\textbf{How it follows the last week.} Week 4 showed that timing matters. This week puts a price on it, with simple and compound accumulation and the rate conventions that make an answer correct or wrong.\par
+\weekfocus{Apply I = Pin and F = P(1+i)\textasciicircum{}n, and state the rate per period correctly.}
+\medskip
+\section{Interest, Interest Rates and Compounding}
+\slidemark{26}
+\srclabel{DEFINITION}
+Interest is the amount paid for the use of borrowed capital, or earned on invested capital, during a specified period. The interest rate expresses this amount relative to the capital base and time period.\par
+\srclabel{PRINCIPAL (P)}
+The principal, P, is the original sum invested or borrowed.\par
+INTEREST RATE (i)\par
+The rate i is expressed per compounding period; 12\% annually corresponds to i = 0.12 per year.\par
+NUMBER OF PERIODS (n)\par
+The number n specifies the interest or compounding intervals in the study period.\par
+\srclabel{SIMPLE AND COMPOUND INTEREST}
+Simple interest is computed only on the original principal. Compound interest is computed on the outstanding balance, including previously earned or charged interest.\par
+The time unit of i must agree with the period counted by n.\par
+\plainterms{The rate and the period must agree. Twelve per cent per year with monthly periods is one per cent per month, not twelve per cent per month.}
+\section{Simple Interest: Principle and Calculation}
+\slidemark{27}
+\srclabel{CORE RELATIONSHIP}
+I = Pin;      F = P + I = P(1 + in)\par
+P\par
+Original principal\par
+i\par
+Interest rate per period\par
+n\par
+Number of periods\par
+F\par
+Final amount\par
+\srclabel{INTERPRETATION AND USE}
+Simple interest is calculated only on the original principal. With a constant periodic rate, the interest earned per period remains unchanged. In this notation, I is the amount of interest and i is the rate per period.\par
+\plainterms{Simple interest pays on the original principal every period, so the interest amount repeats and the balance grows in a straight line.}
+\section{Compound Interest: Principle and Calculation}
+\slidemark{28}
+\srclabel{CORE RELATIONSHIP}
+F = P (1 + i)ⁿ\par
+P\par
+Present principal\par
+i\par
+Effective rate per period\par
+n\par
+Number of compounding periods\par
+F\par
+Future amount\par
+\srclabel{INTERPRETATION AND USE}
+Compound interest is calculated on the accumulated balance, including prior interest. Under a positive constant periodic rate, the account balance grows geometrically with the number of compounding periods.\par
+\plainterms{Compound interest pays on the balance, so interest earns interest and the balance curves upward. The gap between the two grows with time.}
+\section{Growth under simple and compound interest}
+\slidemark{29}
+[Embedded chart: charts/slide-29.png]\par
+\srclabel{WHAT THE CURVES SHOW}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item At Year 0 both investments begin at the same principal.
+\item Simple interest adds a fixed amount every period; the graph is a straight line.
+\item Compound interest grows faster as accumulated interest also earns interest.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-29.png}
+\end{center}
+\plainterms{The straight line and the curve start at the same principal. The vertical gap between them is the interest on interest.}
+\section{Worked interest calculation}
+\slidemark{30}
+\srclabel{PROBLEM}
+Calculate the amount on NGN 300,000 at 12\% per annum for three years under (a) simple interest and (b) annual compounding.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item P = NGN 300,000
+\item i = 12\% per year = 0.12
+\item n = 3 years
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Simple: I = 300,000 \ensuremath{\times} 0.12 \ensuremath{\times} 3 = NGN 108,000; F = NGN 408,000}
+\item \textbf{Compound: F = 300,000(\ensuremath{(1.12)^{3}} = NGN 421,478.40}
+\item \textbf{Difference = NGN 13,478.40 due to interest on accumulated interest}\\ After 3 years: simple NGN 408,000; compound NGN 421,478.40.
+\end{enumerate}
+\plainterms{Calculate the interest first, then add the principal. Compounding changes the base every year, which is why the second answer is larger by NGN 13,478.40.}
+\section{Week 5 | Model questions}
+\slidemark{31}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define interest, interest rate and principal. Distinguish simple and compound interest. (6 marks)}
+\item \textbf{Derive the simple-interest amount relation from I = Pin. (5 marks)}
+\item \textbf{Find the amount on NGN 500,000 at simple interest of 8\% annually over 4 years. (6 marks)}
+\item \textbf{Find the compounded amount on NGN 500,000 at 8\% annually over 4 years. (8 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Rate must be stated per period; compound interest charges interest on accumulated interest.\par
+F=P+Pin=P(1+in).\par
+F=NGN 660,000.\par
+F=NGN 500,000(1.08)\textasciicircum{}4=NGN 680,244.48.\par
+\end{lecturernote}
+\section*{Week 5 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Define principal, interest rate, interest period and compounding.
+\item Express 12\% as 0.12 and use consistent rate and period units.
+\item Do not confuse a quoted annual rate with a monthly rate.
+\item Use the graph to explain why compounding matters as time increases.
+\item Show the formula, substitute and round only at the end.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Apply I = Pin and F = P(1+i)\textasciicircum{}n, and state the rate per period correctly.\par
+\chapter{Week 6: Time Value of Money}
+\noindent\textbf{This week.} Time value of money and equivalence.\par
+\noindent\textbf{How it follows the last week.} Week 5 built the growth factors forward. This week turns them around: discounting a future amount, and equivalent values at a chosen date.\par
+\weekfocus{Move money forward and back, and value a series of receipts.}
+\medskip
+\section{Time Value of Money and Economic Equivalence}
+\slidemark{32}
+\srclabel{PRINCIPLE}
+The time value of money is the principle that cash amounts occurring at different times have different economic values when capital has a positive required rate of return.\par
+\srclabel{TIMING}
+An amount available at the present date can be invested and may earn a return before a later date.\par
+\srclabel{REQUIRED RETURN}
+A specified interest or discount rate provides the basis for comparing different payment dates.\par
+\srclabel{ECONOMIC EQUIVALENCE}
+Economic equivalence exists when cash amounts at different dates have the same value at a stated interest rate.\par
+\srclabel{ILLUSTRATION OF EQUIVALENCE}
+At 10\% annual compounding, NGN 800,000 available now is equivalent to NGN 968,000 receivable after two years, because NGN 800,000(\ensuremath{(1.10)^{2}} = NGN 968,000. Equivalence depends on the selected interest rate and valuation dates.\par
+\plainterms{Equivalence is always relative to a rate and a date. Change either and the equivalent amount changes.}
+\section{Future Value of a Present Amount}
+\slidemark{33}
+\srclabel{CORE RELATIONSHIP}
+F = P (1 + i)ⁿ\par
+P\par
+Present amount\par
+F\par
+Future equivalent\par
+i\par
+Interest rate per period\par
+n\par
+Number of periods\par
+\srclabel{INTERPRETATION AND USE}
+Future value is the sum at a specified later date that is equivalent to a present amount at the assumed periodic interest rate. For example, NGN 800,000 at 10\% compounded annually becomes NGN 968,000 after two years.\par
+\plainterms{Moving money forward multiplies by the growth factor once per period. The exponent counts periods, not years.}
+\section{Present Value of a Future Amount}
+\slidemark{34}
+\srclabel{CORE RELATIONSHIP}
+P = F / (1 + i)ⁿ\par
+F\par
+Future receipt or payment\par
+P\par
+Value today\par
+i\par
+Discount rate per period\par
+n\par
+Time to the future amount\par
+\srclabel{INTERPRETATION AND USE}
+Present value is the amount at an earlier specified date that is economically equivalent to a future payment at a given discount rate. The present value decreases as the time to receipt increases when the rate is positive.\par
+\plainterms{Discounting is the same relation run backwards. The further away the receipt, the smaller its value today.}
+\section{Discounting a series of receipts}
+\slidemark{35}
+[Embedded chart: charts/slide-35.png]\par
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Three equal receipts of NGN 200,000 occur at the ends of Years 1-3.
+\item At 10\%, the individual present values decrease as receipts occur later.
+\item Combined present value is approximately NGN 497,370, not NGN 600,000.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-35.png}
+\end{center}
+\plainterms{Each receipt gets its own exponent. Discounting three equal receipts at the same exponent is the common mistake this slide rules out.}
+\section{Worked example: equivalent present value}
+\slidemark{36}
+\srclabel{PROBLEM}
+A water project expects receipts of NGN 200,000 at the end of each of the next three years. Find their combined value today at 10\%.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Annual receipt = NGN 200,000
+\item i = 0.10 annually
+\item Year-end receipts in Years 1, 2 and 3
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{PV\textsubscript{1} = 200,000 / 1.10 = NGN 181,818.18}
+\item \textbf{PV\textsubscript{2} = 200,000 / (\ensuremath{(1.10)^{2}} = NGN 165,289.26}
+\item \textbf{PV\textsubscript{3} = 200,000 / (\ensuremath{(1.10)^{3}} = NGN 150,262.96}\\ Total present value = NGN 497,370.40 (rounded to the nearest kobo).
+\end{enumerate}
+\plainterms{The three present values add to NGN 497,370.40, not NGN 600,000. The difference is the cost of waiting.}
+\section{Week 6 | Model questions}
+\slidemark{37}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Explain the time value of money and give two reasons for its use in engineering decisions. (6 marks)}
+\item \textbf{Determine the future value of NGN 800,000 after two years at 10\% annual compounding. (6 marks)}
+\item \textbf{Find the present value of NGN 1,331,000 receivable in three years at 10\%. (6 marks)}
+\item \textbf{Find the present value of NGN 100,000 at each year-end for two years at 10\%. (8 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Timing and opportunity to earn return; common-date comparison.\par
+NGN 800,000(1.1)\textasciicircum{}2 = NGN 968,000.\par
+NGN 1,331,000/(1.1)\textasciicircum{}3 = NGN 1,000,000.\par
+NGN 100,000/1.1 + NGN 100,000/1.21 = NGN 173,553.72.\par
+\end{lecturernote}
+\section*{Week 6 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Define the time value of money and economic equivalence.
+\item Clearly identify the valuation date and compounding convention.
+\item State whether an amount is present or future before using the factor.
+\item Discount each receipt according to its own date.
+\item Do not discount every receipt by the same number of years.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Move money forward and back, and value a series of receipts.\par
+\chapter{Week 7: Investment Appraisal}
+\noindent\textbf{This week.} Investment appraisal.\par
+\noindent\textbf{How it follows the last week.} Week 6 can value a dated flow. This week judges an investment against a required rate using net present value.\par
+\weekfocus{Compute NPV and apply the accept rule for an independent project.}
+\medskip
+\section{Capital Investment and Project Appraisal}
+\slidemark{38}
+\srclabel{DEFINITIONS}
+Capital investment is the commitment of funds to an asset or project expected to provide future services or benefits. Investment appraisal evaluates whether these expected benefits justify the associated costs.\par
+\srclabel{INITIAL INVESTMENT}
+The initial investment comprises acquisition, transportation, installation and commissioning expenditure.\par
+\srclabel{OPERATING CASH FLOW}
+Operating cash flow is net project-specific revenue or savings after relevant recurring cash payments.\par
+\srclabel{TERMINAL CASH FLOW}
+Terminal cash flow includes disposal proceeds, salvage value and other final-period receipts or costs.\par
+\srclabel{ENGINEERING APPLICATIONS}
+Examples of capital investment include a high-efficiency compressor, a production machine, an upgraded water pump and inspection equipment. Such investments involve present capital commitments and expected future operating benefits.\par
+\plainterms{Capital investment has three kinds of flow: the initial commitment, the operating stream and the terminal receipt or cost. Appraisal needs all three on the same timeline.}
+\section{Present-Worth Method of Project Evaluation}
+\slidemark{39}
+The present-worth method converts each relevant future receipt or payment into its equivalent value at a common base date, normally Year 0, using a specified discount rate.\par
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Specify}\\ Define investment and study period
+\item \textbf{List}\\ Record dated net cash flows
+\item \textbf{Discount}\\ Bring each flow to Year 0
+\item \textbf{Sum}\\ Combine signed present values
+\item \textbf{Judge}\\ Apply decision rule
+\end{enumerate}
+\srclabel{COMPARABILITY REQUIREMENTS}
+Valid alternative comparisons apply consistent service requirements, study periods, currencies, discount rates and assumptions about cash-flow timing.\par
+\plainterms{Present worth converts every dated amount to one base date. Comparability requires the same service, the same period and the same rate.}
+\section{Net Present Value: Definition and Decision Criterion}
+\slidemark{40}
+\srclabel{CORE RELATIONSHIP}
+NPV = Σ [CF\textsubscript{t} / (1 + i)\textsuperscript{t}]      t = 0 \ldots\{\} n\par
+CF\textsubscript{t}\par
+Net cash flow in year t\par
+i\par
+Discount rate per period\par
+t\par
+Time index of cash flow\par
+\srclabel{NPV}
+Sum at Year 0\par
+\srclabel{INTERPRETATION AND USE}
+Net present value is the algebraic sum of all discounted project cash flows, including the initial investment. A positive NPV indicates that an independent project exceeds the specified required rate of return under the assumed cash flows.\par
+\plainterms{A zero NPV means the project exactly delivers the required rate. Positive means more than required, negative means less.}
+\section{NPV as discounted cash-flow components}
+\slidemark{41}
+[Embedded chart: charts/slide-41.png]\par
+CLASS EXAMPLE AT 10\%\par
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Invest NGN 1,000,000 now; receive NGN 400,000 at Year 1, NGN 400,000 at Year 2 and NGN 600,000 at Year 3.
+\item Present values of receipts are about NGN 363,636; NGN 330,579 and NGN 450,789.
+\item NPV ≈ +NGN 145,004; acceptance requires the cash flows and 10\% rate to be credible.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-41.png}
+\end{center}
+\plainterms{The initial outlay is part of the sum, not an exception. Forget the negative Year 0 term and the answer is meaningless.}
+\section{Investment Acceptance and Alternative Selection}
+\slidemark{42}
+\srclabel{CASE STUDY}
+The economic appraisal of a proposed production machine begins with confirmation of technical feasibility, applicable standards and project-specific cash-flow estimates.\par
+\srclabel{EVIDENCE / DATA}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item For an independent investment, NPV > 0 indicates economic acceptability at the stated discount rate.
+\item Mutually exclusive alternatives are compared using a consistent appraisal basis and study period.
+\item Budget limitations and unequal asset lives may restrict direct comparison.
+\end{itemize}
+\srclabel{DECISION CRITERIA}
+An independent project with NPV greater than zero is financially favourable under the assumed cash flows and discount rate. For mutually exclusive alternatives with comparable benefits and study periods, the alternative with the greater NPV is generally preferred after all technical and safety requirements are satisfied.\par
+The decision report must disclose the discount rate, analysis period, cash-flow estimates and applicable constraints.\par
+\plainterms{An independent project is judged on its own NPV. Mutually exclusive options are judged against each other, after technical and safety screening.}
+\section{Week 7 | Model questions}
+\slidemark{43}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define capital investment and identify initial, operating and terminal cash flows. (6 marks)}
+\item \textbf{Explain the present-worth approach and why a common valuation date is required. (6 marks)}
+\item \textbf{Compute NPV for -NGN 600,000 now and +NGN 300,000 at the ends of Years 1-3 using 10\%. (10 marks)}
+\item \textbf{State the basic accept/reject rule for an independent investment under NPV. (4 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Multiperiod asset commitment; flows classified by timing.\par
+Discount to Year 0 for equivalence.\par
+NPV = -600,000 + 300,000(1/1.1+1/1.21+1/1.331) ≈ +NGN 146,055.60.\par
+NPV positive accept if technical and other constraints met.\par
+\end{lecturernote}
+\section*{Week 7 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Differentiate investment cost, operating cash flow and terminal value.
+\item Present worth is a method of valuation; NPV is the signed result after costs and benefits are combined.
+\item A project with NPV = 0 exactly meets the assumed discount-rate requirement.
+\item Include the negative Year 0 investment when calculating NPV.
+\item State an investment decision rule and its assumptions.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Compute NPV and apply the accept rule for an independent project.\par
+\chapter{Week 8: Economic Comparison of Alternatives}
+\noindent\textbf{This week.} Comparing alternatives.\par
+\noindent\textbf{How it follows the last week.} Week 7 judged one project. This week judges projects against each other, which needs equal service, equal periods and a consistent cost basis.\par
+\weekfocus{Differentiate mutually exclusive and independent alternatives, and compare present costs.}
+\medskip
+\section{Engineering Alternatives and Their Comparability}
+\slidemark{44}
+\srclabel{DEFINITION}
+Engineering alternatives are distinct, technically feasible courses of action for meeting a specified functional requirement. Their economic consequences are compared on a common service basis.\par
+\srclabel{MUTUALLY EXCLUSIVE}
+Mutually exclusive alternatives cannot be selected simultaneously for the same engineering requirement.\par
+\srclabel{INDEPENDENT}
+Independent projects may be implemented separately, subject to available capital and other constraints.\par
+\srclabel{COMPARABILITY}
+A valid comparison requires equivalent service capacity, reliability, quality, safety and evaluation duration.\par
+\srclabel{COMPARABILITY REQUIREMENT}
+Consider two pumping systems with different rated capacities. Economic comparison is valid only after confirming that both can satisfy the required flow rate, operating duty and reliability. A lower-cost system that fails the specification is not a feasible alternative.\par
+\plainterms{Alternatives are only comparable when they deliver the same function at the same reliability over the same period. A cheaper machine that cannot do the job is not an alternative.}
+\section{Life-Cycle Cost Comparison of Engineering Assets}
+\slidemark{45}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.42\linewidth}>{\raggedright\arraybackslash}p{0.37\linewidth}@{}}
+\toprule
+\textbf{Cost item} & \textbf{Option A: repair} & \textbf{Option B: replace} \\
+\midrule
+Initial expenditure & Lower initial outlay & Higher initial outlay \\
+Annual running cost & May be higher & May be lower \\
+Maintenance & Age-dependent; may escalate & Potentially more predictable \\
+Salvage value & May be negligible & Potential resale value \\
+Economic comparison & Discount relevant costs & Discount same-period costs \\
+\bottomrule
+\end{tabular}
+\end{center}}
+\medskip
+The minimum initial price does not necessarily represent the minimum life-cycle cost. Energy, maintenance, repair, downtime and residual values may determine the preferred alternative.\par
+\plainterms{The cheapest purchase is not the cheapest asset. Energy, repairs, downtime and resale can reverse the ranking over the service life.}
+\section{Benefit-Cost Analysis of Public Engineering Projects}
+\slidemark{46}
+\srclabel{CORE RELATIONSHIP}
+Benefit-Cost Ratio = PV(Benefits) / PV(Costs)\par
+\srclabel{PV(BENEFITS)}
+Discounted measurable gains\par
+\srclabel{PV(COSTS)}
+Discounted project costs\par
+\srclabel{INTERPRETATION AND USE}
+For an economically defined project, a benefit-cost ratio greater than unity indicates that the present value of monetised benefits exceeds the present value of monetised costs. Unpriced social and environmental consequences must be assessed separately.\par
+\plainterms{The benefit-cost ratio compares monetised benefits with monetised costs. A ratio above one is favourable, and consequences that cannot be priced still need a separate judgement.}
+\section{Worked cost comparison: pumping systems}
+\slidemark{47}
+[Embedded chart: charts/slide-47.png]\par
+\srclabel{CONSISTENT PRESENT-COST COMPARISON}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Option A: NGN 1.2m initial + NGN 0.32m yearly for five years.
+\item Option B: NGN 1.8m initial + NGN 0.13m yearly; NGN 0.2m salvage in Year 5.
+\item At 10\% discount, PV(cost) A ≈ NGN 2.41m and B ≈ NGN 2.17m. B is economically preferable if service is equivalent.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-47.png}
+\end{center}
+\plainterms{Present cost adds the initial outlay, discounts the running costs and subtracts the discounted salvage. B wins here because the operating saving outweighs the higher purchase price.}
+\section{Selection Criteria for Engineering Alternatives}
+\slidemark{48}
+\srclabel{CASE STUDY}
+Two proposed drainage systems are compared for their capacity to provide a specified level of flood protection to a community.\par
+\srclabel{EVIDENCE / DATA}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Consider present costs and maintenance.
+\item Check reliability, safety and community access.
+\item Document uncertainty in local cost estimates.
+\end{itemize}
+\srclabel{APPRAISAL INTERPRETATION}
+Where alternatives deliver equivalent quantified benefits, selection may be based on minimum present cost. Where benefits differ, both discounted benefits and costs must be compared, with additional consideration of public safety, access, displacement and environmental effects.\par
+An engineering recommendation should state its assumptions, uncertainties and conditions under which the decision could change.\par
+\section{Week 8 | Model questions}
+\slidemark{49}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Differentiate mutually exclusive and independent engineering alternatives. (6 marks)}
+\item \textbf{List four relevant cost items in the comparison of two pumping systems. (4 marks)}
+\item \textbf{If PV(benefits) = NGN 1.5m and PV(costs) = NGN 1.2m, compute the B/C ratio and interpret it. (6 marks)}
+\item \textbf{Explain three reasons why the cheapest initial purchase may not be the most economical choice. (6 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Exclusive alternative selection vs projects that may both proceed.\par
+Initial, operation, maintenance, salvage etc.\par
+B/C = 1.25; monetised benefits exceed monetised costs.\par
+Running cost, reliability/maintenance, service life, safety and salvage.\par
+\end{lecturernote}
+\section*{Week 8 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Distinguish independent from mutually exclusive alternatives.
+\item Explain why minimum initial cost may not imply minimum life-cycle cost.
+\item State what belongs in the numerator and denominator; avoid treating the ratio alone as a complete public decision.
+\item Use present cost for alternatives with equivalent benefits and a common study period.
+\item Support engineering choices with both calculations and qualitative criteria.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Differentiate mutually exclusive and independent alternatives, and compare present costs.\par
+\chapter{Week 9: Break-even Analysis}
+\noindent\textbf{This week.} Break-even.\par
+\noindent\textbf{How it follows the last week.} Week 8 compared whole life cycles. This week takes the short-run operating question: how much must be sold before the operation stops losing money.\par
+\weekfocus{Derive Q* = FC/(p-v) and interpret a break-even chart.}
+\medskip
+\section{Break-Even Analysis: Definition and Cost Structure}
+\slidemark{50}
+\srclabel{DEFINITION}
+Break-even analysis determines the level of output or sales at which total revenue exactly equals total cost, producing zero operating profit under the assumed price and cost relationships.\par
+\srclabel{FIXED COST (FC)}
+Fixed cost is expenditure that does not change in total within the relevant range of activity.\par
+\srclabel{VARIABLE COST (V)}
+Variable cost per unit is expenditure attributable to producing one additional unit in the linear model.\par
+\srclabel{SELLING PRICE (P)}
+Unit selling price is the revenue attributable to one unit of output, assumed constant in the simple model.\par
+\srclabel{OPERATING INTERPRETATION}
+Break-even quantity is the level of sales required for the unit contribution margin to recover total fixed costs. Below this level, the linear model predicts an operating loss; above it, a positive operating profit.\par
+\plainterms{Break-even is the output at which profit is zero. It is a short-run operating measure, not an investment appraisal.}
+\section{Break-Even Quantity and Contribution Margin}
+\slidemark{51}
+\srclabel{CORE RELATIONSHIP}
+Q* = FC / (p \ensuremath{-} v)\par
+Q*\par
+Break-even quantity\par
+FC\par
+Fixed operating cost\par
+p\par
+Selling price per unit\par
+v\par
+Variable cost per unit\par
+\srclabel{INTERPRETATION AND USE}
+The contribution margin is the difference between unit selling price and unit variable cost (p \ensuremath{-} v). Each unit sold contributes towards recovery of fixed cost. A finite positive break-even quantity requires p > v.\par
+\plainterms{The contribution margin is price minus variable cost. Each unit sold contributes that amount towards the fixed cost, and the fixed cost divided by it gives break-even output.}
+\section{Worked example: production break-even}
+\slidemark{52}
+\srclabel{PROBLEM}
+A workshop has NGN 360,000 fixed monthly cost. Each unit sells for NGN 8,000 and costs NGN 5,000 to make.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item FC = NGN 360,000 per month
+\item p = NGN 8,000/unit
+\item v = NGN 5,000/unit
+\item Assume all output is sold
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Unit contribution = p \ensuremath{-} v = NGN 3,000}
+\item \textbf{Break-even output Q* = 360,000/3,000 = 120 units}
+\item \textbf{At 150 units, profit = (8,000-5,000)150 \ensuremath{-} 360,000 = NGN 90,000}\\ Break-even = 120 units/month; at 150 units, operating profit = NGN 90,000.
+\end{enumerate}
+\plainterms{At NGN 3,000 contribution per unit, NGN 360,000 of fixed cost needs 120 units. The same fixed cost explains the profit at 150 units.}
+\section{Break-even chart: cost and revenue lines}
+\slidemark{53}
+[Embedded chart: charts/slide-53.png]\par
+\srclabel{GRAPH INTERPRETATION}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Total revenue and total cost meet at 120 units and NGN 960,000.
+\item Below 120 units, total cost exceeds revenue; above it, revenue exceeds cost.
+\item The simple chart assumes constant unit price and unit variable cost within the relevant range.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-53.png}
+\end{center}
+\plainterms{The revenue line starts at zero. The cost line starts at fixed cost. Their intersection is break-even, and the vertical gap either side of it is loss or profit.}
+\section{Assumptions and Limitations of Break-Even Analysis}
+\slidemark{54}
+\srclabel{CASE STUDY}
+A manufacturing workshop proposes to increase monthly output from the calculated break-even quantity of 120 units to 200 units.\par
+\srclabel{EVIDENCE / DATA}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Expected market demand at the proposed output level
+\item Constancy of selling price and unit variable cost
+\item Additional fixed expenditure from overtime or capacity expansion
+\end{itemize}
+\srclabel{MODEL LIMITATIONS}
+The linear break-even model assumes constant unit selling price, constant unit variable cost and fixed expenditure within a specified activity range. Changes in capacity, overtime requirements, demand or product mix may invalidate these assumptions.\par
+Break-even is a short-run cost-volume measure; it does not replace discounted investment appraisal.\par
+\plainterms{The simple model assumes constant price, constant variable cost and fixed cost that does not step up. Overtime, capacity limits or demand can break all three.}
+\section{Week 9 | Model questions}
+\slidemark{55}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define break-even point and explain its importance in production planning. (5 marks)}
+\item \textbf{Derive the break-even formula from TR = TC. (6 marks)}
+\item \textbf{For FC = NGN 400,000, p = NGN 10,000 and v = NGN 6,000, calculate break-even quantity. (6 marks)}
+\item \textbf{Sketch and interpret a labelled break-even chart, including profit and loss regions. (8 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Revenue exactly equals total operating costs.\par
+pQ = FC + vQ; Q = FC/(p-v).\par
+Q* = 400,000/4,000 = 100 units.\par
+Revenue line through origin and cost line with FC intercept.\par
+\end{lecturernote}
+\section*{Week 9 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Define break-even in terms of revenue, cost and zero profit.
+\item Check that p > v; otherwise no finite positive break-even output exists in this linear model.
+\item Always state whether your answer is units per day, month or year.
+\item Label both axes and identify the intersection and loss/profit regions.
+\item List the assumptions of a linear break-even model.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Derive Q* = FC/(p-v) and interpret a break-even chart.\par
+\chapter{Week 10: Payback and Profitability}
+\noindent\textbf{This week.} Payback and profitability.\par
+\noindent\textbf{How it follows the last week.} Week 9 asked about a period's output. This week asks about the money coming back: how quickly, and at what annual return.\par
+\weekfocus{Compute payback with the timing convention stated, and compute simple ROI.}
+\medskip
+\section{Simple Payback Period: Definition and Use}
+\slidemark{56}
+\srclabel{DEFINITION}
+The simple payback period is the elapsed time required for accumulated undiscounted net cash inflows to equal the initial investment outlay.\par
+\srclabel{CONSTANT ANNUAL RECEIPTS}
+For constant annual net receipts, payback equals initial investment divided by the annual receipt.\par
+\srclabel{UNEQUAL RECEIPTS}
+For unequal receipts, cumulative inflows are calculated until the initial investment is recovered.\par
+\srclabel{INTERPRETATION}
+Simple payback indicates the duration of capital recovery, not the total economic return.\par
+\srclabel{APPLICATION AND LIMITATIONS}
+Payback analysis is used as an elementary measure of liquidity and capital recovery. Its simple form disregards the time value of money and cash flows occurring after the investment has been recovered.\par
+\plainterms{Payback answers one question only: how long until the cash is back. It says nothing about what happens after that date.}
+\section{Payback Period with Unequal Cash Receipts}
+\slidemark{57}
+\srclabel{PROBLEM}
+A machine requires an initial investment of NGN 900,000 and generates net receipts of NGN 200,000, NGN 300,000, NGN 350,000 and NGN 400,000 in Years 1-4.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Initial cash cost NGN 900,000
+\item Receipts Y1-Y4: NGN 200k, NGN 300k, NGN 350k, NGN 400k
+\item Assume cash receipts accrue uniformly within Year 4
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Cumulative recovery after Year 2 = NGN 500,000}
+\item \textbf{After Year 3 = NGN 850,000; amount unrecovered = NGN 50,000}
+\item \textbf{Fraction of Year 4 = NGN 50,000 / NGN 400,000 = 0.125}\\ Payback = 3.125 years under uniform Year 4 receipts; if receipts occur only at year-end, recovery is in Year 4.
+\end{enumerate}
+\plainterms{The fractional year assumes receipts arrive evenly through the year. If they arrive only at year end, recovery is at the end of Year 4.}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+PAYBACK CONVENTION: The fractional result of 3.125 years assumes the Year 4 net receipt accrues evenly over the year. If all stated cash flows occur strictly at year-end, the initial investment is recovered at the end of Year 4. Make the assumed receipt timing explicit when marking exam solutions.\par
+\end{lecturernote}
+\section{Cumulative Cash Flow and Payback Time}
+\slidemark{58}
+[Embedded chart: charts/slide-58.png]\par
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item At the time of purchase, cumulative cash balance begins at -NGN 900,000.
+\item The line approaches zero as cash receipts recover the investment.
+\item Crossing between Years 3 and 4 requires a within-year receipt assumption for fractional-year interpolation.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-58.png}
+\end{center}
+\plainterms{Payback is where the cumulative line crosses zero. Reading the crossing needs the timing convention stated.}
+\section{Simple Return on Investment (ROI)}
+\slidemark{59}
+\srclabel{CORE RELATIONSHIP}
+Simple ROI = Annual net profit / Investment \ensuremath{\times} 100\%\par
+\srclabel{NUMERATOR}
+Defined annual net profit\par
+\srclabel{DENOMINATOR}
+Defined investment base\par
+\srclabel{OUTPUT}
+Percentage for stated period\par
+\srclabel{INTERPRETATION AND USE}
+Simple return on investment is the ratio of a specified annual accounting profit to a defined investment base, expressed as a percentage. It is convention-dependent and does not discount cash flows; it must not be equated with IRR or NPV.\par
+\plainterms{Return on investment is a ratio of profit to a stated investment base. State the convention, because the answer changes with the base.}
+\section{Comparison of Payback, ROI and Net Present Value}
+\slidemark{60}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.37\linewidth}@{}}
+\toprule
+\textbf{Method} & \textbf{Main question answered} & \textbf{Important limitation} \\
+\midrule
+Payback & Time required to recover initial cash outlay & Omits cash flows after recovery \\
+Simple ROI & Annual accounting profit relative to invested capital & Definition-dependent; ignores timing \\
+NPV & Present value of net project cash benefits & Depends on rates and cash-flow forecasts \\
+Decision practice & Use indicators together when needed & Preserve technical and safety constraints \\
+\bottomrule
+\end{tabular}
+\end{center}}
+\medskip
+Payback, simple ROI and NPV measure different characteristics of a project and may produce different rankings. Selection should be based on a stated criterion.\par
+\plainterms{The three measures answer different questions. Payback asks when, ROI asks how much per year on the books, NPV asks what the project is worth today.}
+\section{Week 10 | Model questions}
+\slidemark{61}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define simple payback and list two strengths and two limitations. (6 marks)}
+\item \textbf{An equipment purchase costs NGN 1,000,000 and saves NGN 250,000 yearly. Find simple payback. (6 marks)}
+\item \textbf{Compute simple annual ROI if net annual profit is NGN 180,000 on an investment of NGN 900,000. (6 marks)}
+\item \textbf{Explain why a project with shorter payback need not be the best investment. (5 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Time for cumulative undiscounted inflows to recover outlay.\par
+1m / 250k = 4 years.\par
+180k/900k \ensuremath{\times}100 = 20\% annually.\par
+Later cash flows and TVM omitted.\par
+\end{lecturernote}
+\section*{Week 10 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Define payback and state two limitations.
+\item State the interpolation assumption when receipts are given only at year-end.
+\item Payback occurs where cumulative net cash first reaches zero.
+\item Explain the ROI convention used in the question before calculating.
+\item Compare the decision information supplied by payback, ROI and NPV.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Compute payback with the timing convention stated, and compute simple ROI.\par
+\chapter{Week 11: Depreciation and Equipment Replacement}
+\noindent\textbf{This week.} Depreciation and replacement.\par
+\noindent\textbf{How it follows the last week.} Weeks 9 and 10 used capital as if it did not wear out. This week accounts for wear, book value and the replacement decision.\par
+\weekfocus{Compute straight-line depreciation and book value, and separate sunk from relevant replacement costs.}
+\medskip
+\section{Depreciation: Accounting Concept and Physical Causes}
+\slidemark{62}
+\srclabel{DEFINITION}
+Depreciation is the systematic allocation of the depreciable amount of a tangible asset over its estimated useful life. Physical deterioration and obsolescence may also reduce the asset’s economic or market value.\par
+\srclabel{PHYSICAL DETERIORATION}
+Physical deterioration includes wear, corrosion, fatigue and progressive loss of mechanical performance.\par
+\srclabel{FUNCTIONAL OBSOLESCENCE}
+Functional obsolescence occurs when an asset becomes less useful or competitive because of technological change.\par
+\srclabel{ACCOUNTING DISTINCTION}
+Accounting depreciation is a non-cash expense; repairs and replacement expenditure are cash outflows.\par
+\srclabel{BOOK VALUE VERSUS MARKET VALUE}
+Book value is the recorded acquisition value less accumulated accounting depreciation. Market value is the amount obtainable through sale under current market conditions. These values need not coincide.\par
+\plainterms{Depreciation spreads the cost of an asset over its life. It is not a cash payment, and it should not be confused with the asset's market value.}
+\section{Straight-Line Depreciation and Book Value}
+\slidemark{63}
+\srclabel{CORE RELATIONSHIP}
+Annual D = (Initial Cost \ensuremath{-} Salvage Value) / Useful Life\par
+\srclabel{INITIAL COST}
+Acquisition basis\par
+\srclabel{SALVAGE VALUE}
+Expected residual value\par
+\srclabel{USEFUL LIFE}
+Number of years\par
+\srclabel{ANNUAL D}
+Constant periodic charge\par
+\srclabel{INTERPRETATION AND USE}
+Straight-line depreciation allocates the depreciable amount, initial cost less estimated salvage value, equally across an asset’s useful life. Book value declines by a constant amount each period under this method.\par
+\plainterms{Straight-line depreciation subtracts the salvage value once, then divides the remainder equally over the useful life.}
+\section{Worked example: annual depreciation}
+\slidemark{64}
+\srclabel{PROBLEM}
+A workshop machine costs NGN 1,200,000, has an estimated salvage value of NGN 200,000 and useful life of 5 years.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Initial cost = NGN 1,200,000
+\item Salvage value = NGN 200,000
+\item Useful life = 5 years
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Depreciable amount = NGN 1,200,000 \ensuremath{-} NGN 200,000 = NGN 1,000,000}
+\item \textbf{Annual straight-line D = 1,000,000/5 = NGN 200,000}
+\item \textbf{Book value after 3 years = 1,200,000 \ensuremath{-} 3(200,000) = NGN 600,000}\\ Annual D = NGN 200,000; book value after Year 3 = NGN 600,000.
+\end{enumerate}
+\plainterms{The depreciable amount is NGN 1,000,000, so the annual charge is NGN 200,000. Three charges leave NGN 600,000 of book value, not a sale price.}
+\section{Book value and salvage value}
+\slidemark{65}
+[Embedded chart: charts/slide-65.png]\par
+\srclabel{READ THE ASSET-VALUE TREND}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Straight-line depreciation produces a constant annual decline in book value.
+\item The dashed line marks the assumed NGN 200,000 end-of-life salvage value.
+\item Declining-balance methods allocate more depreciation to early years; the model and rate must be stated.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-65.png}
+\end{center}
+\plainterms{Book value follows the accounting rule. Resale value follows the market. The two are different numbers and the exam question will say which one it wants.}
+\section{Economic Analysis of Equipment Replacement}
+\slidemark{66}
+\srclabel{CASE STUDY}
+Equipment replacement compares continued operation of an existing asset (the defender) with acquisition of a proposed alternative (the challenger).\par
+\srclabel{EVIDENCE / DATA}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Future energy, repairs, maintenance and downtime
+\item Replacement purchase price, installation and current disposal receipts
+\item Equivalent service capacity and evaluation period
+\end{itemize}
+\srclabel{RELEVANT REPLACEMENT COSTS}
+The defender’s original acquisition expenditure is a sunk cost. Replacement analysis considers the defender’s present disposal value, its future operating and maintenance costs, and the challenger’s acquisition, operating and terminal cash flows.\par
+Equipment age alone does not constitute an economic justification for replacement.\par
+\plainterms{Replacement compares keeping the defender with buying the challenger. The defender's original price is sunk. What matters is its resale value now and the future costs of both options.}
+\section{Week 11 | Model questions}
+\slidemark{67}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define depreciation and explain three causes of asset-value decline. (6 marks)}
+\item \textbf{Calculate annual straight-line depreciation of an NGN 800,000 machine with NGN 100,000 salvage over 7 years. (6 marks)}
+\item \textbf{Determine its book value after 4 years using the straight-line method. (6 marks)}
+\item \textbf{Explain the difference between sunk cost and relevant future cost in equipment replacement. (6 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Accounting allocation; wear, ageing and obsolescence.\par
+D=(800k-100k)/7=NGN 100,000/year.\par
+BV=800k-4(100k)=NGN 400,000.\par
+Past paid price is sunk; future operating, disposal and replacement costs are relevant.\par
+\end{lecturernote}
+\section*{Week 11 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Distinguish depreciation, physical deterioration and market value.
+\item Keep book value distinct from projected resale price.
+\item Show the depreciation base and the year for which book value is requested.
+\item Identify whether a question asks for book value or physical resale value.
+\item Explain relevant costs in a defender-versus-challenger comparison.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Compute straight-line depreciation and book value, and separate sunk from relevant replacement costs.\par
+\chapter{Week 12: Inflation and Economic Risk}
+\noindent\textbf{This week.} Inflation and risk.\par
+\noindent\textbf{How it follows the last week.} Week 11 valued money in constant terms. This week adds changing prices, exchange rates and uncertainty, and the rate consistency they demand.\par
+\weekfocus{Convert nominal to real, cost an imported item, and explain risk, uncertainty and scenarios.}
+\medskip
+\section{Inflation, General Prices and Purchasing Power}
+\slidemark{68}
+\srclabel{DEFINITION}
+Inflation is a sustained rise in the general price level of goods and services across an economy, associated with a decline in the purchasing power of a unit of money.\par
+\srclabel{PRICE LEVEL}
+The general price level represents the aggregate prices of a representative collection of goods and services.\par
+\srclabel{PROJECT BUDGETS}
+Expected price escalation may increase nominal costs of fuel, labour, equipment and maintenance.\par
+\srclabel{RATE CONSISTENCY}
+Projected nominal cash flows should be evaluated with consistent nominal discount rates; real flows require real rates.\par
+\srclabel{NIGERIAN ENGINEERING CONTEXT}
+In Nigerian engineering projects, inflation can affect energy expenses, equipment maintenance and input procurement. Project estimates should identify the pricing date and distinguish verified quotations from hypothetical teaching assumptions.\par
+\plainterms{Inflation is a rise in the general price level. One item becoming dearer is a relative price change, not automatically inflation.}
+\section{Inflation and the purchasing power of money}
+\slidemark{69}
+[Embedded chart: charts/slide-69.png]\par
+\srclabel{ECONOMIC INTERPRETATION}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item At 12\% assumed annual inflation, NGN 100 loses purchasing power relative to the base year.
+\item One-year equivalent purchasing power is 100/1.12 ≈ 89.29 base-year units.
+\item The chart illustrates a hypothetical constant inflation rate, not a forecast for Nigeria.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-69.png}
+\end{center}
+\plainterms{A fixed amount of money buys less as prices rise. Deflating divides the future amount by the price index to express it in today's money.}
+\section{Nominal Interest Rates and Real Returns}
+\slidemark{70}
+\srclabel{CORE RELATIONSHIP}
+1 + i\textsubscript{n} = (1 + i\textsubscript{r})(1 + f)\par
+I\textsubscript{n}\par
+Nominal interest rate\par
+I\textsubscript{r}\par
+Real rate of return\par
+F\par
+Assumed inflation rate\par
+\srclabel{INTERPRETATION AND USE}
+The nominal interest rate measures monetary growth, whereas the real rate measures growth after allowing for general price inflation. For 18\% nominal return and 12\% inflation, the real return is (1.18/1.12) \ensuremath{-} 1 = 5.36\%.\par
+\plainterms{Nominal measures money, real measures purchasing power. Subtract the rates only as a rough check, because the exact relation multiplies the growth factors.}
+\section{Exchange-rate exposure on imported equipment}
+\slidemark{71}
+\srclabel{PROBLEM}
+An imported pump component costs US\$1,000. Compare its naira purchase cost at assumed rates of NGN 1,300/\$ and NGN 1,500/\$.\par
+\srclabel{DATA AND ASSUMPTIONS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Foreign currency price = \$1,000
+\item Scenario A: NGN 1,300 per \$1
+\item Scenario B: NGN 1,500 per \$1
+\item Ignore customs and freight
+\end{itemize}
+\srclabel{SOLUTION}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Cost at Scenario A = 1,000 \ensuremath{\times} 1,300 = NGN 1,300,000}
+\item \textbf{Cost at Scenario B = 1,000 \ensuremath{\times} 1,500 = NGN 1,500,000}
+\item \textbf{Difference = NGN 200,000, or 15.38\% of Scenario A}\\ A weaker naira in this hypothetical scenario raises the imported cost by NGN 200,000.
+\end{enumerate}
+\plainterms{A foreign price becomes a local cost by multiplying by the exchange rate. When the local currency weakens, the same imported item costs more naira.}
+\section{Risk, Uncertainty and Scenario Analysis}
+\slidemark{72}
+[Embedded chart: charts/slide-72.png]\par
+\srclabel{DEFINITIONS AND SCENARIO ANALYSIS}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Risk concerns possible outcomes for which probabilities can be estimated or meaningfully assigned.
+\item Uncertainty concerns incomplete knowledge of future outcomes, including cases where credible probabilities are unavailable.
+\item Scenario analysis evaluates project results under internally consistent best-case, base-case and worst-case assumptions.
+\end{itemize}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{figures/source/slide-72.png}
+\end{center}
+\plainterms{Risk has estimable probabilities. Uncertainty does not. Scenario analysis changes a coherent set of assumptions together and reports a range, not a forecast.}
+\section{Week 12 | Model questions}
+\slidemark{73}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Define inflation and purchasing power; distinguish general inflation from a single price increase. (6 marks)}
+\item \textbf{Calculate the one-year real purchasing power of NGN 100 at 10\% assumed inflation. (5 marks)}
+\item \textbf{Find the naira cost of a \$2,000 component at NGN 1,400/\$ and NGN 1,600/\$. (6 marks)}
+\item \textbf{Differentiate risk from uncertainty and explain one-way sensitivity analysis. (6 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+General price-level rise, not one isolated product.\par
+100/1.10 = 90.91 units of base-year purchasing power.\par
+NGN 2.8m and NGN 3.2m; increase NGN 400,000.\par
+Test model outcome by varying one assumption, holding others constant.\par
+\end{lecturernote}
+\section*{Week 12 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Define inflation and distinguish general inflation from a price change for one good.
+\item Purchasing power falls as the general price level rises, other things equal.
+\item Do not simply subtract high rates without noting it is an approximation.
+\item Always label the currency pair and exchange-rate units.
+\item List influential assumptions and evaluate more than one plausible scenario.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Convert nominal to real, cost an imported item, and explain risk, uncertainty and scenarios.\par
+\chapter{Week 13: Engineering Economic Applications}
+\noindent\textbf{This week.} Bringing the toolkit together.\par
+\noindent\textbf{How it follows the last week.} The previous twelve weeks supply the methods. This week assembles them into an appraisal, a checklist and a written recommendation.\par
+\weekfocus{Outline an appraisal, compare two supply options on stated criteria, and write a recommendation.}
+\medskip
+\section{Integrated Engineering Project Cost Analysis}
+\slidemark{74}
+Engineering project appraisal combines technical requirements, estimated costs and benefits, dated cash flows, an appropriate study period and explicit economic selection criteria.\par
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Specify}\\ Service level; study period
+\item \textbf{Estimate}\\ CAPEX, OPEX, salvage
+\item \textbf{Model}\\ Dated net cash flows
+\item \textbf{Assess}\\ NPV, break-even, payback
+\item \textbf{Report}\\ Choice, assumptions, risks
+\end{enumerate}
+\srclabel{ILLUSTRATIVE ENGINEERING DECISION}
+A campus water project should document service-capacity requirements and the assumptions used to estimate capital outlay, maintenance, energy, asset life and residual value.\par
+\plainterms{Integrated appraisal joins the technical requirement, the dated cash flows, the decision rule and the reporting. Each part has to be visible in the final recommendation.}
+\section{Evaluation Checklist for Engineering Investments}
+\slidemark{75}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}@{}}
+\toprule
+\textbf{Question} & \textbf{Engineering evidence} & \textbf{Economic evidence} \\
+\midrule
+Can it do the work? & Capacity, quality and reliability & Infeasible options excluded \\
+What will it cost? & Installation, energy, maintenance & Dated cost and salvage estimates \\
+How long will it serve? & Life, duty cycle and downtime & Common evaluation period \\
+Can we afford it? & Implementation schedule & Initial cash demand / finance \\
+What could change? & Critical components and operations & Price, forex and sensitivity \\
+\bottomrule
+\end{tabular}
+\end{center}}
+\medskip
+Engineering investment appraisal excludes technically infeasible or unsafe alternatives before applying financial selection criteria.\par
+\plainterms{The checklist asks whether the option can do the work, what it costs, how long it serves, whether it can be financed, and what would change the answer.}
+\section{Nigerian Case Study: Alternative Power-Supply Systems}
+\slidemark{76}
+\srclabel{CASE STUDY}
+A Nigerian workshop is evaluating a diesel generator and solar-battery installation that are specified to deliver equivalent electrical output and required service reliability.\par
+\srclabel{EVIDENCE / DATA}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item Diesel generation: relatively low initial cost but recurring fuel, servicing and emissions impacts.
+\item Solar-battery supply: higher initial expenditure and battery replacement needs, but limited purchased fuel.
+\item Availability, downtime, energy demand and component replacement should be quantified.
+\end{itemize}
+\srclabel{ECONOMIC COMPARISON}
+The alternatives should be evaluated over a common service life, with present values calculated for initial investment, energy, maintenance and replacement costs. Changes in fuel prices and equipment availability should be tested through sensitivity or scenario analysis.\par
+The preferred system depends on project-specific technical performance and documented economic assumptions.\par
+\plainterms{The two systems are compared on the same load and the same service life. Diesel spends less at the start and more in fuel. Solar spends more at the start and less on fuel, with battery renewal to plan for.}
+\section{Technical Decision Memoranda and Engineering Reporting}
+\slidemark{77}
+\srclabel{DEFINITION}
+An engineering decision memorandum is a concise professional report presenting a specified engineering problem, feasible alternatives, evaluation methods, quantitative findings and a reasoned recommendation.\par
+\srclabel{PROBLEM AND ALTERNATIVES}
+Statement of the functional requirement and feasible alternatives considered.\par
+\srclabel{METHOD AND RESULTS}
+Description of the study period, discount rate, relevant data and calculation procedure.\par
+\srclabel{RECOMMENDATION}
+Selection of the preferred alternative with supporting evidence and principal uncertainties.\par
+\srclabel{ACADEMIC INTEGRITY}
+All cost data should identify their origin and date; hypothetical figures must be labelled accordingly. Calculations, assumptions and individual project contributions should be traceable and documented.\par
+\plainterms{A decision memorandum states the problem, the alternatives, the method, the numbers and the recommendation, with the assumptions and uncertainties attached.}
+\section{Revision Summary: Engineering Economic Formulae}
+\slidemark{78}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}@{}}
+\toprule
+\textbf{Method} & \textbf{Core relationship} & \textbf{Typical use} \\
+\midrule
+Total cost & TC = FC + vQ & Estimate operating cost \\
+Compound interest & F = P(1+i)ⁿ & Move money forward in time \\
+Present value & P = F/(1+i)ⁿ & Move money to time zero \\
+NPV & Σ CF\textsubscript{t}/(1+i)\textsuperscript{t} & Judge investment value \\
+Break-even & Q* = FC/(p-v) & Find zero-profit output \\
+Straight-line D & D = (C-S)/n & Estimate annual book charge \\
+\bottomrule
+\end{tabular}
+\end{center}}
+\medskip
+Examination solutions should define variables, specify interest periods, show intermediate calculations, retain units and provide an interpretation of the result.\par
+\plainterms{This is the formula index for the course. Each row names the question the formula answers.}
+\section{Week 13 | Model questions}
+\slidemark{79}
+\srclabel{MODEL EXAMINATION AND TUTORIAL QUESTIONS}
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{Outline five stages in the economic appraisal of an engineering project. (5 marks)}
+\item \textbf{Compare a generator and a solar-battery alternative using four technical and economic criteria. (8 marks)}
+\item \textbf{State and explain three sources of uncertainty in a Nigerian equipment investment. (6 marks)}
+\item \textbf{A workshop has FC NGN 300,000, price NGN 7,500 and unit variable cost NGN 4,500. Compute break-even quantity and interpret. (6 marks)}\\ Marking focus: clear definitions, labelled workings, correct units and a justified conclusion.
+\end{enumerate}
+\begin{lecturernote}\textbf{Lecture note.}\par\smallskip
+\textbf{INDICATIVE MARKING GUIDANCE}\par
+Specification, estimate, cash flows, appraisal, recommendation.\par
+Performance, initial cost, fuel/energy, maintenance, reliability, replacement and risk.\par
+Inflation, forex, fuel costs, supplier price changes and downtime.\par
+Q* = 300k/(7.5k-4.5k)=100 units; operating result zero at 100 units.\par
+\end{lecturernote}
+\section*{Week 13 targets}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Set out the calculation method and engineering assumptions before recommending a project.
+\item Describe the factors required for an engineering investment recommendation.
+\item Compare alternatives over an identical study period and output requirement.
+\item Write conclusions as recommendations with an explicit reason and qualification.
+\item Recognise which method fits each type of engineering-economy problem.
+\item Prepare concise definitions, transparent workings and an economic interpretation.
+\end{itemize}
+\section*{What you must be able to do}
+Outline an appraisal, compare two supply options on stated criteria, and write a recommendation.\par
+\chapter*{Reference material}
+\addcontentsline{toc}{chapter}{Reference material}
+\section{Core textbooks and open learning sources}
+\slidemark{80}
+Blank, L. T., \& Tarquin, A. J. (2024). Engineering Economy (9th ed.). McGraw Hill.\par
+Publisher: mheducation.com/highered/product/engineering-economy-blank.html\par
+Park, C. S. (2022). Fundamentals of Engineering Economics (4th ed.). Pearson.\par
+Publisher: pearson.com/en-us/subject-catalog/p/fundamentals-of-engineering-economics/\par
+OpenStax (2022). Principles of Economics 3e. Rice University.\par
+Free open textbook: openstax.org/details/books/principles-economics-3e/\par
+MIT OpenCourseWare (2011). 1.011 Project Evaluation.\par
+Open lecture material: ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/\par
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{}
+\end{enumerate}
+\section{Reference use and revision conventions}
+\slidemark{81}
+Content basis\par
+The 13-week topics and four subtopics per week follow the uploaded GET303\_Course\_Outline(1).pdf.\par
+Textbook use\par
+Definitions are academically grounded paraphrases; no textbook passage is reproduced verbatim.\par
+Worked examples\par
+All prices, interest rates and exchange-rate scenarios are illustrative, not real-time Nigerian quotations.\par
+Examination method\par
+Show formulas, dates, rate conventions, units, intermediate steps and an interpreted decision.\par
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt,topsep=2pt]
+\item \textbf{}
+\end{enumerate}
 \end{document}
